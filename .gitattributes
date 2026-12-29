@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sln text eol=crlf
+*.otf binary
+*.dll binary
+*.ico binary
+*.png binary
+*.zip binary

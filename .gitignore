@@ -1,0 +1,27 @@
+# 作業用。訳の検査で書き出すファイルなど、ゲームの英語の文章が入るものを置く
+/work/
+
+# ビルド結果
+bin/
+obj/
+/publish/
+/dist/
+/dist.tmp/
+
+# 開発環境
+.vs/
+.vscode/
+*.user
+__pycache__/
+*.pyc
+
+# ゲームのファイルを誤って入れないための保険
+*.assets
+*.resS
+*.resource
+Assembly-CSharp*.dll
+Unity*.dll
+en.txt
+en2.txt
+entut.txt
+missing.tsv

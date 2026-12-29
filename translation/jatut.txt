@@ -1,0 +1,822 @@
+KEY	VALUE	CityOfGangstersJP
+__id	ja
+pedia.dialog.title	禁酒法百科事典
+pedia.dialog.default-text	左の項目を選ぶと、詳しい説明を読めます。リンクをたどれば、さらに掘り下げられます。
+pedia.cat.resources	物資
+pedia.cat.businesses	店の種類
+pedia.cat.skills	スキル
+pedia.cat.gameplay	遊び方
+pedia.cat.gambling	賭博
+pedia.cat.others	その他
+info.resources.name	物資
+info.resources.desc	売り買いしたり、生産や建設に使ったりする品物です。物資にはいくつかの種類があります。\n\n合法な物資は、組織がその存在を知っていれば、誰からでも買えます。\n\n違法な物資は、扱っている<link="businesses">店</link>との間に <sprite name="ui pip social"> <link="relationships">ある程度の信頼</link>がなければ、売り買いできません。\n\n知っている店のうち、組織が見つけた物資をどこが売っているかは、 <sprite name="map resources HUD"> 物資のマップ表示</link>で確認できます。\n\n組織が <sprite name="ui skills"> <link="skills">スキル</link>を学び、 <sprite name="ui tickets"> <link="favors">貸し</link>を使い、 <sprite name="ui quests"> <link="missions">任務</link>を果たしていくうちに、街は物資と好機に満ちていて、そのどれもが見つけ出されるのを待っていることに気づくでしょう。
+info.fake-beer.name	密造ビール
+info.fake-beer.desc	自家製ビールがホップと出会えば、もっと儲かる一杯になります。\n\n密造ビールは、禁酒法が始まる前に大手の醸造所が造っていたビールを、なかなかの出来でまねたものです。この<link="refined-booze">上等な酒</link>は、<link="production-fake-beer">密造ビール製造設備</link>で<link="home-brew">自家製ビール</link>に<link="hops">ホップ</link>を合わせ、<link="small-bottles">小瓶</link>に詰めて、喉を渇かせた客のもとへ送り出します。しかるべき知識と改良があれば、<link="production-fake-beer-upgraded">裏部屋の醸造所</link>で<link="barley">大麦</link>とホップから直接造ることも可能です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$25</b></indent>\n\n<i><indent=30>ビールを飲む者はすぐに眠る。長く眠る者は罪を犯さない。罪を犯さない者は天国へ行く！ならば、ビールを飲もうではないか！</indent></i>\n<indent=40>――マルティン・ルター</indent>
+info.fake-wine.name	偽造ワイン
+info.fake-wine.desc	ブリックワインをめかし込ませた（しかも、もっと儲かる）一品です。\n\n<link="production-fake-wine">偽造ワイン製造設備</link>で<link="brick-wine">ブリックワイン</link>を甕から<link="bottles">瓶</link>に移し、<link="labels">ラベル</link>をぺたりと貼れば、この<link="refined-booze">上等な酒</link>を、しゃれたフランス風の名前で売り出せます。客も偽物だと気づくかもしれませんが、それでも金は払ってくれます。しかるべきスキルと材料があれば、<link="production-fake-wine-upgraded">裏部屋のワイン醸造所</link>で<link="grapes">ブドウ</link>から直接造ることも可能です。そうなれば、ブリックワインはよそで売れるというわけです。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$28</b></indent>\n\n<i><indent=30>もっとワインをくれ。でなければ、放っておいてくれ。</i></indent>\n<indent=40>――ルーミー</indent>
+info.sparkling-cider.name	スパークリング・シードル
+info.sparkling-cider.desc	砂糖の力で、シードルに泡と儲けを上乗せしましょう。\n\nスパークリング・シードルは、<link="production-sparkling-cider">スパークリング・シードル製造設備</link>で普通の<link="cider">シードル</link>に<link="sugar">砂糖</link>を加え、<link="small-bottles">小瓶</link>に詰めて造る<link="refined-booze">上等な酒</link>です。あとは、シードルが泡立つだけの炭酸ガスが生まれてくれるよう、祈りながら待つばかり。ただし、瓶が破裂するほど生まれても困ります。製法の知識があれば、設備を改良し、<link="production-sparkling-cider-upgraded">スパークリング・シードル発酵槽</link>で<link="apples">リンゴ</link>から直接造れるようになります。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$25</b></indent>\n\n<i><indent=30>パンは昨日のもの、肉は今日のもの、シードルは去年のものをもらおう。</i></indent>\n<indent=40>――ベンジャミン・フランクリン</indent>
+info.bathtub-gin.name	バスタブ・ジン
+info.bathtub-gin.desc	スパイスを加えれば、ムーンシャインもカクテルにふさわしい酒に化けます。\n\nこの<link="refined-booze">上等な酒</link>は、<link="production-bathtub-gin">バスタブ・ジン製造設備</link>で甕入りの<link="moonshine">ムーンシャイン</link>に<link="spices">スパイス</link>を調合し、<link="small-bottles">小瓶</link>に詰めて、街じゅうのもぐり酒場へ運び出すものです。さらにスキルを身につければ、<link="production-bathtub-gin-upgraded">バスタブ・ジン蒸留器</link>で<link="corn-syrup">コーンシロップ</link>から直接造る方法も覚えられます。そうすれば、浮いたムーンシャインをほかの用途に回せます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$24</b></indent>\n\n<i><indent=30>私は自制心が強い。朝食の前には、ジンより強いものは決して飲まない。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.moonshine.name	ムーンシャイン
+info.moonshine.desc	中性アルコールを甕で仕立て直すか、トウモロコシから造る、強烈な酒です。\n\n禁酒法のおかげで、誰もが強い酒の造り方に工夫を凝らすはめになりました。<link="moonshine">ムーンシャイン</link>は、<link="homebooze-moonshine">裏部屋のムーンシャイン製造設備</link>で造る<link="homemade-booze">自家製酒</link>です。<link="neutral-alcohol">中性アルコール</link>に混ぜられた不快な（しかも有毒な）添加物を蒸発させ、いくらかましになったものを<link="crocks">甕</link>単位で売りさばきます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 甕1つあたり$20</b></indent>\n\n<i><indent=30>禁酒法は、酔っぱらいを扉の奥や暗がりへ追いやるだけだ。治すどころか、減らすことさえできない。</i></indent>\n<indent=40>――マーク・トウェイン</indent>
+info.brick-wine.name	ブリックワイン
+info.brick-wine.desc	カリフォルニアから届いた濃縮ブドウ果汁のレンガが、甕いっぱいのブリックワインに変わります。\n\nカリフォルニアのブドウ園主たちは、乾燥させた<link="grape-juice">濃縮ブドウ果汁</link>を同じ形のレンガに固め、国じゅうに大量に送り出し始めました。発酵を防ぐには何をすべきか、やけに細かい説明書も添えて。なにしろ、発酵させたら違法ですから。<link="homebooze-brick-wine">裏部屋のブリックワイン製造設備</link>で<link="crocks">陶器の甕</link>に入れ、水と混ぜるだけで、もう<link="homemade-booze">自家製酒</link>として売りに出せます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 甕1つあたり$15</b></indent>\n\n<i><indent=30>ワインは、あらゆる飲み物のなかで最も健康的で、最も衛生的である。</i></indent>\n<indent=40>――ルイ・パスツール</indent>
+info.cider.name	シードル
+info.cider.desc	陶器の甕に入れておけば、ただのリンゴ果汁もほどなくシードルに変わります。\n\nシードル――それもアルコールの入ったシードル――は、アメリカで長い歴史を持つ<link="homemade-booze">自家製酒</link>です。禁酒法の時代には、家に伝わる製法や、うろ覚えの古い製法が次々とよみがえりました。<link="homebooze-cider">裏部屋のシードル製造設備</link>で<link="apple-juice">リンゴ果汁</link>を<link="crocks">陶器の甕</link>に仕込んだら、あとは発酵の魔法を待つばかりです。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 甕1つあたり$12</b></indent>\n\n<i><indent=30>パンは昨日のもの、肉は今日のもの、シードルは去年のものをもらおう。</i></indent>\n<indent=40>――ベンジャミン・フランクリン</indent>
+info.home-brew.name	自家製ビール
+info.home-brew.desc	酒を造れなくなった醸造所がせっせと送り出す麦芽シロップは、たやすく自家製ビールに変わります。\n\n1920年、全米の醸造所はいきなり無用の長物と化し、なかには<link="malt">麦芽シロップ</link>を作り始めるところも現れました。しかも、放っておくと発酵して、その……ビールになってしまうという困った事態を世間の人々が避けられるよう、懇切丁寧な説明書つきで。<link="homebooze-home-brew">裏部屋の自家製ビール製造設備</link>では、<link="crocks">陶器の甕</link>と麦芽シロップを使い、自家製ビールを大量に造ります。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 甕1つあたり$8</b></indent>\n\n<i><indent=30>ビールを醸す土地は、暮らしも上々。</i></indent>\n<indent=40>――チェコのことわざ</indent>
+info.grape-juice.name	濃縮ブドウ果汁
+info.grape-juice.desc	ブドウから作る品で、放置して発酵させることは決して許されません。\n\n1920年、ブドウ園主たちは厳しい決断を迫られました。別の作物に植え替えた者もいれば、廃業した者もいます。しかし、ブドウを育て続けた者もいました。収穫したブドウを濃縮し、出荷しやすいレンガの形に固めることにしたのです。なかには、ポートワインやシェリーの風味をつける香料の小袋を添えたものまでありました。<link="conversion-grape-juice">ブドウ圧搾機</link>があれば、<link="grapes">ブドウ</link>と<link="half-barrel">小型樽</link>から作れます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 小型樽1つあたり$12</b></indent>\n\n<i><indent=30>レンガ1個を水1ガロンに溶かすと、発酵していないノンアルコールのパンチジュースが1ガロンできます。発酵を防ぐには、安息香酸ソーダを1〜10%加えてください。</i></indent>\n<indent=40>――ヴィノ・サノ社カリフォルニア産ブドウレンガの説明書</indent>
+info.malt.name	麦芽シロップ
+info.malt.desc	発芽させた大麦から作る、とろりと濃いシロップです。どういうわけか、発酵しがちです。\n\n1920年、醸造所は存亡の危機に立たされました。ビール造りを禁じられ、アイスクリームやソーダ水に鞍替えしたところもあります。その一方で、この時代ならではの健康ブームに火をつけたところもありました。アメリカ人が、麦芽シロップを飲むことの類いまれな健康効果に目覚めたのです。もちろん、放置してビールのような飲み物に発酵させることなど、<i>決して</i>ありませんでした。<link="conversion-malt">麦芽加工所</link>で<link="barley">大麦</link>から作れます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 小型樽1つあたり$5</b></indent>\n\n<i><indent=30>頭の使いすぎで活力を奪われ、食べたものを消化できず、いくら食べても力がつかない。そんなときがあります。放っておけば衰弱の種をまくことになり、やがて病の花が咲くでしょう。今すぐ手を打ちましょう！パブスト麦芽エキス――「最高」の強壮剤。</i></indent>\n<indent=40>――パブスト麦芽強壮剤の広告</indent>
+info.apple-juice.name	リンゴ果汁
+info.apple-juice.desc	誰でも知っているちょっとしたコツさえあれば、リンゴ果汁は簡単にシードルに変わります。\n\nリンゴから造るブランデーとシードルは、かつてアメリカで最もありふれた酒でした。どこにでもある素朴なリンゴを使って、今度はあなたが売り物の<link="cider">シードル</link>を仕込む番です。<link="conversion-apple-juice">リンゴ圧搾機</link>で、<link="apples">リンゴ</link>と<link="half-barrel">小型樽</link>から作れます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 小型樽1つあたり$8</b></indent>\n\n<i><indent=30>コネチカット州ニューヘイブン郡のある紳士が先ごろ、見事なリンゴ園の木を切り倒すよう命じた。「リンゴを搾ればシードルになり、シードルを蒸留すれば強い酒になり、その酒を飲めば人は酔っぱらうから」だという。</i></indent>\n<indent=40>――フェニックス・ガゼット紙の禁酒運動に関する記事、1829年7月10日</indent>
+info.neutral-alcohol.name	中性アルコール
+info.neutral-alcohol.desc	飲めないように加工された、商業用・工業用のアルコールです。\n\nボルステッド法は、ウイスキーのような、飲むための酒を造ることを禁じました。けれども、工業用エタノールはあまりに多くのことに役立ち、必要とされていたため、禁止するわけにはいきませんでした。そこで法律は、合法なアルコールを飲用に適さない状態にするよう定めました。とはいえ、ムーンシャインに変えたいのであれば、元に戻すのはたやすいことです。<link="conversion-neutral-alcohol">裏部屋の簡易蒸留所</link>で、<link="corn-syrup">コーンシロップ</link>と<link="bottles">瓶</link>から作れます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ケースあたり$14</b></indent>\n\n<i><indent=30>飲用以外の目的の酒類は……製造、購入、販売、交換、輸送、輸入、輸出、配達、供給および所持することができる。ただし、本法の定めるところに限るものとし、長官は、申請に基づき、そのための許可証を発行することができる。</i></indent>\n<indent=40>――ボルステッド法 第2編第3条</indent>
+info.crocks.name	陶器の甕
+info.crocks.desc	簡単な自家製酒を造るときに使う、ごくありふれた容器です。\n\n陶器の甕は、ほとんど何にでも使われていました。安くて、たっぷり入って、運ぶのも楽です。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1つあたり$2</b></indent>\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.small-bottles.name	小瓶
+info.small-bottles.desc	強めの酒を入れる、小さな酒瓶です。\n\n小瓶は、一部の酒やその他の液体を瓶詰めするのに使います。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ケースあたり$3</b></indent>\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.bottles.name	瓶
+info.bottles.desc	普通の大きさの瓶です。\n\n瓶は、一部の酒やその他の液体を製造、輸送、保管するのに使います。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ケースあたり$5</b></indent>\n\n<i><indent=30>ドラムを叩け、バンジョーをかき鳴らせ、長く涼やかにうねるサクソフォンをむせび泣かせろ。さあ始めてくれ、ジャズマンたちよ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.sugar.name	砂糖
+info.sugar.desc	学名：Saccharum officinarum\n\n酵母のごちそうです。砂糖は、酵母の増殖を促したり、酒を泡立たせたりするのに役立ちます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ケースあたり$6</b></indent>\n\n<i><indent=30>世界のために豚をほふり、道具をこしらえ、小麦を積み上げ、鉄道を手玉に取り、国じゅうの荷をさばく者。嵐のように荒々しく、たくましく、喧嘩っ早い、いかつい肩をした街よ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.hops.name	ホップ
+info.hops.desc	学名：Humulus lupulus\n\n酵母、大麦、水と合わせれば、ビールになります。ホップはビールに香りと風味を添え、仕込んだ酒をいっそうビールらしくしてくれるのです。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$25</b></indent>\n\n<i><indent=30>ホップと麦芽に、神のご加護を。</i></indent>\n<indent=40>――ドイツの乾杯の言葉</indent>
+info.spices.name	スパイス
+info.spices.desc	さまざまな酒に風味をつけるために使います。\n\nスパイスを上手に使えば、多彩な香りの酒を仕込めます。しゃれたもぐり酒場で出すカクテルや酒に、風味と個性を与えてくれるでしょう。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1箱あたり$15</b></indent>\n\n<i><indent=30><i>度を過ごした杯は、どれも呪われている。その中身は悪魔だ。</i></indent>\n<indent=40>――ウィリアム・シェイクスピア</indent>
+info.labels.name	瓶ラベル
+info.labels.desc	いろいろな酒瓶に貼れる、もっともらしいラベルです。\n\nこの偽造ラベルを貼れば、瓶の中身まで本物に見えてきます。いい酒を造るのなら、ラベルで少しばかり格を上げておいて損はありません。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1箱あたり$9</b></indent>\n\n<i><indent=30><i>ワインが入ると、妙なものが出てくる。</i></indent>\n<indent=40>――ヨハン・シラー</indent>
+info.barley.name	大麦
+info.barley.desc	学名：Hordeum vulgare\n\nビールと麦芽シロップのもとになる穀物です。大麦は食用としてもさまざまに使えますが、腕の立つ醸造家の手にかかれば、使い道はさらに広がります。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1箱あたり$9</b></indent>\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.half-barrel.name	小型樽
+info.half-barrel.desc	液体を運ぶための、小さな木の樽です。\n\n小型樽は、果汁をはじめ、あとで加工する原材料を運ぶのに使います。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1つあたり$4</b></indent>\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.corn-syrup.name	コーンシロップ
+info.corn-syrup.desc	糖分が多く、蒸留も簡単です。\n\n1920年代には、コーンシロップの工業生産はまだ目新しいものでした。それでも、たやすく発酵させて蒸留できることから、中性アルコールを造るうえで欠かせない原料になっていました。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1樽あたり$4</b></indent>\n\n<i><indent=30>神よ、私を金床に横たえたまえ。打って、叩いて、一本のバールに鍛え上げたまえ。古い壁をこじ開けさせたまえ。古い土台を持ち上げ、ゆるめさせたまえ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.grapes.name	ブドウ
+info.grapes.desc	学名：Vitis vinifera\n\nつるに実る果実です。人類は何千年も前から、おもにワインを造るためにブドウを育ててきました。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$2</b></indent>\n\n<i><indent=30><i>まだ熟していないブドウを欲しがるな。</i></indent>\n<indent=40>――ホラティウス</indent>
+info.apples.name	リンゴ
+info.apples.desc	学名：Malus domestica\n\nリンゴはヨーロッパの入植者とともに新大陸へ渡り、見事に根づきました。アメリカ人はリンゴからいろいろなものを造ってきました。それも、酔えるものをたくさん。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ブッシェルあたり$1</b></indent>\n\n<i><indent=30><i>リンゴこそ、果物のなかで最も気高いものに違いない。</i></indent>\n<indent=40>――ヘンリー・デイヴィッド・ソロー</indent>
+info.citrus.name	柑橘類
+info.citrus.desc	使い道いろいろ、皮まで魅力的な果物です。\n\n柑橘類の使い道はさまざまです。カクテルに添えれば味も見た目も良くなり、油分たっぷりの皮は、香りを移した酒など、いろいろな酒造りに役立ちます。\n\n\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$2</b></indent>\n\n<i><indent=30><i>知っていますか、レモンの木が茂る国を。ほの暗い葉陰に、黄金のオレンジがきらめく国を……かなたへ、かなたへ、ああ、愛しい人よ、あなたとともに飛んでゆきたい！</i></indent>\n<indent=40>――ヨハン・ヴォルフガング・フォン・ゲーテ</indent>
+info.fruit-other.name	果物
+info.fruit-other.desc	糖分さえたっぷり含んでいれば、発酵するはずです。\n\nさまざまな果物が、市場や卸売業者など、街じゅうの売り手からブッシェル単位で手に入ります。しかるべき知識があれば、なんの変哲もないベリーや核果も、蒸留して各種の酒に変えたり、果実の香りを移した多彩な酒に仕立てたりできるでしょう。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ブッシェルあたり$4</b></indent>\n\n<i><indent=30><i>みずみずしい秋の果実をくれ。果樹園で赤く熟れた実を。</i></indent>\n<indent=40>――ウォルト・ホイットマン</indent>
+info.wheat.name	小麦
+info.wheat.desc	学名：Triticum aestivum\n\n想像力の乏しい人は、なんの変哲もない小麦の粒を見ても、パンや焼き菓子、パスタ、上質な小麦粉くらいしか思い浮かべません。けれども心得のある人は、何千年も人類とともに歩んできたこの穀物が、 <sprite name="res whiskey-barrel"> <link="whiskey-barrel">ウイスキー</link>をはじめとする芳醇な酒に化けることを知っています。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1袋あたり$4</b></indent>\n\n<i><indent=30><i>たった一粒の小麦でも、それを本当に理解できたなら、人は驚きのあまり死んでしまうだろう。</i></indent>\n<indent=40>――マルティン・ルター</indent>
+info.rye.name	ライ麦
+info.rye.desc	学名：Secale cereale\n\n人類は新石器時代からライ麦を育ててきました。この丈夫な穀物は、ドイツからロシア北部へと広がるヨーロッパの「ライ麦地帯」の国々で、料理に欠かせない存在です。麦芽にするのも簡単で、そこからライ麦ビールや <sprite name="res whiskey-barrel"> <link="whiskey-barrel">ウイスキー</link>が生まれます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1袋あたり$3</b></indent>\n\n<i><indent=30><i>農家は楽天家に違いない。でなければ、とっくに農家をやめている。</i></indent>\n<indent=40>――ウィル・ロジャース</indent>
+info.steel-barrels.name	スチール樽
+info.steel-barrels.desc	熱や圧力、あるいはその両方がかかる用途に使います。\n\n木の樽は幅広く使えますが、熱に弱く、圧力のかかった液体を入れておくこともできません。スチール樽は逆に、そうした使い方こそ大の得意です。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1樽あたり$5</b></indent>\n\n<i><indent=30><i>神よ、私を金床に横たえたまえ。打って、叩いて、一本のバールに鍛え上げたまえ。古い壁をこじ開けさせたまえ。古い土台を持ち上げ、ゆるめさせたまえ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.beer-keg.name	樽ビール
+info.beer-keg.desc	スチール樽に詰めて、保管と輸送の場所を節約したビールです。\n\n瓶ビールは儲かりますが、しまっておくにはかなりの場所を取ります。そのうえ運ぶのに手間がかかり、人目もずいぶん引いてしまいます。その点、樽ならこうした問題の多くが片づき、途方もない数の瓶も要りません。総じて、ビールを造るならこちらのほうが賢いやり方です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1樽あたり$120</b></indent>\n\n<i><indent=30><i>私は民衆を固く信じている。真実を知らされれば、彼らは国のいかなる危機にも立ち向かってくれる。大切なのは、本当の事実を届けることだ。それと、ビールを。</i></indent>\n<indent=40>――エイブラハム・リンカーン</indent>
+info.whiskey-bottled.name	瓶入りウイスキー
+info.whiskey-bottled.desc	大麦やライ麦のほか、見た目と味がそれらしくなるなら、手元にあるものを何でも使って造る、色の濃い酒です。\n\nウイスキーは、造るほうも飲むほうも、大西洋の両側で長い歴史を持っています。人気が高いのも当然でしょう。いえ、禁酒法の前までは高かった、と言うべきでしょうか。即席ウイスキー蒸留器があれば、瓶入りで少しずつ造れます。 <sprite name="res whiskey-barrel"> <link="whiskey-barrel">樽入りウイスキー</link>が手に入れば、瓶詰め設備で瓶入りウイスキーにすることも可能です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$45</b></indent>\n\n<i><indent=30><i>いかさま師と、泥棒と、喧嘩屋と、飲んべえに乾杯！だますなら、死神をだませ。盗むなら、女の心を盗め。戦うなら、兄弟のために戦え。そして飲むなら、どうか私と一緒に飲んでくれ。</i></indent>\n<indent=40>――アイルランドの乾杯の言葉</indent>
+info.brandy-bottled.name	瓶入りブランデー
+info.brandy-bottled.desc	果物を蒸留した、喉が焼けるほど強い酒です。\n\nブランデーは、糖分の多い果物ならほぼ何からでも造れますし、実際、何からでも造られています。即席ブランデー蒸留器があれば、瓶入りで少しずつ造れます。 <sprite name="res brandy-barrel"> <link="brandy-barrel">樽入りブランデー</link>が手に入れば、瓶詰め設備で瓶入りブランデーにすることも可能です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$30</b></indent>\n\n<i><indent=30><i>ブランデー【名詞】雷鳴と稲妻を一、悔恨を一、血みどろの殺人を二、死と地獄と墓場を一、澄ましたサタンを四の割合で配合したリキュール。</i></indent>\n<indent=40>――アンブローズ・ビアス</indent>
+info.vodka-bottled.name	瓶入りウォッカ
+info.vodka-bottled.desc	ブランデーと同じく、発酵するものならほぼ何からでも造れる、無色透明の強い酒です。\n\nウォッカは、中欧や東欧からの移民とともにやって来ました。濾過と蒸留を何度も重ねた極上品は、喉に心地よい熱さを残し、数々の見事なカクテルの土台になります。出来の悪いものはというと……まあ、翌朝になればわかるでしょう。即席ウォッカ蒸留器があれば、瓶入りで少しずつ造れます。 <sprite name="res vodka-barrel"> <link="vodka-barrel">樽入りウォッカ</link>が手に入れば、瓶詰め設備で瓶入りウォッカにすることも可能です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$35</b></indent>\n\n<i><indent=30><i>ウォッカの飲み方を知っている人間がいる。飲み方を知らないくせに、それでも飲む人間がいる。前者は悲しみからも喜びからも楽しみを得る。後者は、飲み方も知らずにウォッカを飲むすべての者に代わって苦しむのだ。</i></indent>\n<indent=40>――イサーク・バーベリ</indent>
+info.rum-bottled.name	瓶入りラム
+info.rum-bottled.desc	糖蜜など、砂糖作りの副産物から造られるラムは、なかなかの人気者です。\n\n新大陸の砂糖作りは、もともとただ一つの目的のために行われていました――ラムです。この刺激的な酒は今や、流行のカクテルや飲み物の多くを支える屋台骨になっています。即席ラム蒸留器があれば、瓶入りで少しずつ造れます。 <sprite name="res barrel-rum"> <link="rum-barrel">樽入りラム</link>が手に入れば、瓶詰め設備で瓶入りラムにすることも可能です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$28</b></indent>\n\n<i><indent=30><i>ラムと真の信仰ほど心を鎮めてくれるものは、間違いなく、ほかにない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.whiskey-barrel.name	樽入りウイスキー
+info.whiskey-barrel.desc	ウイスキー蒸留器で穀物から造ります。\n\n裏稼業が十分な規模と技術を備えれば、大型のウイスキー蒸留器を据えて、 <sprite name="res wheat"> <link="wheat">小麦</link>や <sprite name="res rye"> <link="rye">ライ麦</link>を、大樽いっぱいのウイスキーに変えられるようになります。できた樽は、やり手の密売人にそのまま売ってもかまいません。あるいは瓶詰め設備に運んで <sprite name="res bottles"> <link="bottles">瓶</link>に詰め、 <sprite name="res labels"> <link="labels">ラベル</link>をぺたりと貼り、喉を渇かせた客に <sprite name="res whisky"> <link="whiskey-bottled">瓶入りウイスキー</link>として売ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1樽あたり$2,000</b></indent>\n\n<i><indent=30>蛇に噛まれたときに備えて、いつもウイスキーの大瓶を持ち歩くべし。さらに、いつも小さな蛇も持ち歩くべし。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.brandy-barrel.name	樽入りブランデー
+info.brandy-barrel.desc	ブランデー蒸留器で果物から造ります。\n\n裏稼業が十分な規模と技術を備えれば、大型のブランデー蒸留器を据えて、 <sprite name="res fruit"> <link="fruit-other">果物</link>を、大樽いっぱいのブランデーに変えられるようになります。できた樽は、やり手の密売人にそのまま売ってもかまいません。あるいは瓶詰め設備に運んで <sprite name="res bottles"><link="bottles">瓶</link>に詰め、 <sprite name="res labels"> <link="labels">ラベル</link>をぺたりと貼り、喉を渇かせた客に <sprite name="res brandy"> <link="brandy-bottled">瓶入りブランデー</link>として売ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1樽あたり$1,200</b></indent>\n\n<i><indent=30>クラレットは少年の酒、ポートは大人の男の酒。だが、英雄たらんとする者はブランデーを飲まねばならない。</i></indent>\n<indent=40>――サミュエル・ジョンソン</indent>
+info.vodka-barrel.name	樽入りウォッカ
+info.vodka-barrel.desc	ウォッカ蒸留器で大麦から造ります。\n\n裏稼業が十分な規模と技術を備えれば、大型のウォッカ蒸留器を据えて、 <sprite name="res barley"><link="barley">大麦</link>を、大樽いっぱいのウォッカに変えられるようになります。できた樽は、やり手の密売人にそのまま売ってもかまいません。あるいは瓶詰め設備に運んで <sprite name="res bottles"><link="bottles">瓶</link>に詰め、 <sprite name="res labels"><link="labels">ラベル</link>をぺたりと貼り、喉を渇かせた客に <sprite name="res vodka"> <link="vodka-bottled">瓶入りウォッカ</link>として売ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1樽あたり$1,000</b></indent>\n\n<i><indent=30>溺れたいのが愛なのか、ウォッカなのか、それとも海なのか、もう自分でもわからない。</i></indent>\n<indent=40>――フランツ・カフカ</indent>
+info.rum-barrel.name	樽入りラム
+info.rum-barrel.desc	ラム蒸留器で砂糖から造ります。\n\n裏稼業が十分な規模と技術を備えれば、大型のラム蒸留器を据えて、 <sprite name="res sugar"> <link="sugar">砂糖</link>を、大樽いっぱいのラムに変えられるようになります。できた樽は、やり手の密売人にそのまま売ってもかまいません。あるいは瓶詰め設備に運んで <sprite name="res bottles"><link="bottles">瓶</link>に詰め、 <sprite name="res labels"><link="labels">ラベル</link>をぺたりと貼り、喉を渇かせた客に <sprite name="res rum"> <link="rum-bottled">瓶入りラム</link>として売ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1樽あたり$800</b></indent>\n\n<i><indent=30>彼らの声には、どこかラムを思わせる響きがあった。</i></indent>\n<indent=40>――ロバート・ルイス・スティーヴンソン</indent>
+info.cigarettes.name	紙巻きタバコ
+info.cigarettes.desc	密輸タバコは、地元の店主に取り入るうまい手になります。\n\n紙巻きタバコは税金が高いため、南部の工場から街へこっそり運び込む品としてはうってつけです。ときには、街角のごろつきが出どころを見つけてくることもあります。友人やつてを頼ることもあれば、トラックや貨車にあるのを「たまたま見つけた」だけのことも。どう手に入れたにせよ、これを使えば店主の <sprite name="ui pip social"> <link="relationships">信頼</link>を得て、 <sprite name="ui tickets"> <link="favors">貸しの一つや二つ</link>は作れるでしょう。\n\n<i><indent=30><i>紙巻きタバコは、完璧な快楽の完璧な見本だ。このうえなく甘美で、しかも満たされないままにしてくれる。これ以上、何を望むというのか？</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.corn.name	トウモロコシ
+info.corn.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nしかるべき知識があれば、トウモロコシは <sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>、 <sprite name="res corn whiskey"> <link="corn-whiskey">コーンウイスキー</link>、 <sprite name="res bourbon"> <link="bourbon">バーボン</link>など、さまざまな強い酒に変わります。\n\n<i><indent=30><i>穀物が絶えるのは、その都市に復讐の矛先が向けられたしるしである。</i></indent>\n<indent=40>――シュメールのことわざ</indent>
+info.corn-whiskey.name	コーンウイスキー
+info.corn-whiskey.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n<sprite name="res corn"> <link="corn">トウモロコシ</link>には糖分がたっぷり含まれています。糖分の多いものはたいていよく発酵し、発酵したものは蒸留すれば酒になります。実のところ、アメリカ人はトウモロコシを育て始めたころからずっと、それでウイスキーを造ってきました。家畜置き場など、トウモロコシを仕入れられる場所が街にあるなら、いかにも新大陸らしいこの酒に挑んでみてはどうでしょう。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$26</b></indent>\n\n<i><indent=30><i>連中は平然と飲む。誘ってくれるなら、誰とでも飲む。</i></indent>\n<indent=40>――アーテマス・ウォード</indent>
+info.bourbon.name	バーボン
+info.bourbon.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n「ブルーグラスの州」ことケンタッキーは、絵のように美しい馬の牧場と、1875年から続く名高い競馬、そしてバーボンのふるさとです。禁酒法の時代、「薬用ウイスキー」の販売を申請した会社は6社。そのうち4社がケンタッキー州にありました。それどころか、禁酒法以前のアメリカのウイスキーの80%は、オハイオ川のすぐ向こう岸にあるシンシナティから、数百マイル以内の場所で造られていたのです。ケンタッキーの人を見つけて親しくなれば、 <sprite name="res corn"> <link="corn">トウモロコシ</link>と <sprite name="res oak-barrels"> <link="oak-barrels">オーク樽</link>、それに少しの <sprite name="res food-dye"> <link="food-dyes">食用色素</link>を使った造り方まで教えてくれるかもしれません。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$64</b></indent>\n\n<i><indent=30><i>銃とトランプひと組とウイスキーの壺を持っていないケンタッキー男など、生まれてこのかた見たことがない。</i></indent>\n<indent=40>――アンドリュー・ジャクソン</indent>
+info.english-gin.name	イギリス産ジン
+info.english-gin.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nすっきりと切れ味がよく、ジュニパーベリーが香る、イギリスからの輸入品です。ロンドンが「ジン狂い」に沸いた時代にはどこにでもあふれ、1パイントあたりの値段はビールより安かったといいます。今では地元で造れるものとたいした違いはありません。それでも、その物語だけで人気の輸入品となり、高級なサパークラブやホテルが惜しみなく金を払います。\n\nロンドン・ドライからプリマス・ジンまで、イギリス人のジンへのこだわりは数え切れず、それが名声を支えています。街の得意客に売りさばきたいなら、イギリス生まれの協力者の手を借りて、海の向こうから密輸しなければなりません。\n\n<indent=10><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$90</b></indent>\n\n<indent=20><i>人生とは、金箔で包まなければ誰にも飲み下せない丸薬である。</i></indent>\n<indent=40>――サミュエル・ジョンソン</indent>
+info.scotch-whiskey.name	スコッチウイスキー
+info.scotch-whiskey.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nスコットランドで蒸留し、オーク樽で少なくとも3年は熟成させた本物のスコッチは、種類が豊富で、誰もが欲しがる品です。たしかに、似たような酒は地元でも造れます。しかし、何世代にもわたる経験のおかげで、スコットランドからの輸入品は熟成も洗練も一枚上手。買えるだけの金がある富裕層にとっては、話の種としても申し分ありません。\n\n厳しい規制には慣れっこのスコットランドの蒸留業者は、税務官の目を逃れて仕事場を隠すすべを、代々磨いてきました。いずれにせよ、この由緒ある酒をアメリカの岸まで運び込んで客に売るには、地元に住むスコットランド人の助けが必要です。\n\n<indent=10><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$110</b></indent>\n\n<indent=20><i>ウィンストン・S・チャーチル閣下には、とりわけ食事の際に、アルコール飲料の摂取が必要である。</i></indent>\n<indent=40>――オットー・C・ピックハート、アメリカでの医師の診断書、1932年</indent>
+info.irish-whiskey.name	アイリッシュウイスキー
+info.irish-whiskey.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nこの人気の酒の味は、禁酒法以前から大勢に知られ、愛されてきました。あの懐かしい味のためなら、客は大枚をはたきます。世界最古のウイスキーの伝統が生んだアイルランドの酒は、手に入りさえすれば引っ張りだこ。ありがたいことに、禁酒法以前は最大の得意先だったこの市場に、ぜひとも戻りたいと願うアイルランドの蒸留業者は大勢います。\n\nアイリッシュウイスキーを手に入れるには、地元に住むアイルランド人に頼んで、故郷の蒸留業者に渡りをつけてもらう必要があります。けれども、いったん届いてしまえば、地元の店や高級なホテル、レストランのなかに、買い手はいくらでも見つかるでしょう。\n\n<indent=10><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$100</b></indent>\n\n<indent=20><i>イシュケ・バハ</i></indent>\n<indent=40>「命の水」を意味する、アイルランド語でのウイスキーの元の呼び名</indent>
+info.german-schnapps.name	ドイツ産シュナップス
+info.german-schnapps.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n無色透明でフルーティー、そしてアルコールはたっぷり。発酵させた果物とハーブの浸出液から、ドイツで造られるリキュールです。果物のシロップを使い、度数も控えめのまがい物を造るのは簡単です。しかし、本場ドイツの味にかなうものはなく、上客はその違いを味わうために金を払います。\n\nシュナップスの風味は、蒸留に使う果物によって変わります。ヨーロッパでは氷にそのまま注いで飲むのが流儀で、まれに、よく晴れた冬の日に体を温める一杯としてあおることもあります。どんな飲み方をされるにせよ、この酒を輸入し、喉を渇かせたホテルやサパークラブに売るには、地元に住むドイツ人の助けが必要です。\n\n<indent=10><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$95<b></indent>\n\n</indent=20><i>どこが悪かろうと、シュナップスを小さなグラスで一杯やれば、たちどころに治ったものだ。</i></indent>\n<indent=40>――モリー・ピコン</indent>
+info.caribbean-rum.name	カリブ産ラム
+info.caribbean-rum.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n砂糖作りの副産物である糖蜜から造られるラムは、きりっと辛口のもの、甘いもの、色の濃いものとさまざまです。カクテルにいくらでも使えますし、そのままちびちびやるのもいいでしょう。禁酒法の時代には品薄で値が跳ね上がり、まともな仕入れ先をつかんだ者には思わぬ大金が転がり込みます。\n\n陸で喉を渇かせている客にラムを売るには、地元に住むカリブの島々出身の協力者の手を借り、誰にも見つからずに島からアメリカの岸まで運び込む手立てを見つけなければなりません。けれども、手に入れさえすれば、地元のホテルやレストランにいい値で売れます。\n\n<indent=10><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$90</b></indent>\n\n<indent=20><i>糖蜜がアメリカ独立に欠かせない材料だったと打ち明けるのを、なぜ恥じねばならないのか、私にはわからない。偉大な出来事の多くは、はるかに小さな原因から生じてきたのだ。</i></indent>\n<indent=40>――ジョン・アダムズ</indent>
+info.ice.name	氷
+info.ice.desc	氷は物を冷やすだけでなく、工業用としても幅広く使われます。\n\n20世紀の初め、「冷たい革命」が起こりました。ついこのあいだまで、大量の氷を手に入れるには、凍った湖や川から採ってくるしかありませんでした。しかも地下に蓄えておく必要があり、かなり高くつく、扱いにくい物資だったのです。ところが電気冷凍の登場で、氷もまた、工場で次々と生み出せるものになりました。氷は、さまざまな高級酒や <sprite name="res apple-jack"> アップルジャックを造るのに役立ちます。扱っている店から買えますが、もっと安定して手に入れたいなら、自前の製氷所を構えるのも手です。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1トレイあたり$2</b></indent>\n\n<i><indent=30><i>文明は蒸留とともに始まる。</i></indent>\n<indent=40>――ウィリアム・フォークナー</indent>
+info.applejack.name	アップルジャック
+info.applejack.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n発酵とは、穀物や果物、野菜の糖分からアルコールを生み出す魔法です。普通は、ワインやビールのように発酵した液体をそのまま飲むか、ウイスキーやラムなどのように蒸留します。けれども、アルコールを取り出す方法はもう1つあります。「ジャッキング」、つまり凍結濃縮です。材料（ここでは <sprite name="res apple-juice"> <link="apple-juice">リンゴ果汁</link>）を発酵させてから何度も凍らせ、そのたびに、凍った水分を取り除いていきます。あとに残るのは、繰り返すほどに強くなる酒、アップルジャックです。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 甕1つあたり$20</b></indent>\n\n<i><indent=30><i>霜はひそやかな務めを果たす。風の助けひとつ借りずに。</i></indent>\n<indent=40>――サミュエル・テイラー・コールリッジ</indent>
+info.plums.name	プラム
+info.plums.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nプラムにはたくさんの品種があり、そのほとんどから見事なブランデーが造れます。国によってスリヴォヴィッツなどさまざまに呼ばれるこの酒は、南ヨーロッパでは <sprite name="res rakija"> <link="rakija">ラキヤ</link>の名で知られ、その製法は移民とともにアメリカ大陸へ渡ってきました。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1ブッシェルあたり$6</b></indent>\n\n<i><indent=30><i>どの木も、たわわに実った美しい果実を目の前に垂らし、私を誘った。すると、もぎ取って食べたいという思いが、にわかに胸に湧き起こった。</i></indent>\n<indent=40>――ジョン・ミルトン</indent>
+info.rakija.name	ラキヤ
+info.rakija.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n季節と土地に恵まれて <sprite name="res plums"> <link="plums">プラム</link>がどっさり実ったら、いよいよラキヤ造りの始まりです。南ヨーロッパの移民がアメリカに持ち込んだこの強烈な酒の魅力は、もとの民族の枠を越えて広がってきました。ラキヤの名が知られた都市なら、蒸留するのも売りさばくのも簡単です。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$30</b></indent>\n\n<i><indent=30><i>子どもと愚か者と酔っぱらいは、真実を語る。</i></indent>\n<indent=40>――クロアチアのことわざ</indent>
+info.champagne.name	シャンパン
+info.champagne.desc	きらめく泡をまとったワインです。この高級酒は、街の一流レストランやホテルで高値がつきます。\n\nシャンパンの栓がポンと抜け、泡立つワインがあふれ出す――それは昔から、祝いの席の始まりを告げる合図でした。禁酒法の暗い時代になっても、人生の喜ばしい節目には同じ光景が繰り返されています。ただ、今のシャンパンはほんの少しばかり違法だというだけです。密輸業者から手に入れるほか、しかるべきスキルがあれば自前の設備で造ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$50</b></indent>\n\n<i><indent=30><i>私が断っているのはビールだけだ。シャンパンまで断った覚えはない。</i></indent>\n<indent=40>――ジョージ・バーナード・ショー</indent>
+info.cordials.name	リキュール
+info.cordials.desc	リキュールは、食後にゆっくり味わったり、カクテルに加えて一段と洗練された味に仕上げたりする酒です。この高級酒は、街の一流レストランやホテルで高値がつきます。\n\nリキュールは、秘伝の製法と、それぞれの国で長く愛されてきた味の世界です。たいていは、癖のない酒にさまざまなハーブや香料を漬け込んで造ります。街に密輸するほか、しかるべきスキルがあれば自前の設備で造ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$70</b></indent>\n\n<i><indent=30><i>マティーニは、ソネットに匹敵する完璧さを備えた、唯一のアメリカの発明である。</i></indent>\n<indent=40>――H・L・メンケン</indent>
+info.dark-rum.name	スパイスト・ラム
+info.dark-rum.desc	色濃く芳醇なスパイスト・ラムは、カクテルに深く複雑な、満足のいく味わいをもたらします。引く手あまたのこの酒には、一流レストランやホテルが高値を払います。\n\n植民地時代にまでさかのぼる伝統を持つこの濃い色のラムは、昔からずっと人気の的でした。たっぷりのスパイスト・ラムなしには、上等なパンチは決して完成しません。密輸で手に入れるほか、しかるべきスキルがあれば自分で造ることもできます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$85</b></indent>\n\n<i><indent=30><i>ワインには知恵がある。ビールには自由がある。水には細菌がいる。</i></indent>\n<indent=40>――ベンジャミン・フランクリン</indent>
+info.aged-whiskey.name	熟成ウイスキー
+info.aged-whiskey.desc	熟成が生んだオークの香りと複雑な風味に満ちたこのウイスキーには、レストランやクラブ、ホテルが高値をつけます。\n\nウイスキーをオーク樽で寝かせると、アルコールと木が作用し合い、複雑な風味が加わります。口当たりはまろやかになり、香りは豊かに立ちのぼり、余韻は長く舌に残る。まさに気品ある酒です。街の外から仕入れるか、スキルを学んで自分で造りましょう。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$90</b></indent>\n\n<i><indent=30><i>何事も過ぎれば毒だ。だが、うまいウイスキーは、過ぎるくらいでようやく足りる。</i></indent>\n<indent=40>――マーク・トウェイン</indent>
+info.gin.name	ジン
+info.gin.desc	多くのカクテルに欠かせない酒です。「いい品」を手に入れるためなら、一流の店は大枚をはたきます。\n\nトニックウォーターで割っても、シェイクしてマティーニにしても、ステアしてギムレットにしてもいい。どこででもお目にかかるこの香り高い酒は、カクテルメニューの働き者です。種々の珍しい香料やスパイスを使って造られ、飲み物に満足感のある奥深さを与えてくれます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$70</b></indent>\n\n<i><indent=30><i>芸術のための芸術など、ジンのためのジンと同じくらい意味がない。</i></indent>\n<indent=40>――W・サマセット・モーム</indent>
+info.oak-barrels.name	オーク樽
+info.oak-barrels.desc	ウイスキーやラム、一部のブランデーをじっくり熟成させるための特別な樽です。熟成のあいだに複雑な化学反応が奇跡のような変化を起こし、とげとげしいアルコールが、ゆっくり味わうにふさわしい酒に生まれ変わります。オーク樽は、 <sprite name="res aged whiskey"> <link="aged-whiskey">熟成ウイスキー</link>、 <sprite name="res dark rum"> <link="dark-rum">スパイスト・ラム</link>、一部の <sprite name="res gin"> <link="gin">ジン</link>、そして <sprite name="res bourbon"> <link="bourbon">バーボン</link>を造るのに必要です。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1樽あたり$18</b></indent>\n\n<i><indent=30><i>時間は、人生で最も貴重な硬貨だ。その使い道を決めるのは、あなた自身をおいてほかにない。他人に勝手に使われないよう、気をつけることだ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.food-dyes.name	食用色素
+info.food-dyes.desc	多くのウイスキーや熟成ブランデー、スパイスト・ラムの深いカラメル色は、長い熟成がもたらす複雑な化学反応と、秘伝の製法から生まれます。もっとも、こちらはこちらで化学の力を借りて、工業用の食用色素を加えるだけという手もあります。食用色素は偽造酒の造り手には天の恵みで、偽の酒を高値で売ろうというときに大いに役立ってくれるのです。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1箱あたり$15</b></indent>\n\n<i><indent=30><i>錬金術と化学を取り違えるのは誤りである。</i></indent>\n<indent=40>――フランツ・ハルトマン</indent>
+info.pipes.name	パイプ
+info.pipes.desc	<b>さまざまな設備の建設に必要な建築資材です。</b>\n\nパイプは普段、街じゅうに水をめぐらせ、家や店や工場に送り込むといった、暮らしのために使われます。けれども、大量の液体を動かす必要がある場面なら、ほかにもいろいろと出番があるものです。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$30</b></indent>
+info.lumber.name	木材
+info.lumber.desc	<b>さまざまな設備の建設に必要な建築資材です。</b>\n\n人類が簡素な小屋を建て始めて以来、板材をはじめとする木材は、ずっと建築の大黒柱でした。安くて軽く、手に入れやすい材料で、内装にも外装にも使えます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$30</b></indent>
+info.bricks.name	レンガ
+info.bricks.desc	<b>さまざまな設備の建設に必要な建築資材です。</b>\n\n20世紀の初め、アメリカの都市の広がりを文字どおり土台から支えたのが、粘土を焼いたレンガでした。さまざまな酒造りにとっても、しっかりした土台になってくれます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$35</b></indent>
+info.sheet-metal.name	板金
+info.sheet-metal.desc	<b>さまざまな設備の建設に必要な建築資材です。</b>\n\n薄くて軽く、しかも丈夫。この金属の板は、酒造りの設備を建てるときに大いに役立ちます。とりわけ、蒸留器や大きめの施設では重宝するでしょう。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$35</b></indent>
+info.furniture.name	家具
+info.furniture.desc	<b>さまざまな設備の建設に必要な建築資材です。</b>\n\n簡単な密売なら、簡素なカウンターや裏部屋だけでも営めます。しかし、もっと手の込んだ、もっと儲かるもぐり酒場や飲み屋を構えるには、バーカウンターやテーブル、椅子など、必要な家具をそろえなければなりません。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 木箱1つあたり$25</b></indent>
+info.canadian-whiskey.name	カナディアンウイスキー
+info.canadian-whiskey.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nカナディアンウイスキーは、そのまま飲んでも、上等なカクテルの材料にしても喜ばれる、人気の一杯です。\n\n禁酒法の時代、アメリカの蒸留所はどこも商売を禁じられました。けれども国境の北側（デトロイトから見れば南側）の造り手たちは仕事を続け、カナダの穀物の恵みから、誰もが欲しがる酒を生み出したのです。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$60</b></indent>\n\n<indent=30><i>カナダの冬を生き延びるには、真鍮の体とガラスの目、それにブランデーでできた血が要る。</i></indent>\n<indent=40>――ルイ・アルマン・ド・ロム・ダルス・ラオンタン</indent>
+info.fruit-wine.name	フルーツワイン
+info.fruit-wine.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nブドウ以外の <sprite name="res fruit"> <link="fruit-other">果物</link>も、その多くはたやすく発酵してワインになります。 <sprite name="res sugar"> <link="sugar">砂糖</link>を少しばかり足して後押ししてやれば、なおさらです。\n\nミシガンのように、果樹園は豊富でもブドウには厳しい土地では、いろいろな果物からワインを造れます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$18</b></indent>\n\n<indent=30><i>麗しき半島を求めるならば、あたりを見渡せ。</i></indent>\n<indent=40>――ミシガン州の標語</indent>
+info.gasoline.name	ガソリン
+info.gasoline.desc	便利な燃料です。機械を動かすのに使えるほか、溶剤として役立つこともあります。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1樽あたり$8</b></indent>\n\n<indent=30><i>特許カゼリン油は、安全にして経済的、しかもまばゆいばかり……強力な人工の明かりとして長らく待ち望まれてきた条件を、すべて備えております。</i></indent>\n<indent=40>――ジョン・カッセル</indent>
+info.barrels.name	樽
+info.barrels.desc	興味深い液体を運んだり、蓄えたり、<i>発酵させたり</i>するのにぴったりの、大きな木の樽です。\n\n一部の設備の建設と、酒の生産に使います。\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 1つあたり$3</b></indent>\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.paper.name	紙
+info.paper.desc	工業用の紙です。簡単に偽造ラベルに変身し、あなたの造るさまざまな酒の格を上げてくれます。\n\nラベルの生産に使います。\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 1束あたり$10</b></indent>\n\n<i><indent=30><i>ワインが入ると、妙なものが出てくる。</i></indent>\n<indent=40>――ヨハン・シラー</indent>
+info.jewelry.name	宝石
+info.jewelry.desc	カットされ、磨き上げられてきらめく結晶には、何千年も昔から高い値がついてきました。それだけではさほど役に立ちませんが、金持ちはため込むのが――そして買うのも――大好きです。もし運よく宝石が転がり込んできたら、故買屋を通して高値でさばける見込みは十分にあります。\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 普通の店では売り買いできません</b></indent>\n\n<i><indent=30><i>……磨かれた銀に、彫金を施した黄金、結婚の指輪、高価な愛の飾り。宝石店の窓辺にきらめくそれらに、私たちは心地よく目をくらまされる。</i></indent>\n<indent=40>――ナサニエル・ホーソーン</indent>
+info.homemade-brandy.name	自家製ブランデー
+info.homemade-brandy.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n果物と水と火さえ手に入れば、きりっとうまい自宅仕込みのブランデーまで、あと一歩です。<link="production-homemade-brandy">自家製ブランデー蒸留器</link>があれば造れます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$18</b></indent>\n\n<i><indent=30><i>どの木も、たわわに実った美しい果実を目の前に垂らし、私を誘った。すると、もぎ取って食べたいという思いが、にわかに胸に湧き起こった。</i></indent>\n<indent=40>――ジョン・ミルトン</indent>
+info.amaretto.name	アマレット
+info.amaretto.desc	<b>地域限定の品で、手に入らない都市もあります。</b> <sprite name="res nuts"> <link="nuts">ナッツ</link>と <sprite name="res sugar"> <link="sugar">砂糖</link>から造る、甘いリキュールです。ほどよい苦みが甘さと釣り合い、カクテルの材料として引く手あまた。<link="amaretto-still">アマレット蒸留器</link>で造れます。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$32</b></indent>\n\n<i><indent=30><i>この地の最良の産物を……贈り物として携えていきなさい。香油を少しと蜂蜜を少し、香料と没薬、ピスタチオの実とアーモンドを。</i></indent>\n<indent=40>――『創世記』</indent>
+info.nuts.name	ナッツ
+info.nuts.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nナッツは、たんぱく質と糖分がぎゅっと詰まった、栄養価の高い食べ物です。<link="amaretto-still">アマレット蒸留器</link>でさらに <sprite name="res sugar"> <link="sugar">砂糖</link>を足してやれば、引く手あまたの <sprite name="res amaretto"> <link="amaretto">アマレット</link>になります。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1袋あたり$12</b></indent>\n\n<i><indent=30><i>この地の最良の産物を……贈り物として携えていきなさい。香油を少しと蜂蜜を少し、香料と没薬、ピスタチオの実とアーモンドを。</i></indent>\n<indent=40>――『創世記』</indent>
+info.absinthe.name	アブサン
+info.absinthe.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\n<link="absinthe-still">アブサン蒸留器</link>に、 <sprite name="res wheat"> <link="wheat">小麦</link>と、秘密の組み合わせの <sprite name="res herbs"> <link="herbs">ハーブ</link>を入れて造る伝説の酒です。この新商品をメニューに載せた店には、街じゅうの芸術家や上流階級が押し寄せるでしょう。\n\n<indent=15><b>基本価格\n<sprite name="ui sell"> 1ケースあたり$60</b></indent>\n\n<i><indent=30><i>一杯のアブサンと夕焼けのあいだに、いったい何の違いがあるというのか？</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.herbs.name	ハーブ
+info.herbs.desc	<b>地域限定の品で、手に入らない都市もあります。</b>\n\nハーブは魔法の植物です。薬効があり、あらゆる食べ物や飲み物に独特で繊細な風味を添えることから、古くから使われてきました。<link="absinthe-still">アブサン蒸留器</link>で <sprite name="res absinthe"> <link="absinthe">アブサン</link>を造るときには、とりわけ役に立ちます。\n\n<indent=15><b>基本価格\n<sprite name="ui buy"> 1箱あたり$10</b></indent>\n\n<i><indent=30><i>ハーブは医者の友であり、料理人の誇りである。</i></indent>\n<indent=40>――カール大帝</indent>
+info.nalewka.name	ナレフカ
+info.nalewka.desc	<b>ポーランド系の組織だけが造れる特産品です。</b>\n<i>「ポーランド系組織」コンテンツパックが必要です。</i>\n\nハーブや果物、ベリーを漬け込み、ありふれたウォッカにひと味違う風味をほんのりとまとわせます。専用の<link="nalewka-production">ナレフカ製造所</link>で造ります。
+info.german-lager.name	ドイツ風ラガー
+info.german-lager.desc	<b>ドイツ系の組織だけが造れる特産品です。</b>\n<i>「ドイツ系組織」コンテンツパックが必要です。</i>\n\n密造ビールを時間をかけてとことん冷やすと、より澄んで、きりっとしたラガーになります。専用の<link="lager-production">ドイツ風ラガー製造所</link>で造ります。
+info.grappa.name	グラッパ
+info.grappa.desc	<b>イタリア系の組織だけが造れる特産品です。</b>\n<i>「イタリア系組織」コンテンツパックが必要です。</i>\n\nワイン造りのあとに残るブドウの皮などの搾りかすも、熱を加えて蒸留すれば、そこからさらにイタリア伝統の酒が造れます。専用の<link="grappa-production">グラッパ製造所</link>で造ります。
+info.blended-whisky.name	ブレンデッドウイスキー
+info.blended-whisky.desc	<b>アイルランド系の組織だけが造れる特産品です。</b>\n<i>「アイルランド系組織」コンテンツパックが必要です。</i>\n\n2種類の異なるウイスキーを混ぜ合わせ、双方のいいところを兼ね備えた一杯に仕立てます。専用の<link="blended-whiskey-production">ブレンデッドウイスキー製造所</link>で造ります。
+info.weapon-bat.name	野球バット
+info.weapon-bat.desc	本来はスポーツに使う太い木のバットですが、あなたに手を出すとどうなるかを敵に思い出させるという、なんとも都合のいい使い道がもう1つあります。いささか荒っぽいのは否めませんが、持ち歩いても違法にならない野球バットは、下っ端ギャングのお手ごろな武器です。\n\n最小ダメージ：10／最大ダメージ：30\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 1本あたり$5</b></indent>
+info.weapon-billy-club.name	棍棒
+info.weapon-billy-club.desc	野球バットに似ていますが、使い道についてはもう少し正直です。腕の立つ者が振れば、より重く、より容赦なく効きます。ただし、まだ買収していない警官に言い訳するのは少々骨が折れるでしょう。\n\n最小ダメージ：20／最大ダメージ：50\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 1本あたり$20</b></indent>
+info.weapon-crowbar.name	バール
+info.weapon-crowbar.desc	建てるにも壊すにも、まじめな人々が汗水流して手に入れた品を頂戴するにも、いざというとき役に立ちます。持ち歩いてもまったく合法ですが、必要とあらば、頭をぶん殴るのにうってつけの鈍器に早変わりします。\n\n最小ダメージ：20／最大ダメージ：40\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 1束あたり$10</b></indent>
+info.weapon-colt.name	コルト拳銃
+info.weapon-colt.desc	もっとかさばる代物に手を出さないかぎり、威力も音もこれ以上は望めません。このリボルバーがあれば、組織のどんな武闘係もたちまち脅威に変わります。接近戦用の武器ほど静かでも手軽でもありませんが、最大の威力はその上を行きます。\n\n最小ダメージ：40／最大ダメージ：60\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 売り買いできません</b></indent>
+info.weapon-winchester.name	ウィンチェスター銃
+info.weapon-winchester.desc	やかましくて、当たれば命取り。こっそり事を運ぶのに向いた武器とは言えませんが、警官がすでに目をつぶると決めているときには最高です。煙の出るほうは、くれぐれも仲間に向けないように。\n\n最小ダメージ：50／最大ダメージ：100\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 売り買いできません</b></indent>
+info.weapon-thompson.name	トンプソン短機関銃
+info.weapon-thompson.desc	射撃の練習なんて面倒だ、というときのための銃です。大勢の敵と渡り合うには抜群ですが、狙いすました一発となると、さほど得意ではありません。腕の立つ者に持たせれば、あなたはたちまち、街じゅうから恐れられる存在にのし上がるでしょう。\n\n最小ダメージ：60／最大ダメージ：100\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 売り買いできません</b></indent>
+info.weapon-pistol.name	小型拳銃
+info.weapon-pistol.desc	ポケットに収まる小ささと、頼りになる働きぶりで知られています。ほかの銃ほどの威力はありませんが、銃を持っていてはいけない場所に忍び込むときにはもってこいです。\n\n最小ダメージ：40／最大ダメージ：90\n\n<indent=10><b>基本価格\n<sprite name="ui buy"> 売り買いできません</b></indent>
+info.weapon-switchblade.name	飛び出しナイフ
+info.weapon-switchblade.desc	人目を引くことはあまりありませんが、それでも命を奪うには十分。飛び出しナイフは定番中の定番、甘く見てはいけません。使い手しだいでは、言いたいことを相手に突きつけるのに、これ一本で事足ります。\n\n最小ダメージ：5／最大ダメージ：35\n\n<indent=10><b>基本価格\n<sprite name="ui buy">1本あたり$80</b></indent>
+info.homebooze-brick-wine.name	裏部屋のブリックワイン製造設備
+info.homebooze-brick-wine.desc	<indent=10>濃縮ブドウ果汁と陶器の甕からブリックワインを造ります。\n<b><sprite name="res grape-juice"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res brick-wine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill brick-wine"> <link="brick-wine-making">ブリックワイン造り</link>、  <sprite name="res cash">700、  <sprite name="res lumber"> 4</indent>\n\n設置して<link="grape-juice">濃縮ブドウ果汁</link>と<link="crocks">陶器の甕</link>を供給すると、<link="brick-wine">ブリックワイン</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-fake-wine">偽造ワイン製造設備</link>や<link="production-fake-wine-upgraded">裏部屋のワイン醸造所</link>の建て方を覚えれば、ブリックワインは<link="fake-wine">偽造ワイン</link>の原料にもなります。\n\n<i><indent=30>ワイン【名詞】発酵したブドウ果汁。キリスト教婦人同盟には「酒」として、ときには「ラム」として知られる。</i>\n</indent><indent=40>――アンブローズ・ビアス</indent>
+info.homebooze-cider.name	裏部屋のシードル製造設備
+info.homebooze-cider.desc	<indent=10>リンゴ果汁と陶器の甕からシードルを造ります。\n<b><sprite name="res apple-juice"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res cider"></b>\n\n<b>必要条件：</b>\n<sprite name="skill cider"> <link="cider-making">シードル造り</link>、  <sprite name="res cash">800、  <sprite name="res lumber"> 4</indent>\n\n設置して<link="apple-juice">リンゴ果汁</link>と<link="crocks">陶器の甕</link>を供給すると、<link="cider">シードル</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-sparkling-cider">スパークリング・シードル製造設備</link>や<link="production-sparkling-cider-upgraded">スパークリング・シードル発酵槽</link>の建て方を覚えれば、シードルは<link="sparkling-cider">スパークリング・シードル</link>の原料にもなります。\n\n<i><indent=30>一日一個のリンゴで医者いらず。</i>\n</indent><indent=40>――禁酒運動でシードルの売れ行きが落ちるのを案じた果樹園主たちが採用した宣伝文句</indent>
+info.homebooze-home-brew.name	裏部屋の自家製ビール製造設備
+info.homebooze-home-brew.desc	<indent=10>麦芽シロップと陶器の甕から自家製ビールを造ります。\n<b><sprite name="res malt"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res home-brew"></b>\n\n<b>必要条件：</b>\n<sprite name="skill home-brew"> <link="home-brew-making">自家製ビール造り</link>、  <sprite name="res cash">1,000、  <sprite name="res lumber"> 4</indent>\n\n設置して<link="malt">麦芽シロップ</link>と<link="crocks">陶器の甕</link>を供給すると、<link="home-brew">自家製ビール</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-fake-beer">密造ビール製造設備</link>や<link="production-fake-beer-upgraded">裏部屋の醸造所</link>の建て方を覚えれば、自家製ビールは<link="fake-beer">密造ビール</link>の原料にもなります。\n\n<i><indent=30>ビールは滅びゆく者に、ワインは苦悩する者に与えよ！彼らに飲ませて貧しさを忘れさせ、もはや苦しみを思い出さぬようにせよ。</i>\n</indent><indent=40>――『箴言』</indent>
+info.homebooze-moonshine.name	裏部屋のムーンシャイン製造設備
+info.homebooze-moonshine.desc	<indent=10>中性アルコールと陶器の甕からムーンシャインを造ります。\n<b><sprite name="res alcohol-btl"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res moonshine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill moonshine"> <link="moonshine-making">ムーンシャイン造り</link>、  <sprite name="res cash">600、  <sprite name="res lumber"> 4</indent>\n\n設置して<link="neutral-alcohol">中性アルコール</link>と<link="crocks">陶器の甕</link>を供給すると、<link="moonshine">ムーンシャイン</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-bathtub-gin">バスタブ・ジン製造設備</link>や<link="production-bathtub-gin-upgraded">バスタブ・ジン蒸留器</link>の建て方を覚えれば、ムーンシャインは<link="bathtub-gin">バスタブ・ジン</link>の原料にもなります。\n\n<i><indent=30>まあ、スコッチか、何もなしかと言われたら、スコッチをもらおうか。手に入るなかでは、あれがうまいムーンシャインに一番近いからね。</i>\n</indent><indent=40>――ウィリアム・フォークナー</indent>
+info.homebooze-apple-jack.name	裏部屋のアップルジャック製造設備
+info.homebooze-apple-jack.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>リンゴまたはリンゴ果汁、氷、小瓶からアップルジャックを造ります。\n<sprite name="res apples"> + <sprite name="res ice"> + <sprite name="res small-bottles"> <sprite name="ui arr sm right"> <sprite name="res apple-jack">\n<b><sprite name="res apple-juice"> + <sprite name="res ice"> + <sprite name="res small-bottles"> <sprite name="ui arr sm right"> <sprite name="res apple-jack"></b>\n\n<b>必要条件：</b>\n<sprite name="skill applejacking"> <link="homebooze-apple-jack">アップルジャック造り</link>、  <sprite name="res cash">900、 <sprite name="res barrels"> 5</indent>\n\n設置して<link="apples">リンゴ</link>または<link="apple-juice">リンゴ果汁</link>と<link="small-bottles">小瓶</link>を供給すると、<link="applejack">アップルジャック</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-sparkling-cider">スパークリング・シードル製造設備</link>や<link="production-sparkling-cider-upgraded">スパークリング・シードル発酵槽</link>の建て方を覚えれば、アップルジャックは<link="sparkling-cider">スパークリング・シードル</link>の原料にもなります。\n\n<i><indent=30>一日一個のリンゴで医者いらず。</i>\n</indent><indent=40>――禁酒運動でシードルの売れ行きが落ちるのを案じた果樹園主たちが採用した宣伝文句</indent>
+info.production-fruit-brandy.name	ラキヤ蒸留器
+info.production-fruit-brandy.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>プラム、小瓶、砂糖からラキヤを造ります。\n<b><sprite name="res plums"> + <sprite name="res small-bottles"> + <sprite name="res sugar"> <sprite name="ui arr sm right"> <sprite name="res rakija"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fruit brandy"><link="fruit-brandy-skill">プラム・ブランデー</link>、 <sprite name="res cash"> 1600、 <sprite name="steel barrels"> 10、 <sprite name="res pipes"> 5</indent>\n\n設置して<link="plums">プラム</link>、<link="small-bottles">小瓶</link>、<link="sugar">砂糖</link>を供給すると、<link="rakija">ラキヤ</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。
+info.production-corn-whiskey.name	コーンウイスキー蒸留器
+info.production-corn-whiskey.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>トウモロコシと瓶からコーンウイスキーを造ります。\n<b><sprite name="res corn"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res corn whiskey"></b>\n\n<b>必要条件：</b>\n<sprite name="skill corn distillation"><link="corn-whiskey-skill">コーンウイスキー造り</link>、 <sprite name="res cash"> 1800、 <sprite name="res steel-barrels"> 5、 <sprite name="res pipes"> 8</indent>\n\n設置して<link="corn">トウモロコシ</link>と<link="bottles">瓶</link>を供給すると、<link="corn-whiskey">コーンウイスキー</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。
+info.production-homemade-brandy.name	自家製ブランデー蒸留器
+info.production-homemade-brandy.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>果物または柑橘類、小型樽、陶器の甕から自家製ブランデーを造ります。\n<b><sprite name="res fruit"> + <sprite name="res half-barrel"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res homemade-brandy">\n<sprite name="res citrus"> + <sprite name="res half-barrel"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res homemade-brandy"></b>\n\n<b>必要条件：</b>\n<sprite name="ui skills"><link="homemade-brandy-making">自家製ブランデー造り</link>、<sprite name="res cash"> 1000、 <sprite name="res steel-barrels"> 10、 <sprite name="res bricks"> 4</indent>\n\n設置して<link="fruit-other">果物</link>または<link="citrus">柑橘類</link>、<link="half-barrel">小型樽</link>、<link="crocks">陶器の甕</link>を供給すると、<link="homemade-brandy">自家製ブランデー</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分で営む街角のもぐり酒場でも売れます。
+info.conversion-grape-juice.name	ブドウ圧搾機
+info.conversion-grape-juice.desc	<indent=10>ブドウと小型樽から濃縮ブドウ果汁を作ります。\n<b><sprite name="res grapes"> + <sprite name="res half-barrel"> <sprite name="ui arr sm right"> <sprite name="res grape-juice"></b>\n\n<b>必要条件：</b>\n<sprite name="skill grape-press"> <link="grape-press">ブドウ圧搾</link>、  <sprite name="res cash">750、  <sprite name="res pipes"> 5、  <sprite name="res barrels"> 25、  <sprite name="res bricks"> 6</indent>\n\n設置して<link="grapes">ブドウ</link>と<link="half-barrel">小型樽</link>を供給すると、<link="grape-juice">濃縮ブドウ果汁</link>を生産する圧搾機です。できた果汁は<link="brick-wine">ブリックワイン</link>の原料になるだけでなく、ほかの発酵酒や漬け込み酒の材料にも使えます。市場で買うより、自分で作ったほうが安定して手に入り、安上がりになることもあるでしょう。この設備の管理で相応の経験を積んだ構成員がいれば、改良型ブドウ圧搾機への改良も可能です。\n\n<i><indent=30>ブドウは、隣のブドウを見ただけで黒ずんでいく。</i>\n</indent><indent=40>――ユウェナリス</indent>
+info.conversion-apple-juice.name	リンゴ圧搾機
+info.conversion-apple-juice.desc	<indent=10>リンゴと小型樽からリンゴ果汁を作ります。\n<b><sprite name="res apples"> + <sprite name="res half-barrel"> <sprite name="ui arr sm right"> <sprite name="res apple-juice"></b>\n\n<b>必要条件：</b>\n<sprite name="skill apple-press"> <link="apple-press">リンゴ圧搾</link>、  <sprite name="res cash">750、  <sprite name="res pipes"> 5、  <sprite name="res half-barrel"> 25、  <sprite name="res bricks"> 6</indent>\n\n設置して<link="apples">リンゴ</link>と<link="half-barrel">小型樽</link>を供給すると、<link="apple-juice">リンゴ果汁</link>を生産する圧搾機です。できた果汁は<link="cider">シードル</link>の原料になります。市場で買うより、自分で作ったほうが安定して手に入り、安上がりになることもあるでしょう。この設備の管理で相応の経験を積んだ構成員がいれば、改良型リンゴ圧搾機への改良も可能です。\n\n<i><indent=30>しわの寄ったリンゴにも、まだいい香りがある。</i>\n</indent><indent=40>――ブルターニュのことわざ</indent>
+info.conversion-neutral-alcohol.name	裏部屋の簡易蒸留所
+info.conversion-neutral-alcohol.desc	<indent=10>コーンシロップと瓶から中性アルコールを造ります。\n<b><sprite name="res corn-syrup"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res alcohol-btl"></b>\n\n<b>必要条件：</b>\n<sprite name="skill backroom-distillation"> <link="backroom-distillation">即席蒸留器</link>、  <sprite name="res cash">1500、  <sprite name="res steel-barrels"> 25、  <sprite name="res sheet metal"> 25</indent>\n\n設置して<link="corn-syrup">コーンシロップ</link>と<link="bottles">瓶</link>を供給すると、<link="neutral-alcohol">中性アルコール</link>を生産する蒸留器です。できたアルコールは<link="moonshine">ムーンシャイン</link>の原料になるだけでなく、ほかの強い酒の材料にも使えます。市場で買うより、自分で造ったほうが安定して手に入り、安上がりになることもあるでしょう。この設備の管理で相応の経験を積んだ構成員がいれば、改良型簡易蒸留所への改良も可能です。\n\n<i><indent=30>飲む理由があれば飲む。ときには、理由がなくても飲む。</i>\n</indent><indent=40>――ミゲル・デ・セルバンテス</indent>
+info.conversion-malt.name	麦芽加工所
+info.conversion-malt.desc	<indent=10>大麦から麦芽シロップを作ります。\n<b><sprite name="res corn-syrup"> <sprite name="ui arr sm right"> <sprite name="res malt"></b>\n\n<b>必要条件：</b>\n<sprite name="skill malt-making"> <link="malt-making">麦芽作り</link>、  <sprite name="res cash">750、  <sprite name="res pipes"> 5、  <sprite name="res jugs"> 50、  <sprite name="res bricks"> 6</indent>\n\n設置して<link="barley">大麦</link>を供給すると、<link="malt">麦芽シロップ</link>を生産する加工所です。できたシロップは<link="home-brew">自家製ビール</link>の原料になるだけでなく、ほかの醸造の材料にも使えます。市場で買うより、自分で作ったほうが安定して手に入り、安上がりになることもあるでしょう。この設備の管理で相応の経験を積んだ構成員がいれば、大型麦芽加工所への改良も可能です。\n\n<i><indent=30>醸造家は、並の麦芽からでも実にうまいビールを造れる。だが、麦芽作りの段階にまでさかのぼって力を注げば、その成果ははるかに確かで頼もしいものになる。</i>\n</indent><indent=40>――ヘンリー・ストープス</indent>
+info.conversion-ice-house.name	製氷所
+info.conversion-ice-house.desc	<indent=10>ガソリンで冷凍機を動かし、水を氷に変えます。\n<b><sprite name="res gasoline"> <sprite name="ui arr sm right"> <sprite name="res ice"></b>\n\n<b>必要条件：</b>\n<sprite name="skill ice making"> <link="ice-making">製氷</link>、 <sprite name="res cash"> 800、 <sprite name="res pipes"> 8、 <sprite name="res lumber"> 8、 <sprite name="res bricks"> 6</indent>\n\n設置して<link="gasoline">ガソリン</link>を供給すると、<link="ice">氷</link>を生産する設備です。できた氷は、<link="apple-jack">アップルジャック</link>や<link="champagne">シャンパン</link>を造るのに使えます。市場で買うより、自分で作ったほうが安定して手に入り、安上がりになることもあるでしょう。\n\n<i><indent=30><i>文明は蒸留とともに始まる。</i></indent>\n<indent=40>――ウィリアム・フォークナー</indent> 
+info.conversion-labels.name	偽造ラベル印刷所
+info.conversion-labels.desc	<indent=10>紙を偽造ラベルに変えます。\n<b><sprite name="res paper"> <sprite name="ui arr sm right"> <sprite name="res labels></b>\n\n<b>必要条件：</b>\n<sprite name="skill labels"> <link="label-counterfeiting">ラベル偽造</link>、 <sprite name="res sheet metal"> 5、 <sprite name="res lumber"> 10、 <sprite name="res bricks"> 10</indent>\n\n設置して<link="paper">紙</link>を供給すると、さまざまな瓶入りの酒を造るのに欠かせない<link="labels>ラベル</link>を生産する設備です。市場で買うより、自分で作ったほうが安定して手に入り、安上がりになることもあるでしょう。\n\n<i><indent=30><i>ワインが入ると、妙なものが出てくる。</i></indent>\n<indent=40>――ヨハン・シラー</indent>
+info.production-fake-wine.name	偽造ワイン製造設備
+info.production-fake-wine.desc	<indent=10>ブリックワイン、ラベル、瓶から偽造ワインを造ります。\n<b><sprite name="res brick-wine"> + <sprite name="res bottles"> + <sprite name="res labels"> <sprite name="ui arr sm right"> <sprite name="res fake-wine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fake-wine"> <link="fake-wine-skill">裏部屋でのワイン造り</link>、  <sprite name="res cash">2000、  <sprite name="res barrels"> 20、  <sprite name="res pipes"> 5、  <sprite name="res bricks"> 7</indent>\n\n<link="homemade-booze">自家製酒</link>はそのまま売ることもできますが、はるかに儲かる<link="refined-booze">上等な酒</link>のもとにすることもできます。この設備では、甕入りの<link="brick-wine">ブリックワイン</link>を<link="bottles">瓶</link>に移し、1本ずつ<link="labels">ラベル</link>を貼って<link="fake-wine">偽造ワイン</link>に仕立てます。できた品は街のさまざまな店に売れるほか、自分の<link="corner-speakeasy">街角のもぐり酒場</link>やサパークラブでさばくことも可能です。<link="production-fake-wine-upgraded">裏部屋のワイン醸造所</link>に改良すれば、<link="grapes">ブドウ</link>から直接、偽造ワインを造れます。\n\n<i><indent=30>ワインは、科学の法則に支配された製品ではない。ただ味覚だけを頼りとする芸術なのだ。</i>\n</indent><indent=40>――レイモン・デュメ</indent>
+info.production-fake-wine-upgraded.name	裏部屋のワイン醸造所
+info.production-fake-wine-upgraded.desc	<indent=10>ブドウ、ラベル、瓶から偽造ワインを造ります。\n<b><sprite name="res grapes"> + <sprite name="res bottles"> + <sprite name="res labels"> <sprite name="ui arr sm right"> <sprite name="res fake-wine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fake-wine"> <link="fake-wine-skill">裏部屋でのワイン造り</link>と <sprite name="skill grape-press"> <link="grape-press">ブドウ圧搾</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="production-fake-wine">偽造ワイン製造設備</link>に、ワイン圧搾機をじかに取り付ける改良です。<link="brick-wine">ブリックワイン</link>の代わりに<link="grapes">ブドウ</link>から直接、<link="fake-wine">偽造ワイン</link>を造れるようになります。\n\n<i><indent=30>ワインは、科学の法則に支配された製品ではない。ただ味覚だけを頼りとする芸術なのだ。</i>\n</indent><indent=40>――レイモン・デュメ</indent>
+info.production-sparkling-cider.name	スパークリング・シードル製造設備
+info.production-sparkling-cider.desc	<indent=10>シードル、砂糖、小瓶からスパークリング・シードルを造ります。\n<b><sprite name="res cider"> + <sprite name="res small-bottles"> + <sprite name="res sugar"> <sprite name="ui arr sm right"> <sprite name="res sparkling-cider"></b>\n\n<b>必要条件：</b>\n<sprite name="skill sparkling-cider"> <link="sparkling-cider-skill">スパークリング・シードル</link>、  <sprite name="res cash">2000、  <sprite name="res steel-barrels"> 25、  <sprite name="res pipes"> 4、  <sprite name="res bricks"> 8</indent>\n\n<link="homemade-booze">自家製酒</link>はそのまま売ることもできますが、はるかに儲かる<link="refined-booze">上等な酒</link>のもとにすることもできます。この設備では、甕入りの<link="cider">シードル</link>を<link="small-bottles">小瓶</link>に移し、1本ずつ<link="sugar">砂糖</link>を混ぜて<link="sparkling-cider">スパークリング・シードル</link>に仕立てます。砂糖の量は、しゅわっと泡立つくらいがちょうどよく、瓶が破裂するほど入れてはいけません。できた品は街のさまざまな店に売れるほか、自分の<link="corner-speakeasy">街角のもぐり酒場</link>やサパークラブでさばくことも可能です。<link="production-sparkling-cider-upgraded">スパークリング・シードル発酵槽</link>に改良すれば、<link="apples">リンゴ</link>から直接、スパークリング・シードルを造れます。\n\n<i><indent=30>なんという活力、なんと凄まじい働きぶり！夜明け前から、ピッツバーグじゅうが動いている！これはシカゴをもしのぐ。商売にこれほどなりふり構わず打ち込む姿を見たら、贅沢なセントルイスは何と言うだろう？</i>\n</indent><indent=40>――ジェイムズ・パートン</indent>
+info.production-sparkling-cider-upgraded.name	スパークリング・シードル発酵槽
+info.production-sparkling-cider-upgraded.desc	<indent=10>リンゴ、砂糖、小瓶からスパークリング・シードルを造ります。\n<b><sprite name="res apples"> + <sprite name="res small-bottles"> + <sprite name="res sugar"> <sprite name="ui arr sm right"> <sprite name="res sparkling-cider"></b>\n\n<b>必要条件：</b>\n<sprite name="skill sparkling-cider"> <link="sparkling-cider-skill">スパークリング・シードル</link>と <sprite name="skill apple-press"> <link="apple-press">リンゴ圧搾</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="production-sparkling-cider">スパークリング・シードル製造設備</link>に、シードル圧搾機をじかに取り付ける改良です。<link="cider">シードル</link>の代わりに<link="apples">リンゴ</link>から直接、<link="sparkling-cider">スパークリング・シードル</link>を造れるようになります。\n\n<i><indent=30>なんという活力、なんと凄まじい働きぶり！夜明け前から、ピッツバーグじゅうが動いている！これはシカゴをもしのぐ。商売にこれほどなりふり構わず打ち込む姿を見たら、贅沢なセントルイスは何と言うだろう？</i>\n</indent><indent=40>――ジェイムズ・パートン</indent>
+info.homebooze-moonshine-still.name	裏部屋のムーンシャイン蒸留器
+info.homebooze-moonshine-still.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>トウモロコシ、スチール樽、陶器の甕からムーンシャインを造ります。\n<b><sprite name="res corn"> + <sprite name="res steel-barrels"> + <sprite name="res jugs"> <sprite name="ui arr sm right"> <sprite name="res moonshine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill moonshine"> <link="moonshine-distillation">ムーンシャイン蒸留</link>、  <sprite name="res cash">1000、  <sprite name="res steel-barrels"> 10、  <sprite name="res lumber"> 4</indent></indent>\n\n設置して<link="corn">トウモロコシ</link>、<link="steel-barrels">スチール樽</link>、<link="crocks">陶器の甕</link>を供給すると、<link="moonshine">ムーンシャイン</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や街角のもぐり酒場でも売れます。<link="production-bathtub-gin">バスタブ・ジン製造設備</link>や<link="production-bathtub-gin-upgraded">バスタブ・ジン蒸留器</link>の建て方を覚えれば、ムーンシャインは<link="bathtub-gin">バスタブ・ジン</link>の原料にもなります。\n\n<i><indent=30>まあ、スコッチか、何もなしかと言われたら、スコッチをもらおうか。手に入るなかでは、あれがうまいムーンシャインに一番近いからね。</i>\n</indent><indent=40>――ウィリアム・フォークナー</indent>
+info.homebooze-fruit-wine.name	裏部屋のフルーツワイン製造設備
+info.homebooze-fruit-wine.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>果物、砂糖、小瓶からフルーツワインを造ります。\n<b><sprite name="res fruit"> + <sprite name="res sugar"> + <sprite name="res small-bottles"> <sprite name="ui arr sm right"> <sprite name="res fruit-wine"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fruit-wine"> <link="fruitful-operations">実りある商売</link>、  <sprite name="res cash">950、  <sprite name="res half-barrel"> 8</indent>\n\n<link="fruit-other">果物</link>、<link="sugar">砂糖</link>、<link="small-bottles">小瓶</link>を供給すると、<link="fruit-wine">フルーツワイン</link>を生産する裏部屋の設備です。できた酒は街じゅうの店に売れるほか、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や<link="corner-speakeasy">街角のもぐり酒場</link>でも売れます。\n\n<indent=30><i>料理にワインは欠かせない。たまには、鍋に入れることだってある。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.makeshift-whiskey.name	即席ウイスキー蒸留器
+info.makeshift-whiskey.desc	<indent=10>ムーンシャイン、スパイス、食用色素、瓶から瓶入りウイスキーを造ります。\n<b><sprite name="res moonshine"> + <sprite name="res spices"> + <sprite name="res food-dye"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res whisky"></b>\n\n<b>必要条件：</b>\n<sprite name="skill whiskey-bottled"> <link="bootleg-whiskey">密造ウイスキー</link>、  <sprite name="res cash">5000、  <sprite name="res steel-barrels"> 10、  <sprite name="res pipes"> 15、  <sprite name="res bricks"> 15、  <sprite name="res lumber"> 15</indent>\n\n設置すると、余った<link="moonshine">ムーンシャイン</link>を<link="whiskey-bottled">瓶入りウイスキー</link>に変えられます。<link="spices">スパイス</link>と<link="food-dyes">食用色素</link>を混ぜ、できあがった代物を<link="bottles">瓶</link>に詰めるだけです。あとは本物と称して街じゅうの客につかませるもよし、自分のサパークラブや娯楽施設で売るもよし。\n\n<indent=30><i>愛が世界を回しているだって？とんでもない。ウイスキーなら、その倍の速さで回してくれる。</i></indent>\n<indent=40>――コンプトン・マッケンジー</indent>
+info.makeshift-brandy.name	即席ブランデー蒸留器
+info.makeshift-brandy.desc	<indent=10>ブリックワインまたはフルーツワイン、果物、瓶から瓶入りブランデーを造ります。\n<b><sprite name="res brick-wine">/<sprite name="res fruit-wine"> + <sprite name="res fruit"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res brandy"></b>\n\n<b>必要条件：</b>\n<sprite name="skill brandy-bottled"> <link="bootleg-brandy">密造ブランデー</link>、  <sprite name="res cash">4500、  <sprite name="res barrels"> 20、  <sprite name="res pipes"> 15、  <sprite name="res bricks"> 15、  <sprite name="res lumber"> 15</indent>\n\n設置すると、余った<link="brick-wine">ブリックワイン</link>や<link="fruit-wine">フルーツワイン</link>を<link="brandy-bottled">瓶入りブランデー</link>に変えられます。<link="fruit-other">果物</link>を混ぜてしばらく置き、できあがった代物を<link="bottles">瓶</link>に詰めるだけです。あとは本物と称して街じゅうの客につかませるもよし、自分のサパークラブや娯楽施設で売るもよし。\n\n<indent=30><i>人はワインやブランデーの味を覚え、水への愛を失うことがある。だが、哀れむにはおよばない。</i></indent>\n<indent=40>――ヘンリー・デイヴィッド・ソロー</indent>
+info.makeshift-vodka.name	即席ウォッカ蒸留器
+info.makeshift-vodka.desc	<indent=10>自家製ビール、コーンシロップ、瓶から瓶入りウォッカを造ります。\n<b><sprite name="res home-brew"> + <sprite name="res corn-syrup"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res vodka"></b>\n\n<b>必要条件：</b>\n<sprite name="skill vodka-bottled"> <link="bootleg-brandy">密造ウォッカ</link>、  <sprite name="res cash">3500、  <sprite name="res half-barrel"> 24、  <sprite name="res sheet metal"> 12、  <sprite name="res bricks"> 12、  <sprite name="res lumber"> 12</indent>\n\n設置すると、余った<link="home-brew">自家製ビール</link>を発酵させて蒸留し、<link="vodka-bottled">瓶入りウォッカ</link>に変えられます。蒸留の前に<link="corn-syrup">コーンシロップ</link>で酵母をフル回転させてやれば、<link="bottles">瓶</link>は強烈な酒で満たされるという寸法です。あとは本物と称して街じゅうの客につかませるもよし、自分のサパークラブや娯楽施設で売るもよし。\n\n<indent=30><i>金はウォッカと同じで、人を変わり者にしてしまう。</i></indent>\n<indent=40>――アントン・チェーホフ</indent>
+info.makeshift-rum.name	即席ラム蒸留器
+info.makeshift-rum.desc	<indent=10>中性アルコール、砂糖、瓶から瓶入りラムを造ります。\n<b><sprite name="res alcohol-btl"> + <sprite name="res sugar"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res rum"></b>\n\n<b>必要条件：</b>\n<sprite name="skill rum-bottled"> <link="bootleg-rum">密造ラム</link>、  <sprite name="res cash">4000、  <sprite name="res steel-barrels"> 16、  <sprite name="res sheet metal"> 12、  <sprite name="res bricks"> 12、  <sprite name="res lumber"> 12</indent>\n\n設置すると、<link="sugar">砂糖</link>を煮詰め、できたカラメルを<link="neutral-alcohol">中性アルコール</link>に混ぜられるようになります。こうしてできる、色濃くパンチの効いた液体が<link="rum-bottled">瓶入りラム</link>です。<link="bottles">瓶</link>を強烈な酒で満たしたら、あとは本物と称して街じゅうの客につかませるもよし、自分のサパークラブや娯楽施設で売るもよし。\n\n<indent=30><i>ラムと真の信仰ほど心を鎮めてくれるものは、間違いなく、ほかにない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.still-whiskey.name	小規模ウイスキー蒸留所
+info.still-whiskey.desc	<indent=10>ライ麦（または小麦）と樽から、樽入りウイスキーを造ります。\n<b><sprite name="res rye"> / <sprite name="res wheat"> + <sprite name="res barrels"> <sprite name="ui arr sm right"> <sprite name="res whiskey-barrel"></b>\n\n<b>必要条件：</b>\n<sprite name="skill whiskey-still"> <link="whiskey-still">小型ウイスキー蒸留器</link>、  <sprite name="res cash">7500、  <sprite name="res sheet metal"> 30、  <sprite name="res pipes"> 24、  <sprite name="res lumber"> 24、  <sprite name="res steel-barrels"> 16</indent>\n\nいつの日か、違法な酒を文字どおり工業規模で造ることを、組織として考えるときが来るかもしれません。組織が支配する建物にこの設備を設置すると、<link="wheat">小麦</link>や<link="rye">ライ麦</link>を<link="whiskey-barrel">樽入りウイスキー</link>に変えられます。できた樽は、卸売りのようにそのまま売ってみるのも、瓶詰め設備に運んで<link="whiskey-bottled">瓶入りウイスキー</link>にするのも、さらに高級な酒の原料にするのも自由です。\n\n<indent=30><i>愛が世界を回しているだって？とんでもない。ウイスキーなら、その倍の速さで回してくれる。</i></indent>\n<indent=40>――コンプトン・マッケンジー</indent>
+info.still-brandy.name	小規模ブランデー蒸留所
+info.still-brandy.desc	<indent=10>果物（またはリンゴ）と樽から、樽入りブランデーを造ります。\n<b><sprite name="res fruit"> / <sprite name="res apples"> + <sprite name="res barrels"> <sprite name="ui arr sm right"> <sprite name="res brandy-barrel"></b>\n\n<b>必要条件：</b>\n<sprite name="skill brandy-still"> <link="brandy-still">小型ブランデー蒸留器</link>、  <sprite name="res cash">7000、  <sprite name="res sheet metal"> 30、  <sprite name="res pipes"> 24、  <sprite name="res lumber"> 24、  <sprite name="res steel-barrels"> 16</indent>\n\nいつの日か、違法な酒を文字どおり工業規模で造ることを、組織として考えるときが来るかもしれません。組織が支配する建物にこの設備を設置すると、<link="fruit-other">果物</link>や<link="apples">リンゴ</link>を<link="brandy-barrel">樽入りブランデー</link>に変えられます。できた樽は、卸売りのようにそのまま売ってみるのも、瓶詰め設備に運んで<link="brandy-bottled">瓶入りブランデー</link>にするのも自由です。\n\n<indent=30><i>人はワインやブランデーの味を覚え、水への愛を失うことがある。だが、哀れむにはおよばない。</i></indent>\n<indent=40>――ヘンリー・デイヴィッド・ソロー</indent>
+info.still-vodka.name	小規模ウォッカ蒸留所
+info.still-vodka.desc	<indent=10>大麦（またはライ麦）と樽から、樽入りウォッカを造ります。\n<b><sprite name="res barley"> / <sprite name="res rye"> + <sprite name="res barrels"> <sprite name="ui arr sm right"> <sprite name="res vodka-barrel"></b>\n\n<b>必要条件：</b>\n<sprite name="skill vodka-still"> <link="vodka-still">小型ウォッカ蒸留器</link>、  <sprite name="res cash">5000、  <sprite name="res half-barrel"> 24、  <sprite name="res pipes"> 24、  <sprite name="res lumber"> 12、  <sprite name="res steel-barrels"> 16</indent>\n\nいつの日か、違法な酒を文字どおり工業規模で造ることを、組織として考えるときが来るかもしれません。組織が支配する建物にこの設備を設置すると、<link="barley">大麦</link>や<link="rye">ライ麦</link>を<link="vodka-barrel">樽入りウォッカ</link>に変えられます。できた樽は、卸売りのようにそのまま売ってみるのも、瓶詰め設備に運んで<link="vodka-bottled">瓶入りウォッカ</link>にするのも、さらに高級な酒の原料にするのも自由です。\n\n<indent=30><i>金はウォッカと同じで、人を変わり者にしてしまう。</i></indent>\n<indent=40>――アントン・チェーホフ</indent>
+info.still-rum.name	小規模ラム蒸留所
+info.still-rum.desc	<indent=10>砂糖（またはコーンシロップ）と樽から、樽入りラムを造ります。\n<b><sprite name="res sugar"> / <sprite name="res corn-syrup"> + <sprite name="res barrels"> <sprite name="ui arr sm right"> <sprite name="res barrel-rum"></b>\n\n<b>必要条件：</b>\n<sprite name="skill rum-still"> <link="rum-still">小型ラム蒸留器</link>、  <sprite name="res cash">5000、  <sprite name="res bricks"> 24、  <sprite name="res pipes"> 24、  <sprite name="res sheet metal"> 12、  <sprite name="res steel-barrels"> 16</indent>\n\nいつの日か、違法な酒を文字どおり工業規模で造ることを、組織として考えるときが来るかもしれません。組織が支配する建物にこの設備を設置すると、<link="sugar">砂糖</link>や<link="corn-syrup">コーンシロップ</link>を<link="rum-barrel">樽入りラム</link>に変えられます。できた樽は、卸売りのようにそのまま売ってみるのも、瓶詰め設備に運んで<link="rum-bottled">瓶入りラム</link>にするのも、さらに高級な酒の原料にするのも自由です。\n\n<indent=30><i>ラムと真の信仰ほど心を鎮めてくれるものは、間違いなく、ほかにない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.bottling-operation.name	瓶詰め設備
+info.bottling-operation.desc	<indent=10>自分で造ったものも、よそから手に入れたものも、さまざまな樽入りの酒を瓶入りに変えます。\n<b><sprite name="res whiskey-barrel"> / <sprite name="res brandy-barrel"> / <sprite name="res vodka-barrel"> / <sprite name="res barrel-rum"> + <sprite name="res bottles"> + <sprite name="res labels"> <sprite name="ui arr sm right"> <sprite name="res whisky"> / <sprite name="res brandy"> / <sprite name="res vodka"> / <sprite name="res rum"></b>\n\n<b>必要条件：</b>\n<sprite name="skill booze-bottling"> <link="booze-bottling">酒の瓶詰め</link>、  <sprite name="res cash">1500、  <sprite name="res lumber"> 10、  <sprite name="res pipes"> 6</indent>\n\n樽入りの酒の供給源を確保したら、客に売るにも自分の店でさばくにも、瓶に詰める手立てが必要になります。瓶詰め設備を建てれば、<link="whiskey-barrel">樽入りウイスキー</link>、<link="brandy-barrel">樽入りブランデー</link>、<link="vodka-barrel">樽入りウォッカ</link>、<link="rum-barrel">樽入りラム</link>の中身を<link="bottles">瓶</link>に移し、仕上げに<link="labels">偽造ラベル</link>を貼れるようになります。 
+info.production-fake-beer.name	密造ビール製造設備
+info.production-fake-beer.desc	<indent=10>自家製ビール、ホップ、小瓶から密造ビールを造ります。\n<b><sprite name="res home-brew"> + <sprite name="res small-bottles"> + <sprite name="res hops"> <sprite name="ui arr sm right"> <sprite name="res fake-beer"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fake-beer"> <link="fake-beer-skill">裏部屋での醸造</link>、  <sprite name="res cash">1600、  <sprite name="res steel-barrels"> 25、  <sprite name="res pipes"> 5、  <sprite name="res bricks"> 4</indent>\n\n<link="homemade-booze">自家製酒</link>はそのまま売ることもできますが、はるかに儲かる<link="refined-booze">上等な酒</link>のもとにすることもできます。この設備では、甕入りの<link="home-brew">自家製ビール</link>に<link="hops">ホップ</link>を混ぜて本物のビールの香りと風味を移し、<link="small-bottles">小瓶</link>に詰めて<link="fake-beer">密造ビール</link>に仕立てます。できた品は街のさまざまな店に売れるほか、自分の<link="corner-speakeasy">街角のもぐり酒場</link>やサパークラブでさばくことも可能です。<link="production-fake-beer-upgraded">裏部屋の醸造所</link>に改良すれば、<link="barley">大麦</link>から直接、密造ビールを造れます。\n\n<i><indent=30>学生たるもの、第一の務めはビールに慣れることである。</i>\n</indent><indent=40>――ヴィルヘルム・ブッシュ</indent>
+info.production-fake-beer-upgraded.name	裏部屋の醸造所
+info.production-fake-beer-upgraded.desc	<indent=10>大麦、ホップ、小瓶から密造ビールを造ります。\n<b><sprite name="res barley"> + <sprite name="res small-bottles"> + <sprite name="res hops"> <sprite name="ui arr sm right"> <sprite name="res fake-beer"></b>\n\n<b>必要条件：</b>\n<sprite name="skill fake-beer"> <link="fake-beer-skill">裏部屋での醸造</link>と <sprite name="skill malt-making"> <link="malt-making">麦芽作り</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="production-fake-beer">密造ビール製造設備</link>に、小さな醸造タンクをじかに取り付ける改良です。<link="home-brew">自家製ビール</link>の代わりに<link="barley">大麦</link>から直接、<link="fake-beer">密造ビール</link>を造れるようになります。\n\n<i><indent=30>学生たるもの、第一の務めはビールに慣れることである。</i>\n</indent><indent=40>――ヴィルヘルム・ブッシュ</indent>
+info.production-bathtub-gin.name	バスタブ・ジン製造設備
+info.production-bathtub-gin.desc	<indent=10>ムーンシャイン、スパイス、小瓶からバスタブ・ジンを造ります。\n<b><sprite name="res moonshine"> + <sprite name="res small-bottles"> + <sprite name="res spices"> <sprite name="ui arr sm right"> <sprite name="res bathtub-gin"></b>\n\n<b>必要条件：</b>\n<sprite name="skill bathtub-gin"> <link="bathtub-gin-skill">バスタブ・ジン造り</link>、  <sprite name="res cash">2500、  <sprite name="res half-barrel"> 25、  <sprite name="res pipes"> 4、  <sprite name="res bricks"> 4</indent>\n\n<link="homemade-booze">自家製酒</link>はそのまま売ることもできますが、はるかに儲かる<link="refined-booze">上等な酒</link>のもとにすることもできます。この設備では、甕入りの<link="moonshine">ムーンシャイン</link>に<link="spices">スパイス</link>を混ぜて、いろいろなカクテルに合う味に整え、<link="small-bottles">小瓶</link>に詰めて<link="bathtub-gin">バスタブ・ジン</link>に仕立てます。できた品は街のさまざまな店に売れるほか、自分の<link="corner-speakeasy">街角のもぐり酒場</link>やサパークラブでさばくことも可能です。<link="production-bathtub-gin-upgraded">バスタブ・ジン蒸留器</link>に改良すれば、<link="corn-syrup">コーンシロップ</link>から直接、バスタブ・ジンを造れます。\n\n<i><indent=30>ジョージアにいたころは、ずいぶん羽振りがよかった。ここシカゴに来てからは、ひどい目にばかり遭っている。</i>\n</indent><indent=40>――ココモ・アーノルド「レッド・ビーンズ・アンド・ライス」より</indent>
+info.production-bathtub-gin-upgraded.name	バスタブ・ジン蒸留器
+info.production-bathtub-gin-upgraded.desc	<indent=10>コーンシロップ、スパイス、小瓶からバスタブ・ジンを造ります。\n<b><sprite name="res corn-syrup"> + <sprite name="res small-bottles"> + <sprite name="res spices"> <sprite name="ui arr sm right"> <sprite name="res bathtub-gin"></b>\n\n<b>必要条件：</b>\n<sprite name="skill bathtub-gin"> <link="bathtub-gin-skill">バスタブ・ジン造り</link>と <sprite name="skill backroom-distillation"> <link="backroom-distillation">即席蒸留器</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="production-bathtub-gin">バスタブ・ジン製造設備</link>に、小さな蒸留器をじかに取り付ける改良です。<link="moonshine">ムーンシャイン</link>の代わりに<link="corn-syrup">コーンシロップ</link>から直接、<link="bathtub-gin">バスタブ・ジン</link>を造れるようになります。\n\n<i><indent=30>ジョージアにいたころは、ずいぶん羽振りがよかった。ここシカゴに来てからは、ひどい目にばかり遭っている。</i>\n</indent><indent=40>――ココモ・アーノルド「レッド・ビーンズ・アンド・ライス」より</indent>
+info.amaretto-still.name	アマレット蒸留器
+info.amaretto-still.desc	<indent=10>砂糖、ナッツ、瓶からアマレットを造ります。\n<b><sprite name="res nuts"> + <sprite name="res sugar"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res amaretto"></b>\n\n<b>必要条件：</b>\n<sprite name="skill amaretto"> <link="amaretto-skill">アマレット蒸留</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="nuts">ナッツ</link>と<link="sugar">砂糖</link>から<link="amaretto">アマレット</link>を造る設備です。
+info.nalewka-production.name	ナレフカ製造所
+info.nalewka-production.desc	<indent=10>ウォッカと果物からナレフカを造ります。\n<b><sprite name="res fruit"> + <sprite name="res vodka-barrel"> <sprite name="ui arr sm right"> <sprite name="res nalewka">\n<sprite name="res vodka"> + <sprite name="res fruit"> <sprite name="ui arr sm right"> <sprite name="res nalewka">\n\n<sprite name="flag-pl"> 「ポーランド系組織」コンテンツパックが必要です。</b></indent>\n\n<link="fruit-other">果物</link>と、<link="vodka-bottled">瓶入りウォッカ</link>または<link="vodka-barrel">樽入りウォッカ</link>から、<link="nalewka">ナレフカ</link>を造る設備です。
+info.lager-production.name	ドイツ風ラガー製造所
+info.lager-production.desc	<indent=10>密造ビールと氷からドイツ風ラガーを造ります。\n<b><sprite name="res fake-beer"> + <sprite name="res ice"> <sprite name="ui arr sm right"> <sprite name="res lager">\n\n<sprite name="flag-de"> 「ドイツ系組織」コンテンツパックが必要です。</b></indent>\n\n<link="fake-beer">密造ビール</link>と<link="ice">氷</link>から<link="german-lager">ドイツ風ラガー</link>を造る設備です。
+info.grappa-production.name	グラッパ製造所
+info.grappa-production.desc	<indent=10>ブドウ、瓶、小瓶、ラベル、ガソリンからグラッパと偽造ワインを造ります。\n<b><sprite name="res grapes"> + <sprite name="res small-bottles"> + <sprite name="res bottles"> + <sprite name="res labels"> + <sprite name="res gasoline"> <sprite name="ui arr sm right"> <sprite name="res grappa"> + <sprite name="res fake-wine">\n\n<sprite name="flag-it"> 「イタリア系組織」コンテンツパックが必要です。</b></indent>\n\n<link="grapes">ブドウ</link>、<link="bottles">瓶</link>、<link="small-bottles">小瓶</link>、<link="labels">ラベル</link>、<link="gasoline">ガソリン</link>から、<link="grappa">グラッパ</link>と<link="fake-wine">偽造ワイン</link>を造る設備です。
+info.blended-whiskey-production.name	ブレンデッドウイスキー製造所
+info.blended-whiskey-production.desc	<indent=10>麦芽シロップ、大麦、瓶、樽入りウイスキー、ガソリンからブレンデッドウイスキーを造ります。\n<b><sprite name="res malt"> + <sprite name="res barley"> + <sprite name="res bottles"> + <sprite name="res whiskey-barrel"> + <sprite name="res gasoline"> <sprite name="ui arr sm right"> <sprite name="res blended-whisky">\n\n<sprite name="flag-ir"> 「アイルランド系組織」コンテンツパックが必要です。</b></indent>\n\n<link="malt">麦芽シロップ</link>、<link="barley">大麦</link>、<link="bottles">瓶</link>、<link="whiskey-barrel">樽入りウイスキー</link>、<link="gasoline">ガソリン</link>から、<link="blended-whisky">ブレンデッドウイスキー</link>を造る設備です。
+info.absinthe-still.name	アブサン蒸留器
+info.absinthe-still.desc	<indent=10>ハーブ、小麦、瓶からアブサンを造ります。\n<b><sprite name="res herbs"> + <sprite name="res wheat"> + <sprite name="res bottles"> <sprite name="ui arr sm right"> <sprite name="res absinthe"></b>\n\n<b>必要条件：</b>\n<sprite name="skill absinthe"> <link="absinthe-skill">アブサン造り</link>、 <sprite name="res cat materials"> 建材</indent>\n\n<link="herbs">ハーブ</link>と<link="wheat">小麦</link>から<link="absinthe">アブサン</link>を造る設備です。
+info.backroom-bootlegger.name	裏部屋の密売所
+info.backroom-bootlegger.desc	<indent=10>自家製酒を1種類販売できます。\n<b><sprite name="res brick-wine"> <sprite name="res cider"> <sprite name="res home-brew"> <sprite name="res moonshine"> <sprite name="res apple-jack"> <sprite name="res fruit-wine"></b>\n\n<b>必要条件：</b>\n<sprite name="ui skills">裏部屋での密売、  <sprite name="res cash">1,000、  <sprite name="res lumber"> 10</indent>\n\nほかの店に卸すかわりに、1種類の自家製酒を客へ直接売る、ごく簡単な販売設備です。卸すより儲けは大きく、常連客に回してなお余った酒をさばくのにも重宝します。「密売の拡大」を習得すれば、設備を改良して、2種類目の自家製酒も売れるようになります。\n\n<i><indent=30>わたしに挑んでくるんじゃないよ、勝てっこないんだから。陸軍だって海軍だって、わたしとジンだけで相手してやる。密売人なら誰だって、わたしの仲間さ。</i>\n</indent><indent=40>――ベッシー・スミス「ミー・アンド・マイ・ジン」より</indent>
+info.corner-speakeasy.name	街角のもぐり酒場
+info.corner-speakeasy.desc	<indent=10>自家製酒を全種類販売できます。\n<b><sprite name="res brick-wine"> <sprite name="res cider"> <sprite name="res home-brew"> <sprite name="res apple-jack"> <sprite name="res fruit-wine"> <sprite name="res moonshine"></b>\n加えて、上等な酒を1種類販売できます。\n<sprite name="res fake-wine"> <sprite name="res fake-beer"> <sprite name="res sparkling-cider"> <sprite name="res bathtub-gin"> <sprite name="res rakija"> <sprite name="res corn whiskey">\n\n<b>必要条件：</b>\n<sprite name="ui skills"> 街角のもぐり酒場、  <sprite name="res cash">5,000、  <sprite name="res lumber"> 20、  <sprite name="res furniture"> 30</indent>\n\n簡素な木のカウンターに、ありあわせのグラス、そして酒を人目から隠しておける場所。基本のもぐり酒場に必要なのは、それだけです。この設備では、自家製酒を全種類と、上等な酒を1種類販売できます。\n\n<i><indent=30>ゆうべ遅く、そっと抜け出して泣いた。シカゴが恋しくて、どうしたって満たされやしない。</i>\n</indent><indent=40>――ベッシー・スミス「シカゴ・バウンド・ブルース」より</indent>
+info.small-speakeasy.name	小さなもぐり酒場
+info.small-speakeasy.desc	<indent=10>上等な酒を全種類販売できます。\n<sprite name="res fake-wine"> <sprite name="res fake-beer"> <sprite name="res sparkling-cider"> <sprite name="res bathtub-gin"> <sprite name="res rakija"> <sprite name="res corn whiskey"></b>\n加えて、瓶入りの酒を1種類販売できます。\n<sprite name="res whisky"> <sprite name="res brandy"> <sprite name="res vodka"> <sprite name="res rum">\n\n<b>必要条件：</b>\n<sprite name="ui skills"> もぐり酒場の心得、  <sprite name="res cash">7,500、  <sprite name="res lumber"> 40、  <sprite name="res furniture"> 40</indent>\n\nどっしりしたカウンターに上質な酒、それにテーブルと椅子をいくつか並べておけば、この小さなもぐり酒場の客足が途絶えることはありません。この設備では、上等な酒を全種類と、瓶入りの酒を1種類販売できます。\n\n<i><indent=30>ゆうべ遅く、そっと抜け出して泣いた。シカゴが恋しくて、どうしたって満たされやしない。</i>\n</indent><indent=40>――ベッシー・スミス「シカゴ・バウンド・ブルース」より</indent>
+info.garage-module.name	ガレージ
+info.garage-module.desc	<indent=10>組織が同時に抱えられる乗用車の台数を増やし、修理も安く済ませられるようにします。\n\n<b>必要条件：</b>\n<sprite name="skill garages"> <link="small-garages">ガレージ建設</link>、 <sprite name="res cash"> 250、 <sprite name="res bricks"> 5、 <sprite name="res sheet metal"> 2</indent>\n\n設置すると、組織の乗用車を停める駐車枠が増えるほか、安上がりな修理もできます。\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.truck-garage-module.name	トラック整備場
+info.truck-garage-module.desc	<indent=10>組織が同時に抱えられるトラックの台数を増やし、修理も安く済ませられるようにします。\n\n<b>必要条件：</b>\n<sprite name="skill truck-bays"> <link="truck-garage">トラック整備場</link>、 <sprite name="res cash"> 750、 <sprite name="res bricks"> 6、 <sprite name="res sheet metal"> 4</indent>\n\n設置すると、組織のトラックを停める駐車枠が増えるほか、安上がりな修理もできます。\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.production-champagne.name	シャンパン製造所
+info.production-champagne.desc	<indent=10>ラベル、氷、砂糖、偽造ワインからシャンパンを造ります。\n<b><sprite name="res labels"> + <sprite name="res ice"> + <sprite name="res sugar"> + <sprite name="res fake-wine"> <sprite name="ui arr sm right"> <sprite name="res champagne"></b>\n\n<b>必要条件：</b>\n<sprite name="skill champagne"><link="champagne-making">シャンパン製法</link>、 <sprite name="res cash"> 5000、 <sprite name="res barrels"> 50、 <sprite name="res pipes"> 20、 <sprite name="res lumber"> 20、 <sprite name="res sheet metal"> 20</indent>\n\n設置して<link="labels">偽造ラベル</link>、<link="ice">氷</link>、<link="sugar">砂糖</link>、<link="fake-wine">偽造ワイン</link>を供給すると、<link="champagne">シャンパン</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.production-dark-rum.name	スパイスト・ラム製造所
+info.production-dark-rum.desc	<indent=10>ラベル、オーク樽、スパイス、小瓶、樽入りラムからスパイスト・ラムを造ります。\n<b><sprite name="res labels"> + <sprite name="res oak-barrels"> + <sprite name="res spices"> + <sprite name="res small-bottles"> <sprite name="ui arr sm right"> <sprite name="res dark rum"></b>\n\n<b>必要条件：</b>\n<sprite name="skill dark-rum"><link="dark-rum-making">スパイスト・ラム造り</link>、 <sprite name="res cash"> 5000、 <sprite name="res half-barrel"> 50、 <sprite name="res pipes"> 20、 <sprite name="res lumber"> 20、 <sprite name="res bricks"> 20</indent>\n\n設置して<link="labels">偽造ラベル</link>、<link="oak-barrels">オーク樽</link>、<link="spices">スパイス</link>、<link="small-bottles">小瓶</link>を供給すると、<link="dark-rum">スパイスト・ラム</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.production-beer-kegs.name	大規模醸造所
+info.production-beer-kegs.desc	<indent=10>スチール樽、氷、密造ビールから樽ビールを造ります。\n<b><sprite name="res steel-barrels"> + <sprite name="res ice"> + <sprite name="res fake-beer"> <sprite name="ui arr sm right"> <sprite name="res beer-keg"></b>\n\n<b>必要条件：</b>\n<sprite name="skill beer-kegs"><link="beer-kegs-skill">樽ごとビール</link>、 <sprite name="res cash"> 4000、 <sprite name="res steel-barrels"> 20、 <sprite name="res ice"> 30、 <sprite name="res fake-beer"> 20</indent>\n\n設置して<link="steel-barrels">スチール樽</link>、<link="ice">氷</link>、<link="fake-beer">密造ビール</link>を供給すると、<link="beer-keg">樽ビール</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.production-aged-whiskey.name	熟成ウイスキー製造所
+info.production-aged-whiskey.desc	<indent=10>ラベル、オーク樽、小瓶、樽入りウイスキーから熟成ウイスキーを造ります。\n<b><sprite name="res labels"> + <sprite name="res oak-barrels"> + <sprite name="res small-bottles"> + <sprite name="res whiskey-barrel"> <sprite name="ui arr sm right"> <sprite name="res aged whiskey"></b>\n\n<b>必要条件：</b>\n<sprite name="skill aged-whiskey"><link="aged-whiskey-skill">ウイスキーの歳月</link>、 <sprite name="res cash"> 5000、 <sprite name="res barrels"> 50、 <sprite name="res pipes"> 20、 <sprite name="res lumber"> 20、 <sprite name="res sheet metal"> 20</indent>\n\n設置して<link="labels">偽造ラベル</link>、<link="oak-barrels">オーク樽</link>、<link="small-bottles">小瓶</link>、<link="whiskey-barrel">樽入りウイスキー</link>を供給すると、<link="aged-whiskey">熟成ウイスキー</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.production-cordial.name	リキュール製造所
+info.production-cordial.desc	<indent=10>ラベル、果物、氷、瓶、樽入りウォッカ（または中性アルコール）からリキュールを造ります。\n<b><sprite name="res labels"> + <sprite name="res fruit"> + <sprite name="res ice"> + <sprite name="res bottles"> + <sprite name="res vodka-barrel"> <sprite name="ui arr sm right"> <sprite name="res cordials">\n<sprite name="res labels"> + <sprite name="res citrus"> + <sprite name="res ice"> + <sprite name="res bottles"> + <sprite name="res vodka-barrel"> <sprite name="ui arr sm right"> <sprite name="res cordials">\n<sprite name="res labels"> + <sprite name="res grape-juice"> + <sprite name="res ice"> + <sprite name="res bottles"> + <sprite name="res alcohol-btl"> <sprite name="ui arr sm right"> <sprite name="res cordials"></b>\n\n<b>必要条件：</b>\n<sprite name="skill cordials"><link="cordial-making">親愛なるリキュール</link>、 <sprite name="res cash"> 7500、 <sprite name="res barrels"> 50、 <sprite name="res pipes"> 20、 <sprite name="res lumber"> 20</indent>\n\n設置して<link="labels">偽造ラベル</link>、<link="fruit-other">果物</link>、<link="ice">氷</link>、<link="bottles">瓶</link>、<link="vodka-barrels">樽入りウォッカ</link>を供給すると、<link="cordials">リキュール</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.production-gin.name	ジン製造所
+info.production-gin.desc	<indent=10>ラベル、オーク樽、柑橘類、バスタブ・ジン（またはスパイスと中性アルコール）からジンを造ります。\n<b><sprite name="res labels"> + <sprite name="res oak-barrels"> + <sprite name="res citrus"> + <sprite name="res bathtub-gin">\n<sprite name="res labels"> + <sprite name="res spices"> + <sprite name="res citrus"> + <sprite name="res small-bottles"> + <sprite name="res alcohol-btl"></b>\n\n<b>必要条件：</b>\n<sprite name="skill gin"><link="gin-making">本物のジン</link>、 <sprite name="res cash"> 7500、 <sprite name="res labels"> 50、 <sprite name="res pipes"> 20、 <sprite name="res lumber"> 20</indent>\n\n設置して<link="labels">偽造ラベル</link>、<link="oak-barrels">オーク樽</link>、<link="citrus">柑橘類</link>、<link="bathtub-gin">バスタブ・ジン</link>を供給すると、<link="gin">ジン</link>を生産する設備です。できた酒は街じゅうの店に売れるほか、自分の店でも売れます。
+info.gambling-den.name	賭場
+info.gambling-den.desc	<indent=10>住宅用の建物の奥にひっそりと構えた、賭博専用の空間です。気に入った設備を何でも設置できます。\n\n<b>必要条件：</b>\n<sprite name="res cash"> 1200</indent>\n\n忠実なフロント企業の店主を通じて賭場を手に入れたら、いろいろな設備で埋めていきましょう。常連客から、ふらりと訪れる客までが次々に引き寄せられ、待ち構えるあなたの手に、喜んで金を（ついでに借金も）残していってくれます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.casino.name	カジノ
+info.casino.desc	<b>一部の都市でのみ使える、地域限定の設備です。</b>\n\n<indent=10>住宅を改装した、いくつもの部屋が連なるアトランティックシティの豪華な店です。あらゆるゲームと設備を備えられます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-clean-money">資金洗浄</link>、 <sprite name="res cash"> 2500</indent>\n\n忠実なフロント企業の店主を通じてカジノ用の住宅を手に入れたら、低額ゲームから高額ゲームまで、さまざまな設備を並べましょう。客の金が組織の金庫へすんなり移るよう、手助けしてやるのです。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.homemade-booze.name	自家製酒
+info.homemade-booze.desc	<indent=10>陶器の甕で造る、素朴な自家製の酒です。</indent>\n\n手に入りやすい身近な原料を使い、<link="crocks">陶器の甕</link>や<link="small-bottles">小瓶</link>で造る簡単な酒です。街の店に売るのはもちろん、自分の<link="backroom-bootlegger">裏部屋の密売所</link>や<link="corner-speakeasy">街角のもぐり酒場</link>でも売れます。さらに、もっと儲かる<link="refined-booze">上等な酒</link>の原材料にもなります。\n\n<indent=10><b>自家製酒の種類：</b>\n<sprite name="res brick-wine"> <link="homebooze-brick-wine">ブリックワイン</link>\n<sprite name="res cider"> <link="cider">シードル</link>\n<sprite name="res home-brew"> <link="home-brew">自家製ビール</link>\n<sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>\n<sprite name="res apple-jack"> <link="applejack">アップルジャック</link><i>（地域限定）</i>\n<sprite name="res fruit-wine"> <link="fruit-wine">フルーツワイン</link><i>（地域限定）</i>\n\n<i><indent=30>年寄りの酔っぱらいは、年寄りの医者よりも多い。</i></indent>\n<indent=40>――ラブレー</indent>
+info.refined-booze.name	上等な酒
+info.refined-booze.desc	<indent=10>自家製酒にさらに手を加え、もっと儲かるようにした酒です。</indent>\n\n<link="homemade-booze">自家製酒</link>にほかの原料を合わせ、<link="bottles">瓶</link>や<link="small-bottles">小瓶</link>に詰めて仕上げる、手の込んだ酒の仲間です。街の店に売るのはもちろん、組織の<link="corner-speakeasy">街角のもぐり酒場</link>やサパークラブでも売れます。必要なスキルを身につければ、製造設備を改良し、自家製酒を使わずに、原料から直接造ることも可能です。\n\n<indent=10><b>上等な酒の種類：</b>\n<sprite name="res fake-wine"><link="fake-wine">偽造ワイン</link>\n<sprite name="res sparkling-cider"><link="sparkling-cider">スパークリング・シードル</link>\n<sprite name="res fake-beer"><link="fake-beer">密造ビール</link>\n<sprite name="res bathtub-gin"><link="bathtub-gin">バスタブ・ジン</link>\n<sprite name="res rakija"><link="rakija">ラキヤ</link><i>（地域限定）</i>\n<sprite name="res corn whiskey"><link="corn-whiskey">コーンウイスキー</link><i>（地域限定）</i></indent>\n\n<indent=30><i>節制とは、良きものをほどほどにたしなみ、悪しきものをいっさい断つことである。</i></indent>\n<indent=40>――フランシス・E・ウィラード</indent>
+info.brick-wine-making.name	ブリックワイン造り
+info.brick-wine-making.desc	このスキルを習得すると、組織が支配する建物に<link="homebooze-brick-wine">裏部屋のブリックワイン製造設備</link>を<b>設置</b>できるようになります。 <sprite name="res brick-wine"> <link="brick-wine">ブリックワイン</link>造りの基本を学べば、 <sprite name="res jugs"> <link="crocks">陶器の甕</link>と小型樽入りの <sprite name="res grape-juice"> <link="grape-juice">濃縮ブドウ果汁</link>から、ブリックワインを造れます。\n\n<indent=30><i>労働【名詞】AがBのために財産を得る過程の一つ。</i></indent>\n<indent=40>――アンブローズ・ビアス</indent>
+info.cider-making.name	シードル造り
+info.cider-making.desc	このスキルを習得すると、組織が支配する建物に<link="homebooze-cider">裏部屋のシードル製造設備</link>を<b>設置</b>できるようになります。シードル造りを学べば、 <sprite name="res jugs"> <link="crocks">陶器の甕</link>を使って、小型樽入りの <sprite name="res apple-juice"> <link="apple-juice">リンゴ果汁</link>を <sprite name="res cider"> <link="cider">シードル</link>に変えられます。\n\n<indent=30><i>真実は未来に語らせ、一人ひとりをその仕事と業績で評価させればいい。現在は彼らのものだ。だが、私がまさにそのために働いてきた未来は、私のものだ。</i>\n</indent><indent=40>――ニコラ・テスラ</indent>
+info.home-brew-making.name	自家製ビール造り
+info.home-brew-making.desc	このスキルを習得すると、組織が支配する建物に<link="homebooze-home-brew">裏部屋の自家製ビール製造設備</link>を<b>設置</b>できるようになります。 <sprite name="res home-brew"> <link="home-brew">自家製ビール</link>の造り方を教われば、 <sprite name="res jugs"> <link="crocks">陶器の甕</link>と容器入りの <sprite name="res malt"> <link="malt">麦芽シロップ</link>から、自家製ビールを造れます。\n\n<indent=30><i>あらゆる仕事の目的は、何かを生み出すか、成し遂げることにある。そのどちらにも、先見の明、体系、計画、知性、そして誠実な志が欠かせない。もちろん、汗もだ。</i>\n</indent><indent=40>――トーマス・エジソン</indent>
+info.moonshine-making.name	ムーンシャイン造り
+info.moonshine-making.desc	このスキルを習得すると、組織が支配する建物に<link="homebooze-moonshine">裏部屋のムーンシャイン製造設備</link>を<b>設置</b>できるようになります。このスキルを覚えると、 <sprite name="res jugs"> <link="crocks">陶器の甕</link>を使って、 <sprite name="res alcohol-btl"> <link="neutral-alcohol">中性アルコール</link>を <sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>に変えられるようになります。\n\n<indent=30><i>人は、すでに成し遂げたことには決して目を留めない。見えるのは、まだ残っていることばかりだ。</i>\n</indent><indent=40>――マリー・スクウォドフスカ・キュリー</indent>
+info.brick-wine-making-upgrade.name	おまけのレンガ
+info.brick-wine-making-upgrade.desc	このスキルを覚えると、既存の<link="homebooze-brick-wine">裏部屋のブリックワイン製造設備</link>を<b>改良</b>し、改良型ブリックワイン製造設備にできるようになります。改良後は、 <sprite name="res brick-wine"> <link="brick-wine">ブリックワイン</link>の生産量が50%増えます。\n\n<indent=30><i>カナダの悪党どもと取引しているかって？カナダがどこの通りにあるのかさえ知らないね。</i>\n</indent><indent=40>――アル・カポネ</indent>
+info.cider-making-upgrade.name	圧搾は急務
+info.cider-making-upgrade.desc	このスキルを覚えると、既存の<link="homebooze-cider">裏部屋のシードル製造設備</link>を<b>改良</b>し、改良型シードル製造設備にできるようになります。改良後は、 <sprite name="res cider"> <link="cider">シードル</link>の生産量が50%増えます。\n\n<indent=30><i>罰を受けない罪が悔やまれることはない。私たちが涙するのは結果に対してであって、過ちに対してではない。</i>\n</indent><indent=40>――レティシア・エリザベス・ランドン</indent>
+info.home-brew-making-upgrade.name	もっと麦芽を
+info.home-brew-making-upgrade.desc	このスキルを覚えると、既存の<link="homebooze-home-brew">裏部屋の自家製ビール製造設備</link>を<b>改良</b>し、改良型自家製ビール製造設備にできるようになります。改良後は、 <sprite name="res home-brew"> <link="home-brew">自家製ビール</link>の生産量が50%増えます。\n\n<indent=30><i>都市は、人類を呑み込む深淵である。</i>\n</indent><indent=40>――ジャン＝ジャック・ルソー</indent>
+info.moonshine-making-upgrade.name	抽出の極意
+info.moonshine-making-upgrade.desc	このスキルを覚えると、既存の<link="homebooze-moonshine">裏部屋のムーンシャイン製造設備</link>を<b>改良</b>し、改良型ムーンシャイン製造設備にできるようになります。改良後は、 <sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>の生産量が50%増えます。\n\n<indent=30><i>私が酒を売れば、密売と呼ばれる。うちの客がレイクショア・ドライブで銀の盆にのせて出せば、おもてなしと呼ばれる。</i>\n</indent><indent=40>――アル・カポネ</indent>
+info.homemade-brandy-making.name	自家製ブランデー造り
+info.homemade-brandy-making.desc	このスキルを習得すると、組織が支配する建物に<link="production-homemade-brandy">自家製ブランデー蒸留器</link>を<b>設置</b>できるようになります。習得後は、 <sprite name="res jugs"> <link="crocks">陶器の甕</link>と <sprite name="res half-barrel"> <link="half-barrel">小型樽</link>を使って、 <sprite name="res fruit"><link="fruit-other">果物</link>や <sprite name="res citrus"><link="citrus">柑橘類</link>を <sprite name="res homemade-brandy"><link="homemade-brandy">自家製ブランデー</link>に変えられます。\n\n<i><indent=30><i>どの木も、たわわに実った美しい果実を目の前に垂らし、私を誘った。すると、もぎ取って食べたいという思いが、にわかに胸に湧き起こった。</i></indent>\n<indent=40>――ジョン・ミルトン</indent>
+info.fake-wine-skill.name	裏部屋でのワイン造り
+info.fake-wine-skill.desc	もっと儲かる瓶入りの <sprite name="res fake-wine"> <link="fake-wine">偽造ワイン</link>を造り、販路を広げるためのスキルです。このスキルを習得すると、組織が支配する建物に<link="production-fake-wine">偽造ワイン製造設備</link>を<b>設置</b>できるようになります。\n\n<indent=30><i>労働【名詞】AがBのために財産を得る過程の一つ。</i></indent>\n<indent=40>――アンブローズ・ビアス</indent>
+info.sparkling-cider-skill.name	スパークリング・シードル（スキル）
+info.sparkling-cider-skill.desc	手持ちの <sprite name="res cider"> <link="cider">シードル</link>に、しゅわっとした泡を加えるスキルです。泡が立つだけで、客は余計に払ってくれます。このスキルを習得すると、組織が支配する建物に<link="production-sparkling-cider">スパークリング・シードル製造設備</link>を<b>設置</b>できるようになります。\n\n<indent=30><i>真実は未来に語らせ、一人ひとりをその仕事と業績で評価させればいい。現在は彼らのものだ。だが、私がまさにそのために働いてきた未来は、私のものだ。</i>\n</indent><indent=40>――ニコラ・テスラ</indent>
+info.fake-beer-skill.name	裏部屋での醸造
+info.fake-beer-skill.desc	手持ちの <sprite name="res home-brew"> <link="home-brew">自家製ビール</link>を、もっと本物に近い一杯へと格上げするスキルです。このスキルを習得すると、組織が支配する建物に<link="production-fake-beer">密造ビール製造設備</link>を<b>設置</b>できるようになります。\n\n<indent=30><i>都市は、人類を呑み込む深淵である。</i>\n</indent><indent=40>――ジャン＝ジャック・ルソー</indent>
+info.bathtub-gin-skill.name	バスタブ・ジン造り
+info.bathtub-gin-skill.desc	<sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>を薄めて手を加え、カクテルシェーカーに入れても恥ずかしくない酒に変える方法を学びます。このスキルを習得すると、組織が支配する建物に<link="production-bathtub-gin">バスタブ・ジン製造設備</link>を<b>設置</b>できるようになります。\n\n<indent=30><i>私が酒を売れば、密売と呼ばれる。うちの客がレイクショア・ドライブで銀の盆にのせて出せば、おもてなしと呼ばれる。</i>\n</indent><indent=40>――アル・カポネ</indent>
+info.apple-press.name	リンゴ圧搾
+info.apple-press.desc	<sprite name="res apples"> <link="apples">リンゴ</link>を果汁に変える方法を学びます。これで <sprite name="res apple-juice"> <link="apple-juice">リンゴ果汁</link>を、より安く、工場並みの大きな規模で作れます。このスキルを習得すると、組織が支配する建物に<link="conversion-apple-juice">リンゴ圧搾機</link>を<b>設置</b>できるようになります。\n\n<i><indent=30><i>リンゴこそ、果物のなかで最も気高いものに違いない。</i></indent>\n<indent=40>――ヘンリー・デイヴィッド・ソロー</indent>
+info.grape-press.name	ブドウ圧搾
+info.grape-press.desc	<sprite name="res grapes"> <link="grapes">ブドウ</link>を <sprite name="res grape-juice"> <link="grape-juice">濃縮ブドウ果汁</link>に加工する方法を学びます。これで<link="brick-wine">ブリックワイン</link>を、より安く、工場並みの大きな規模で造れます。\nこのスキルを習得すると、組織が支配する建物に<link="conversion-grape-juice">ブドウ圧搾機</link>を<b>設置</b>できるようになります。\n\n<i><indent=30><i>まだ熟していないブドウを欲しがるな。</i></indent>\n<indent=40>――ホラティウス</indent>
+info.malt-making.name	麦芽作り
+info.malt-making.desc	<sprite name="res barley"> <link="barley">大麦</link>を <sprite name="res malt"> <link="malt">麦芽シロップ</link>に加工する方法を学び、ビール造りの設備に供給できるようにします。このスキルを習得すると、組織が支配する建物に<link="conversion-malt">麦芽加工所</link>を<b>設置</b>できるようになります。\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.backroom-distillation.name	即席蒸留器
+info.backroom-distillation.desc	手頃で手に入りやすい <sprite name="res corn-syrup"> <link="corn-syrup">コーンシロップ</link>から <sprite name="res alcohol-btl"> <link="neutral-alcohol">中性アルコール</link>を造るスキルです。このスキルを習得すると、組織が支配する建物に<link="conversion-neutral-alcohol">裏部屋の簡易蒸留所</link>を<b>設置</b>できるようになります。\n\n<i><indent=30>神よ、私を金床に横たえたまえ。打って、叩いて、一本のバールに鍛え上げたまえ。古い壁をこじ開けさせたまえ。古い土台を持ち上げ、ゆるめさせたまえ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.applejack-making.name	アップルジャック造り
+info.applejack-making.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n<sprite name="res ice"> <link="ice">氷</link>を使って、 <sprite name="res apples"> <link="apples">リンゴ</link>や <sprite name="res apple-juice"> <link="apple-juice">リンゴ果汁</link>から <sprite name="res apple-jack"> <link="applejack">アップルジャック</link>を造る方法を学びます。このスキルを習得すると、組織が支配する建物に裏部屋のアップルジャック製造設備を<b>設置</b>できるようになります。\n\n<i><indent=30><i>霜と光が織りなすこの奔放なわざ、果てしない栄光のこの片鱗は、なんという不思議な変容の奇跡だろうか。</i></indent>\n<indent=40>――ジョン・グリーンリーフ・ホイッティア</indent>
+info.moonshine-distillation.name	ムーンシャイン蒸留
+info.moonshine-distillation.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n<sprite name="res steel-barrels"> <link="steel-barrels">スチール樽</link>を使い、 <sprite name="res corn"> <link="corn">トウモロコシ</link>から <sprite name="res moonshine"> <link="moonshine">ムーンシャイン</link>を蒸留する方法を学びます。習得すると、組織が支配する建物ならどこにでも、裏部屋のムーンシャイン蒸留器を<b>設置</b>できるようになります。\n\n<i><indent=30><i>寝る前に熱いウイスキーをぐいっと一杯――あまり科学的とは言えないが、これが効くのだ。</i></indent>\n<indent=40>――アレクサンダー・フレミング</indent>
+info.fruit-brandy-skill.name	プラム・ブランデー
+info.fruit-brandy-skill.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\nこのスキルを覚えると、 <sprite name="res plums"> <link="plums">プラム</link>を発酵させてから蒸留し、 <sprite name="res rakija"> <link="rakija">ラキヤ</link>という恐ろしく強い酒を造れるようになります。構成員が習得すれば、組織が支配する建物にラキヤ蒸留器を<b>設置</b>できます。\n\n<indent=30>杯と唇のあいだでは、多くのことが起こるものだ。</indent>\n<indent=40>――ギリシャのことわざ</indent>
+info.corn-whiskey-skill.name	コーンウイスキー造り
+info.corn-whiskey-skill.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n需要のある都市で、 <sprite name="res corn"> <link="corn">トウモロコシ</link>を <sprite name="res corn whiskey"> <link="corn-whiskey">コーンウイスキー</link>に加工できるようになるスキルです。構成員がこのスキルを覚えると、コーンウイスキー蒸留器を<b>設置</b>できます。\n\n<indent=30><i>ウイスキーで治らぬ病に、つける薬はない。</i></indent>\n<indent=40>――アイルランドのことわざ</indent>
+info.bourbon-sources.name	バーボン需要
+info.bourbon-sources.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n誰かからこのスキルを教わると、バーボンを必要としている店がマップに表示されます。\n\n<indent=30><i>銃とトランプひと組とウイスキーの壺を持っていないケンタッキー男など、生まれてこのかた見たことがない。</i></indent>\n<indent=40>――アンドリュー・ジャクソン</indent>
+info.bourbon-making.name	バーボン偽造
+info.bourbon-making.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\nケンタッキーの人々と知り合いになれば、うまく口説いて、偽の <sprite name="res bourbon"> <link="bourbon">バーボン</link>の造り方を教えてもらえるかもしれません。この知識を手に入れると、組織が支配する建物にバーボン瓶詰め設備を<b>設置</b>できるようになります。\n\n<i><indent=30>蛇に噛まれたときに備えて、いつもウイスキーの大瓶を持ち歩くべし。さらに、いつも小さな蛇も持ち歩くべし。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.barrel-aging.name	樽熟成
+info.barrel-aging.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n<sprite name="res corn"> トウモロコシから <sprite name="res whiskey-barrel"> 樽入りウイスキーを造るためのスキルです。組織がこのスキルを覚えると、コーンウイスキー蒸留器を<b>改良</b>して、瓶入りのコーンウイスキーに加え、樽入りウイスキーも数樽ずつ生産できるようになります。\n\n<indent=30><i>穀物が絶えるのは、その都市に復讐の矛先が向けられたしるしである。</i></indent>\n<indent=40>――シュメールのことわざ</indent>
+info.sanitary-measures.name	衛生対策
+info.sanitary-measures.desc	酒造りの設備をできるだけ清潔で無菌に近い状態に保つと、生産量が増えます。このスキルを覚えると、酒の製造設備に拡張設備「<b>蒸気殺菌機</b>」を追加できるようになります。\n\n<indent=30><i>何もかも、洗えばきれいに片づく。</i></indent>\n<indent=40>――ミゲル・デ・セルバンテス</indent>
+info.industrial-filters.name	工業用フィルター
+info.industrial-filters.desc	発酵や蒸留の前に原材料を加工すると、不要なくずや細かな粒といった残りかすがたまり、酒の仕上がりに響くことがあります。それを防ぐのが、このスキルです。覚えると拡張設備「<b>工業用フィルター</b>」を追加でき、1回分の原材料からより多くの酒を造れるようになります。\n\n<indent=30><i>勤労なき人生は罪であり、芸術なき勤労は野蛮である。</i></indent>\n<indent=40>――ジョン・ラスキン</indent>
+info.good-yeast.name	上質な酵母
+info.good-yeast.desc	酵母――この働き者の小さな菌類こそ、発酵の原動力です。植物の単純な糖からアルコールを生み出す力のおかげで、人類に最も愛される微生物となりました。上等な工業用の酵母なら、仕事ははるかに速く進みます。手に入れたら、酒の製造設備に拡張設備「<b>上質な酵母</b>」を設置して、生産を速めましょう。\n\n<indent=30><i>自然を学べば学ぶほど、造物主の御業に驚かされるばかりだ。私は実験室で仕事に打ち込みながら、祈りを捧げている。</i></indent>\n<indent=40>――ルイ・パスツール</indent>
+info.trap-door.name	落とし戸
+info.trap-door.desc	禁酒法は、酒場の主人に難題を突きつけました。客に出す酒は十分に置いておきたい。けれども置きすぎれば、手入れのときに警官にごっそり持っていかれてしまいます。その答えが隠し扉です。このスキルを覚えると、密売所やもぐり酒場に<b>落とし戸</b>を設置し、1日に売れる酒の量を増やせるようになります。\n\n<indent=30><i>秘密ほど速く広まるものはない。</i></indent>\n<indent=40>――レティシア・エリザベス・ランドン</indent>
+info.printed-promotions.name	宣伝チラシ
+info.printed-promotions.desc	印刷所の主人や、印刷物を大量に使う人と親しくなりましたか？それなら、印刷のことを一から十まで教えてもらいましょう。このスキルを習得すると、支配下のもぐり酒場に拡張設備「<b>宣伝チラシ</b>」を設置し、1日に売れる酒の量を増やせるようになります。\n\n<indent=30><i>天使が書いたものでも、刷るのはやはり悪魔でなければならない。</i></indent>\n<indent=40>――トマス・ムーア</indent>
+info.bootleg-whiskey.name	密造ウイスキー
+info.bootleg-whiskey.desc	<sprite name="res whisky"> <link="whiskey-bottled">ウイスキー</link>らしきものの造り方を学びます。自分では、本物とは少し違うとわかるでしょう。客も、本物とは少し違うと気づくでしょう。それでも、背に腹は代えられない時代です。\n\nこのスキルを習得すると、組織が支配する建物に<i>即席ウイスキー蒸留器</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>思わぬ不首尾に戸惑い、心を乱し、誘惑者は立ちつくした。返す言葉もない。たくらみは見破られ、望みは打ち砕かれたのだ。</i></indent>\n<indent=40>――ジョン・ミルトン</indent>
+info.bootleg-vodka.name	密造ウォッカ
+info.bootleg-vodka.desc	<sprite name="res vodka"> <link="vodka-bottled">ウォッカ</link>らしきものの造り方を学びます。自分では、本物とは少し違うとわかるでしょう。客も、本物とは少し違うと気づくでしょう。それでも、背に腹は代えられない時代です。\n\nこのスキルを習得すると、組織が支配する建物に<i>即席ウォッカ蒸留器</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>つまるところ、嘘とは何か。仮面をつけた真実にすぎない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.bootleg-brandy.name	密造ブランデー
+info.bootleg-brandy.desc	<sprite name="res brandy"> <link="brandy-bottled">ブランデー</link>らしきものの造り方を学びます。自分では、本物とは少し違うとわかるでしょう。客も、本物とは少し違うと気づくでしょう。それでも、背に腹は代えられない時代です。\n\nこのスキルを習得すると、組織が支配する建物に<i>即席ブランデー蒸留器</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>思わぬ不首尾に戸惑い、心を乱し、誘惑者は立ちつくした。返す言葉もない。たくらみは見破られ、望みは打ち砕かれたのだ。</i></indent>\n<indent=40>――ジョン・ミルトン</indent>
+info.bootleg-rum.name	密造ラム
+info.bootleg-rum.desc	<sprite name="res rum"> <link="rum-bottled">ラム</link>らしきものの造り方を学びます。自分では、本物とは少し違うとわかるでしょう。客も、本物とは少し違うと気づくでしょう。それでも、背に腹は代えられない時代です。\n\nこのスキルを習得すると、組織が支配する建物に<i>即席ラム蒸留器</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>つまるところ、嘘とは何か。仮面をつけた真実にすぎない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.whiskey-still.name	小型ウイスキー蒸留器
+info.whiskey-still.desc	<sprite name="res whiskey-barrel"> <link="whiskey-barrel">樽入りウイスキー</link>を造るための、本格的なウイスキー蒸留器の作り方を学びます。\n\nこのスキルを習得すると、組織が支配する建物に<i>小規模ウイスキー蒸留所</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>グラスに注がれるウイスキーの軽やかな調べが、心地よい幕間となった。</i></indent>\n<indent=40>――ジェイムズ・ジョイス</indent>
+info.brandy-still.name	小型ブランデー蒸留器
+info.brandy-still.desc	<sprite name="res brandy-barrel"> <link="brandy-barrel">樽入りブランデー</link>を造るための、本格的なブランデー蒸留器の作り方を学びます。\n\nこのスキルを習得すると、組織が支配する建物に<i>小規模ブランデー蒸留所</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>男はブランデーをもうひと口あおり、最悪の事態を覚悟した者のように、大きな金髪の頭を振った。</i></indent>\n<indent=40>――ロバート・ルイス・スティーヴンソン</indent>
+info.rum-still.name	小型ラム蒸留器
+info.rum-still.desc	<sprite name="res barrel-rum"> <link="rum-barrel">樽入りラム</link>を造るための、本格的なラム蒸留器の作り方を学びます。\n\nこのスキルを習得すると、組織が支配する建物に<i>小規模ラム蒸留所</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>すべての道はラムに通ず。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.vodka-still.name	小型ウォッカ蒸留器
+info.vodka-still.desc	<sprite name="res vodka-barrel"> <link="vodka-barrel">樽入りウォッカ</link>を造るための、本格的なウォッカ蒸留器の作り方を学びます。\n\nこのスキルを習得すると、組織が支配する建物に<i>小規模ウォッカ蒸留所</i>を<b>設置</b>できるようになります。\n\n<indent=30><i>葉巻を一本か、ウォッカを一杯やると……自我が真っ二つに割れ、自分のことを三人称で考え始める。</i></indent>\n<indent=40>――アントン・チェーホフ</indent>
+info.booze-bottling.name	酒の瓶詰め
+info.booze-bottling.desc	酒を <sprite name="res bottles"> <link="bottles">瓶</link>に詰め、 <sprite name="res labels"> <link="labels">ラベル</link>まできちんと貼って仕上げる方法を学びます。\n\nこのスキルを習得すると、組織が支配する建物に<i>小型瓶詰め設備</i>を<b>設置</b>できるようになります。\n\n\n\n<indent=30><i>夜の摩天楼は、煙と星のなかにそびえ、魂を宿す。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.backroom-bootlegging.name	裏部屋での密売
+info.backroom-bootlegging.desc	仲買人を通さず、喉を渇かせた客に少量の自家製酒を直接売れるようになるスキルです。\n\nこのスキルを習得すると、組織が支配する建物に<i><link="backroom-bootlegger">裏部屋の密売所</link></i>を<b>設置</b>できるようになります。\n\n<indent=30><i>六十日なんて、好きに過ごせるなら長くはない。でも、酒のない監房こそ本物の牢屋だ。酒が手に入らなきゃ、人生はただただみじめ。</i></indent>\n<indent=40>――マ・レイニー</indent>
+info.local-speakeasies.name	街角のもぐり酒場
+info.local-speakeasies.desc	密売所を改良し、あらゆる種類の自家製酒を売れる本格的なもぐり酒場にします。そのほかの品も、いくつか扱えるようになります。\n\nこのスキルを習得すると、組織が支配する建物に<i><link="corner-speakeasy">街角のもぐり酒場</link></i>を<b>設置</b>したり、大型自家製酒密売所を<b>改良</b>したりできます。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.small-speakeasy-skill.name	もぐり酒場の心得
+info.small-speakeasy-skill.desc	もぐり酒場を広げて、幅広い種類の酒を売れるようにします。\n\nこのスキルを習得して、小さなもぐり酒場を設置するか、街角のもぐり酒場を拡張すると、ウイスキーやブランデー、ラム、ウォッカなどを地元の客に直接売れるようになります。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.supper-clubs.name	サパークラブ
+info.supper-clubs.desc	憲法修正第18条が成立すると、サパークラブが次々に現れました。当局の詮索の目を逃れて集まり、食事を（そして酒も）楽しめる会員制クラブとして、人気を集めたのです。\n\nこのスキルを覚えると、組織が支配する建物に<i>サパークラブ</i>を設置できるようになります。\n\n<indent=30><i>いとしい人が荷物をまとめて出ていったら、家はなんと寂しく見えることか。ムーンシャインを飲んだって、なあ、心は自由になれやしない。</i></indent>\n<indent=40>――ブラインド・レモン・ジェファーソン</indent>
+info.large-clubs.name	大型店舗
+info.large-clubs.desc	一流の娯楽施設を開いて、最高の名声を手に入れましょう。ダンスホールにしますか？ジャズクラブ？それとも高級レストラン？どれを選んでも、街いちばんの人気店になることは間違いありません。\n\n<indent=30><i>ブルースマンは引退しない。ある日ばったり倒れるだけだ。</i></indent>\n<indent=40>――バディ・ガイ</indent>
+info.upgraded-bootlegging.name	密売の拡大
+info.upgraded-bootlegging.desc	このスキルを習得すると、<link="backroom-bootlegger">裏部屋の密売所</link>を改良し、複数の種類の<link="homemade-booze">自家製酒</link>を売れるようになります。もともと売っていた種類の自家製酒も、改良後はさらに多く売れます。\n\n<indent=30><i>ゆうべ、木にもたれて突っ立ってるところを見たよ。具合が悪いなんて言ってたけど、どう見てもへべれけだったね。</i></indent>\n<indent=40>――ルシール・ボーガン「スロッピー・ドランク・ブルース」より</indent>
+info.superior-stills.name	上等な蒸留器
+info.superior-stills.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\nこのスキルを覚えると、裏部屋のムーンシャイン蒸留器を<b>改良</b>し、改良型ムーンシャイン蒸留器に作り替えられるようになります。作り替えると、 <sprite name="res moonshine"> <link="moonshine">ムーンシャインの生産量</link>が50%増えます。\n\n<indent=30><i>私が酒を売れば、密売と呼ばれる。うちの客がレイクショア・ドライブで銀の盆にのせて出せば、おもてなしと呼ばれる。</i>\n</indent><indent=40>――アル・カポネ</indent>
+info.fruitful-operations.name	実りある商売
+info.fruitful-operations.desc	<b>一部の都市でのみ習得できる、地域限定のスキルです。</b>\n\n構成員がこのスキルを覚えると、組織が支配する建物に裏部屋のフルーツワイン製造設備を設置できるようになります。設置したら、 <sprite name="res fruit"> <link="fruit-other">果物</link>と <sprite name="res sugar"> <link="sugar">砂糖</link>を混ぜて発酵させ、 <sprite name="res small-bottles"> <link="small-bottles">小瓶</link>入りの <sprite name="res fruit-wine"> <link="fruit-wine">フルーツワイン</link>を造りましょう。\n\n<indent=30><i>サクランボやイチゴの味は、子どもと小鳥に聞くがよい。</i></indent>\n<indent=40>――ヨハン・ヴォルフガング・フォン・ゲーテ</indent>
+info.champagne-making.name	シャンパン製法
+info.champagne-making.desc	このスキルを覚えると、組織が支配する建物にシャンパン製造所を設置できるようになります。酒造りに華やかさを、そして泡を添えましょう。シャンパン製造所では、手持ちの <sprite name="res fake-wine"> <link="fake-wine">偽造ワイン</link>に、 <sprite name="res ice"> <link="ice">氷</link>と <sprite name="res sugar"> <link="sugar">砂糖</link>を使って手を加えます。仕上げに <sprite name="res labels"> <link="labels">偽造ラベル</link>を貼れば、 <sprite name="res champagne"> <link="champagne">シャンパン</link>として通用する品の出来上がりです。\n\n<indent=30><i>シャンパンは、人生を彩る優雅な贅沢の一つである。</i></indent>\n<indent=40>――チャールズ・ディケンズ</indent>
+info.dark-rum-making.name	スパイスト・ラム造り
+info.dark-rum-making.desc	このスキルを覚えると、組織が支配する建物にスパイスト・ラム製造所を設置し、スパイスト・ラムを造れるようになります。\n\n普通のラムも悪くはありません。けれども、スパイスト・ラムには粋と個性があります。設備が動きだせば、 <sprite name="res barrel-rum"> <link="rum-barrel">樽入りラム</link>から <sprite name="res dark rum"> <link="dark-rum">スパイスト・ラム</link>を造れます。ラムを <sprite name="res oak-barrels"> <link="oak-barrels">オーク樽</link>に移し、 <sprite name="res spices"> <link="spices">スパイス</link>を加えて、しばらく寝かせましょう。あとは <sprite name="res bottles"> <link="bottles">瓶</link>に詰め、仕上げに <sprite name="res labels"> <link="labels">ラベル</link>を貼れば完成です。\n\n<indent=30><i>ラムと真の信仰ほど心を鎮めてくれるものは、間違いなく、ほかにない。</i></indent>\n<indent=40>――バイロン卿</indent>
+info.beer-kegs-skill.name	樽ごとビール
+info.beer-kegs-skill.desc	このスキルを習得すると、ビールを樽ごと出荷できる大規模醸造所を設置できるようになります。\n\n瓶ビールはかさばるうえ、大量にさばくには向きません。けれどもスチール樽に詰めれば、話は別です。手順もいたって簡単。 <sprite name="res fake-beer"> <link="fake-beer">密造ビール</link>と <sprite name="res ice"> <link="ice">氷</link>、それに <sprite name="res steel-barrels"> <link="steel-barrels">スチール樽</link>を用意しましょう。詰めて、冷やして、出荷するだけです！\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.aged-whiskey-skill.name	ウイスキーの歳月
+info.aged-whiskey-skill.desc	このスキルを覚えると、組織が支配する建物に熟成ウイスキー製造所を設置できるようになります。\n\n造りたてのウイスキーでも酔えます。けれども熟成ウイスキーなら、オークが豊かに香るなめらかな余韻とともに酔えるのです。作業はいたって簡単。 <sprite name="res whiskey-barrel"> <link="whiskey-barrel">樽入りウイスキー</link>をいくつか <sprite name="res oak-barrels"> <link="oak-barrels">オーク樽</link>に移し、あとは時の流れに任せるだけです。\n\n<indent=30><i>何事も過ぎれば毒だ。だが、うまいウイスキーは、過ぎるくらいでようやく足りる。</i></indent>\n<indent=40>――マーク・トウェイン</indent>
+info.gin-making.name	本物のジン
+info.gin-making.desc	本物のジンの造り方を学ぶと、組織が支配する建物にジン製造所を設置できるようになります。\n\n禁酒法以前の、昔ながらのジンのレシピをよみがえらせましょう。もとになる酒を <sprite name="res oak-barrels"> <link="oak-barrels">オーク樽</link>に入れ、 <sprite name="res citrus"> <link="citrus">柑橘類</link>と <sprite name="res spices"> <link="spices">スパイス</link>を加えて寝かせてから、瓶に詰めます。\n\n<indent=30><i>芸術のための芸術など、ジンのためのジンと同じくらい意味がない。</i></indent>\n<indent=40>――W・サマセット・モーム</indent>
+info.cordial-making.name	親愛なるリキュール
+info.cordial-making.desc	このスキルを身につけると、組織が支配する建物のリキュール製造所で、さまざまな物資からリキュールを造れるようになります。\n\nリキュールの類いは、多くのしゃれたカクテルに欠かせない材料です。 <sprite name="res alcohol-btl"> <link="neutral-alcohol">中性アルコール</link>や <sprite name="res vodka-barrel"> <link="vodka-barrel">樽入りウォッカ</link>をベースにしたレシピがいくつかあります。そこにほかの原料を加えて風味を引き立てれば、もぐり酒場のバーや高級クラブで主役を張れる酒になります。\n\n<i><indent=30><i>マティーニは、ソネットに匹敵する完璧さを備えた、唯一のアメリカの発明である。</i></indent>\n<indent=40>――H・L・メンケン</indent>
+info.amaretto-skill.name	アマレット蒸留
+info.amaretto-skill.desc	蒸留器でナッツを使う方法を知っている人を見つければ、高級カクテルに引っ張りだこのアマレットを造れるようになります。アマレット造りに必要なのは、 <sprite name="res nuts"> <link="nuts">ナッツ</link>と <sprite name="res sugar"> <link="sugar">砂糖</link>、それに少しばかりの場所です。
+info.absinthe-skill.name	アブサン造り
+info.absinthe-skill.desc	アブサンのレシピは長く守られてきた秘密で、めったに手に入りません。けれども、製法を知る人を説き伏せて教えてもらえれば、 <sprite name="res herbs"> <link="herbs">ハーブ</link>と <sprite name="res herbs"> <link="wheat">小麦</link>、それに少しばかりの場所でアブサンを造れます。
+info.truck-driving.name	トラック運転
+info.truck-driving.desc	配送トラックの運転を学ぶと、動かせるトラックの台数が増え、すべての車両の傷みが少なくなります。\n\n小型トラック整備場も設置できるようになります。\n\n<i><indent=30>世界のために豚をほふり、道具をこしらえ、小麦を積み上げ、鉄道を手玉に取り、国じゅうの荷をさばく者。嵐のように荒々しく、たくましく、喧嘩っ早い、いかつい肩をした街よ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.small-garages.name	ガレージ建設
+info.small-garages.desc	支配下の建物の1つに、小型ガレージを設置できるようになるスキルです。\n\nこのスキルを習得すると、組織が支配する建物に小型ガレージを設置できるようになります。\n\n<i><indent=30><i>神よ、私を金床に横たえたまえ。打って、叩いて、一本のバールに鍛え上げたまえ。古い壁をこじ開けさせたまえ。古い土台を持ち上げ、ゆるめさせたまえ。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.truck-garage.name	トラック整備場
+info.truck-garage.desc	このスキルを覚えると、支配下の建物にトラック整備場を設置し、組織が抱えられるトラックの台数を増やせるようになります。\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.truck-garage-improved.name	大型整備場
+info.truck-garage-improved.desc	このスキルを覚えると、トラック整備場を改良してトラックの上限を引き上げ、保有台数を増やせるようになります。
+info.car-bullies.name	交渉の補佐
+info.car-bullies.desc	このスキルを覚えると、<i>一段と踏み込んだ</i>交渉術のおかげで、以後の車両の購入がすべて大幅な割引になります。\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.dishwashers.name	食器洗い機
+info.dishwashers.desc	このスキルを覚えると、<link="backroom-bootlegger">密売所</link>や<link="corner-speakeasy">もぐり酒場</link>に拡張設備「自動食器洗い機」を設置できるようになります。酒を出すまでの時間が短くなり、1日の売り上げが増えます。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.big-barrels.name	大樽
+info.big-barrels.desc	このスキルを覚えると、<link="homemade-booze">自家製酒</link>の製造設備に拡張設備「大樽生産」を設置し、生産量を増やせるようになります。\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.old-glassware.name	クリスタルの酒器
+info.old-glassware.desc	このスキルを覚えると、<link="backroom-bootlegger">密売所</link>や<link="corner-speakeasy">もぐり酒場</link>に拡張設備「昔ながらのグラス」を設置できるようになります。より多くの客を呼び込み、1日の売り上げを増やせます。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.pool-table.name	ビリヤード台
+info.pool-table.desc	このスキルを覚えると、<link="backroom-bootlegger">密売所</link>や<link="corner-speakeasy">もぐり酒場</link>に拡張設備「ビリヤード台」を設置できるようになります。より多くの客を呼び込み、1日の売り上げを増やせます。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.player-piano.name	自動ピアノ
+info.player-piano.desc	このスキルを覚えると、<link="backroom-bootlegger">密売所</link>や<link="corner-speakeasy">もぐり酒場</link>に拡張設備「自動ピアノ」を設置できるようになります。より多くの客を呼び込み、1日の売り上げを増やせます。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.junkyard-booze.name	廃品利用の酒
+info.junkyard-booze.desc	このスキルを覚えると、<link="homemade-booze">自家製酒</link>の製造設備に拡張設備「廃品による改良」を設置し、生産量を増やせるようになります。\n\n<i><indent=30><i>根深い好みは議論では変えられない。理屈で人をビール好きにすることはできないのだ。</i></indent>\n<indent=40>――オリバー・ウェンデル・ホームズ</indent>
+info.bottle-return-racks.name	瓶の回収棚
+info.bottle-return-racks.desc	このスキルを覚えると、どの拠点にも瓶の回収棚を設置できるようになります。ときどき<link="small-bottles">瓶</link>を引き取って、酒の製造設備に回しましょう。\n\n<i><indent=30>私は理想主義者だ。どこへ向かうのかはわからないが、もう歩きだしている。</i></indent>\n<indent=40>――カール・サンドバーグ</indent>
+info.ethnic-solidarity.name	同胞の結束
+info.ethnic-solidarity.desc	このスキルを覚えると、<link="homemade-booze">自家製酒</link>の製造設備に拡張設備「同胞の結束」を設置し、生産サイクルごとに必要な材料の量を減らせるようになります。
+info.ethnic-bump-cider.name	旧世界の知恵：シードル
+info.ethnic-bump-cider.desc	このスキルを覚えると、<link="cider">シードル</link>の製造設備に拡張設備「イギリス式シードル圧搾機」を設置し、生産量を大幅に増やせるようになります。\n\n<i><indent=30>パンは昨日のもの、肉は今日のもの、シードルは去年のものをもらおう。</i></indent>\n<indent=40>――ベンジャミン・フランクリン</indent>
+info.ethnic-bump-wine.name	旧世界の知恵：ワイン
+info.ethnic-bump-wine.desc	このスキルを覚えると、<link="brick-wine">ワイン</link>の製造設備に拡張設備「イタリア式ワイン圧搾機」を設置し、生産量を大幅に増やせるようになります。\n\n<i><indent=30>ワインは、あらゆる飲み物のなかで最も健康的で、最も衛生的である。</i></indent>\n<indent=40>――ルイ・パスツール</indent>
+info.ethnic-bump-beer.name	旧世界の知恵：ビール
+info.ethnic-bump-beer.desc	このスキルを覚えると、<link="home-brew">ビール</link>の製造設備に拡張設備「ドイツ式ビール釜」を設置し、生産量を大幅に増やせるようになります。\n\n<i><indent=30>ビールを醸す土地は、暮らしも上々。</i></indent>\n<indent=40>――チェコのことわざ</indent>
+info.ethnic-bump-liquor.name	旧世界の知恵：蒸留酒
+info.ethnic-bump-liquor.desc	このスキルを覚えると、<link="moonshine">ムーンシャイン</link>の製造設備に拡張設備「ポーランド式蒸留器」を設置し、生産量を大幅に増やせるようになります。\n\n<i><indent=30>まあ、スコッチか、何もなしかと言われたら、スコッチをもらおうか。手に入るなかでは、あれがうまいムーンシャインに一番近いからね。</i>\n</indent><indent=40>――ウィリアム・フォークナー</indent>
+info.ethnic-bump-fruit-brandy.name	旧世界の知恵：果実蒸留
+info.ethnic-bump-fruit-brandy.desc	このスキルを覚えると、<link="fruit-wine">フルーツワイン</link>の製造設備に拡張設備「南スラブ式蒸留器」を設置し、生産量を大幅に増やせるようになります。\n\n<indent=30><i>料理にワインは欠かせない。たまには、鍋に入れることだってある。</i></indent>\n<indent=40>――W・C・フィールズ</indent>
+info.better-bartending.name	バーテンダーの腕前
+info.better-bartending.desc	このスキルを覚えると、<link="corner-speakeasy">街角のもぐり酒場</link>を<link="small-speakeasy">小さなもぐり酒場</link>に改良できるようになります。\n\n<indent=30><i>酒場はもぐり酒場に取って代わられ、無数の法律破りが現れ、最も立派な市民の多くまでもが公然と禁酒法を無視している。</i></indent>\n<indent=40>――ジョン・D・ロックフェラー</indent>
+info.label-counterfeiting.name	ラベル偽造
+info.label-counterfeiting.desc	このスキルを覚えると、支配下の店に<link="conversion-labels">偽造ラベル印刷所</link>を設置できるようになります。紙をラベルに加工する設備で、ラベルはさまざまな酒の製造に使います。\n\n<i><indent=30><i>ワインが入ると、妙なものが出てくる。</i></indent>\n<indent=40>――ヨハン・シラー</indent>
+info.ice-making.name	製氷
+info.ice-making.desc	このスキルを覚えると、支配下の店に<link="conversion-ice-house">製氷所</link>を設置できるようになります。ガソリンを使って水を凍らせる設備で、氷はさまざまな酒の製造に使います。\n\n<i><indent=30><i>文明は蒸留とともに始まる。</i></indent>\n<indent=40>――ウィリアム・フォークナー</indent>
+info.gambling-numbers.name	ナンバーズ賭博
+info.gambling-numbers.desc	このスキルを覚えると、賭博場に設置できるナンバーズ賭博が何種類か解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-cards.name	カードゲーム
+info.gambling-cards.desc	このスキルを覚えると、賭博場に設置できるカードゲームが何種類か解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-tables.name	テーブルゲーム
+info.gambling-tables.desc	このスキルを覚えると、賭博場に設置できるテーブルゲームが何種類か解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-clean-money.name	資金洗浄
+info.gambling-clean-money.desc	このスキルを覚えると、<link="gambling-den">小さな賭場</link>をより大きな店に改良できるようになります。一度に置ける設備の数が増え、より利益の出る設備や、これまでとは違う設備も設置できます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-secret-books.name	二重帳簿
+info.gambling-secret-books.desc	このスキルを覚えると、<link="gambling-den">中規模の賭場</link>や<link="casino">小さなカジノ</link>をより大きな店に改良できるようになります。一度に置ける設備の数が増え、より利益の出る設備や、これまでとは違う設備も設置できます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-high-rollers.name	大口客の招待旅行
+info.gambling-high-rollers.desc	このスキルを覚えると、地元やよその街の大口客が、行き先の候補にあなたの賭博場を入れるようになります。賭博場を最高の段階まで改良できるほか、大口客向けの設備もいくつか解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-furnishing.name	輸入家具
+info.gambling-furnishing.desc	このスキルを覚えると、海外から家具を取り寄せられるようになり、賭博場の質を高める設備がいくつか解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-service.name	洗練された接客
+info.gambling-service.desc	<indent=10>物腰が柔らかく、威圧感のないプロの従業員がいると、客はここが犯罪組織の店だということを忘れてしまいます。そうした居心地のよさは、借金を清算させるときに役立ちます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム</link>、 <sprite name="skill gambling"><link="gambling-numbers">ナンバーズ賭博</link>、 <sprite name="skill gambling"><link="gambling-tables">テーブルゲーム</link>、 <sprite name="skill gambling"><link="gambling-service">洗練された接客</link>、 <sprite name="res cash"> 2500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。制服の案内係がいるあいだは、常連客への信用貸しの枠を絞ったり、借金の返済をこれまでより早く求めたりできます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.gambling-staff.name	気の利く従業員
+info.gambling-staff.desc	このスキルを覚えると、有能で愛想のいい従業員を賭博場で雇い、育てられるようになります。賭博場の質を高める設備もいくつか解放されます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.starter-buildings.name	いい建物ですな
+info.starter-buildings.desc	建物の管理に精通するスキルです。新しい建物の費用が下がり、設備の責任者が得る経験が増え、裏稼業で生じる警戒度も低くなります。
+info.starter-crew.name	犯罪の組織化
+info.starter-crew.desc	口が達者で、頼れるリーダーになれるスキルです。同じ民族であることや、違法な品の売買による関係の改善が大きくなり、同時に受けられる任務の上限も増えます。
+info.starter-cops.name	法への敬意
+info.starter-cops.desc	警察のあしらいがうまくなるスキルです。賄賂の額が下がり、効き目が長く続き、裏稼業や縄張りが手入れを受けにくくなります。
+info.starter-vehicles.name	天性の整備士
+info.starter-vehicles.desc	車両の調子がよくなるスキルです。トラックの枠が1台分増え、修理費が安くなり、時間とともに進む車両の傷みも抑えられます。
+info.starter-combat.name	喧嘩屋
+info.starter-combat.desc	しぶとい喧嘩上手になれるスキルです。銃器以外のすべての武器で、与えるダメージと命中率が上がります。
+info.starter-goons.name	ごろつきの敬意
+info.starter-goons.desc	街で出くわす下っ端のごろつきに好かれやすくなるスキルです。街角から立ち退かせるための現金や、儲け話の見返りに求められる現金が減り、要求に逆らわれる確率も下がります。
+info.starter-territory.name	縄張り意識
+info.starter-territory.desc	縄張りの切り盛りがうまくなるスキルです。新しいフロント企業を立ち上げる費用が下がり、新しい街角がより早く縄張りに加わるようになります。
+info.businesses.name	まっとうな商売
+info.businesses.desc	ショーウィンドウの奥、荷積み場の向こう、棚と倉庫のあいだ。そこで営まれる商売こそ、この街の経済の心臓部です。\n\nなかには、見かけどおりではない店もあります。まっとうな商売の陰で、裏部屋や地下室ではあまり合法とはいえないことが行われているのです。原材料を仕入れるのも、裏稼業の成果を売りさばくのも、<link="vehicles">車両</link>のことを頼むのも、そのほかほとんど何をするにも、相手は街の店です。\n\n<sprite name="ui pip social expansion"> <link="controlled-buildings">建物を支配下に置く</link>と、表向きは誰かがこれまでどおりの商売を続けます。そのあいだに、組織は裏部屋や地下室を自由に使って、新しい裏稼業を始められます。
+info.controlled-buildings.name	支配下の建物
+info.controlled-buildings.desc	組織の支配下にあり、裏稼業を営める店のことです。\n\n取引を通じて作った<link="favors">貸し</link>を使うと、組織は近くの店へ進出できます。これはあなたの組織も<link="rivals">ライバル組織</link>も同じです。貸しのある店主が探してくれるのは、すでに組織の<link="territory">縄張り</link>に入っている建物だけなので、縄張りが広いほど候補も増えます。組織が建物を手に入れる資金を出すと、親しい店主が身内を送り込み、<link="businesses">まっとうな商売</link>を始めます。その裏で、組織の裏稼業は人目につかずに回り続けるというわけです。 <sprite name="ui tickets"> 貸しがあり、 <sprite name="ui pip social expansion"> 乗っ取れそうな建物に心当たりのある店主を見逃さないようにしましょう。
+info.favors.name	貸し
+info.favors.desc	物事を動かすのは、いつだって人脈です。\n\n人との関係を広げて信頼を築くと、相手はいろいろな形で力を貸したいと思ってくれます。 <sprite name="ui tickets"> 貸しは、そうした <sprite name="ui pip social"> <link="relationships">信頼</link>を組織の利益につなげるための大切な手段です。貸しは次のことに使えます。\n<indent=20><sprite name="ui social biz intro"> <link="introductions">ほかの店主を紹介してもらう</link>\n<sprite name="ui pip social"> <link="boost">すでに知っている店主からの信頼度を上げる</link>\n<sprite name="ui pip social expansion"> <link="controlled-buildings">建物を支配下に置く</link>\n<sprite name="ui social goon intro"> <link="goons">地元のごろつきを紹介してもらう</link>\n<sprite name="police station"> <link="police">地元の警官を紹介してもらう</link>\n<sprite name="ui pip territory expand"> <link="fronts">新しいフロント企業を作り、縄張りを広げる</link>\n<sprite name="ui skills"> <link="skills">新しいスキルを覚える</link>\n<sprite name="ui crew list"> <link="crew">新しい構成員を見つける</link></indent>
+info.introductions.name	紹介
+info.introductions.desc	役に立ちそうな人を、友人に紹介してもらいます。\n\n取引相手に作った <sprite name="ui tickets"> <link="favors">貸し</link>を使うと、その人の知り合いを教えてもらえます。こちらの売り物を買ってくれる人や、生産に使える品を売ってくれる人が見つかるかもしれません。
+info.boost.name	関係の改善
+info.boost.desc	友人に口添えしてもらい、誰かとの関係を改善します。\n\n親しい取引相手への <sprite name="ui tickets"> <link="favors">貸し</link>を使うと、共通の知り合いとの <sprite name="ui pip social"> <link="relationships">関係</link>を良くできます。理由はさまざまでしょう。違法な品を買ってくれそうな相手に近づきたい。新しい <sprite name="ui pip front ready again"> <link="fronts">フロント企業</link>を作って <sprite name="ui pip territory expand"> <link="territory">縄張り</link>を広げたい。相手の知り合いに、つてを作りたい人物がいるから。あるいは、単に友達を作るのが好きだから。どんな理由であれ、友人の友人に気に入られるにはこの手がいちばんです。
+info.police.name	警察
+info.police.desc	法を守らせる役目を担う、青い制服の人々です。\n\n警官は違法行為を探して街を巡回しています。 <sprite name="ui heat"> <link="heat">警戒度</link>の高い <sprite name="ui corner"> <link="corners">街角</link>には、数ターンにわたって居座ります。その場で怪しいまねをすれば、誰であろうと逮捕です。もっとも、実際には有り金をすべて取り上げられ、<link="vehicles">車両</link>に積んだ物を没収されるのですが。警官がいるあいだ、その街角の<link="businesses">店</link>は違法なことに手を出そうとしません。それどころか、警察が立ち去るまでは何もしたがらないでしょう。\n\n警官と近づきになれたら、その警官がひいきにしている「慈善団体」にいくらか寄付を申し出ましょう。見返りに、構成員が商売をしていても見て見ぬふりをしてくれます。警戒度がどれだけ高くなっても、あなたの <sprite name="ui pip territory expand"> <link="territory">縄張り</link>には近寄りません。\n\nただし、警官にはそれぞれ受け持ちの <sprite name="ui map police"> <link="precincts">管区</link>があり、その警官の好意が通じるのは管区の中だけです。\n\n<link="rivals">ライバル組織</link>と <sprite name="ui ai aggro"> <link="hostility">抗争</link>中で、警官と良い <sprite name="ui pip social"> <link="relationships">関係</link>にあるなら、それを利用して連邦捜査官に密告し、手入れが入るよう仕向けることができます。\n\n<indent=30><i>棍棒を持った警官を見たことがあるなら、ひとつ聞きたい。その警官が百万長者を殴るところを見たことがあるか？</i></indent>\n<indent=40>――マザー・ジョーンズ
+info.goons.name	街角のごろつき
+info.goons.desc	地元の怠け者にろくでなし、その他もろもろのならず者たちです。\n\n街角のごろつきが支配しているのは、街のたったひとつの <sprite name="ui corner"> <link="corners">街角</link>だけ。それでも、そこは彼らのものです。ほかの<link="rivals">組織</link>やごろつきに攻撃的な態度をとることもあります。ただ居座っているだけで満足そうな者もいれば、 <sprite name="ui tickets"> <link="favors">貸し</link>を使って近づきになると、耳寄りな話を持ちかけてくる者もいます。\n\nときには<link="businesses">店主</link>に嫌がらせをします。あなたに <sprite name="ui tribute"> <link="protection">みかじめ料</link>を払っている店主や、大事な取引相手が狙われたら、手を汚す必要があるかもしれません。脅しをかけて、やめるのを期待するのもひとつの手です。つてがあるなら、金を払って、よそで別のことをしてもらうこともできます。それでもだめなら、昔ながらの殴り合いに頼るほかないでしょう。\n\n<indent=30><i>最も突き止めにくい犯罪は、目的のない犯罪である。</i></indent>\n<indent=40>――サー・アーサー・コナン・ドイル</indent>
+info.fronts.name	フロント企業
+info.fronts.desc	組織の代理人として、縄張りの拡大と維持を引き受けてくれる取引相手です。\n\nある地域で組織の <sprite name="ui respect"> <link="respect">評判</link>を広めて保つには、街に目と耳を持つ人物が必要です。 <sprite name="ui tickets"> <link="favors">貸し</link>を使うと、<link="businesses">店</link>にフロント企業になってもらえます。通りでつながった隣の街角の人々が何を喜ぶかを教えてくれるので、評判を高めるのに役立つでしょう。評判が十分に高まると、その <sprite name="ui corner"> <link="corners">街角</link>はあなたの <sprite name="ui pip territory expand"> <link="territory">縄張り</link>に加わります。\n\nあなたに <sprite name="ui tribute"> <link="protection">みかじめ料</link>を払っている店は、毎月の支払いをフロント企業に届けます。届いた額がフロント企業の維持に必要な額を上回れば、余りを回収できます。みかじめ料が足りないときは、フロント企業を続けるために差額を補わなければなりません。
+info.skills.name	スキル
+info.skills.desc	スキルを覚えると、新しい種類の裏稼業、設備の改良や拡張、新しい<link="resources">物資</link>など、組織に役立つ知識が手に入ります。\n\nときには、新しいことを教えてくれる、とても頼りになる友人ができます。この街には知識があふれています。 <sprite name="ui tickets"> <link="favors">貸し</link>を使い、いくらかの物資や現金も差し出せば、知っていることを教えてくれるでしょう。今ある設備を改良するもよし、新しい設備の作り方を学ぶもよし。禁酒法が生んだ需要に応える力を広げるために、頼れる友人をつねに探してください。\n\n<indent=30><i>あれこれの問題は科学では決して解けないと断言するのは、多くを知る者ではなく、わずかしか知らぬ者である。</i></indent>\n<indent=40>――チャールズ・ダーウィン</indent>
+info.crew.name	構成員
+info.crew.desc	この街で何をするにも頼りになる、組織の人々です。\n\n<link="vehicles">車両</link>を走らせるのも、設備を管理するのも、すべて構成員の働きあってこそです。配送を任せれば、街じゅうに品物を運べます。武器を持たせれば、言うことを聞かない <sprite name="ui goon defiant"> <link="goons">ごろつき</link>に対処したり、<link="rivals">ライバル組織</link>に思い知らせたりすることもできます。\n\n構成員の上限は、 <sprite name="ui pip territory expand"> <link="territory">縄張り</link>を広げるか、支配下の <sprite name="ui pip social expansion"> <link="controlled-buildings">建物</link>を増やすと上がります。\n\n店主に <sprite name="ui tickets"> <link="favors">貸し</link>があり、 <sprite name="ui pip social crew"> 構成員に向いた人を知っている<link="businesses">店</link>を探しましょう。任せたい仕事と特性が合っているかどうかも、忘れずに確かめてください。
+info.territory.name	縄張り
+info.territory.desc	縄張りとは、フロント企業が築いた評判によって、組織が支配している街角のことです。\n\n縄張りは、街のなかで組織の支配が及ぶ範囲を表します。ある <sprite name="ui corner"> <link="corners">街角</link>での <sprite name="ui respect"> 評判が十分に高まると、そこは組織が取り仕切るようになります。街角を縄張りに加える主な利点は、次のとおりです。\n\n<indent=20><sprite name="ui pip social expansion"> <link="controlled-buildings">新しい建物を支配下に置ける</link>\n<sprite name="ui tribute"> <link="protection">地元の店からみかじめ料を取り立てられる</link>\n<sprite name="ui heat"> <link="police">地元の警官を買収し、警戒度がどれだけ高くても見逃してもらえる</link>\n<sprite name="ui quests"> <link="missions">縄張りの中の店からしか受けられない任務もある</link>\n<sprite name="ui crew list"> <link="crew">構成員を増やす主な手段の1つになる</link>\n<sprite name="ui skills"> <link="skills">縄張りの街角が一定数ないと覚えられないスキルもある</link>\n<sprite name="ui biz closed"> <link="rivals">ライバル組織は、縄張りの中の誰とも取引できなくなる</link>\n<sprite name="civic building"> 縄張りの中にある駅や郵便局など、一部の公共施設の恩恵を受けられる
+info.protection.name	みかじめ料稼業
+info.protection.desc	いい店じゃないか。何かあったら大変だな。\n\n<sprite name="ui corner"> <link="corners">街角</link>が組織の <sprite name="ui pip territory expand"> <link="territory">縄張り</link>に入ると、そこの店にみかじめ料を要求できます。店主と良い <sprite name="ui pip social"> <link="relationships">関係</link>にあれば、かえって喜ばれることもあります。<link="rivals">ライバル組織</link>や <sprite name="ui goon defiant"> <link="goons">地元のごろつき</link>、 <sprite name="police station"> <link="police">嗅ぎ回る警官</link>から、この一帯を守ってくれる人が現れたからです。毎月、現金入りの封筒を差し出すのは少し癪でしょうが、たいていはこれまでどおりの付き合いを続けられます。\n\nただし、店主と何の付き合いもなかったり、なぜか嫌われていたりする場合は別です。みかじめ料を要求すれば関係は大きく傷つき、毎月の封筒を渡すほかは、組織と一切関わろうとしなくなるおそれがあります。\n\nときには、きっぱりと断ってくる店主もいます。どうするかはあなた次第です。その度胸に敬意を払いますか？それとも、窓を何枚か割りますか？\n\nいずれにせよ、いったん支払いに応じた店主は、最寄りの <sprite name="ui pip front extortion"> <link="fronts">フロント企業</link>に「寄付」を届けるようになります。その代わり、ほかの組織や地元の荒くれ者から街角を守るという約束を、きちんと果たすよう期待されます。
+info.heat.name	警戒度
+info.heat.desc	街じゅうの警戒度は、 <sprite name="ui map heat"> 警戒度のマップ表示に切り替えるか、 <sprite name="ui corner"> <link="corners">街角</link>をクリックすると確認できます。\n\n警戒度は、違法なことをすると上がります。違法な品の売買、違法な設備の設置、新しい <sprite name="ui pip front extortion"> <link="fronts">フロント企業</link>の設立、地元の商店主への <sprite name="ui tribute"> <link="protection">みかじめ料</link>の要求、 <sprite name="ui goon defiant"> <link="goons">地元のごろつき</link>やライバル組織との喧嘩や争いなどが原因です。\n\n警戒度が高くなりすぎると、 <sprite name="ui map police"> 地元の <sprite name="ui map police"> <link="precincts">管区</link>の <sprite name="police station"> <link="police">警官</link>がその街角の取り締まりに乗り出します。近くではそれ以上の犯罪行為ができなくなり、住民は組織と話すのをためらい、怪しいまねを見られた者は逮捕されます。\n\n警戒度は、もとの街角から隣り合う街角へも広がっていきます。
+info.corners.name	街角
+info.corners.desc	街角は、 <sprite name="ui pip territory expand"> <link="territory">縄張り</link>を形づくる単位です。 <sprite name="ui crew list"> <link="ui crew">構成員</link>は、今いる街角にあるどの<link="businesses">店</link>ともやり取りできます。 <sprite name="ui pip front extortion"> <link="fronts">フロント企業</link>が勢力を広げていく先は、通りでつながった隣の街角です。 <sprite name="ui heat"> <link="heat">警戒度</link>は違法行為のあった街角で上がりますが、すぐ隣の街角にも広がっていきます。 
+info.precincts.name	警察管区
+info.precincts.desc	街全体の警察の受け持ち区分は、 <sprite name="ui map police"> 警察管区のマップ表示で確認できます。ある <sprite name="ui corner"> <link="corners">街角</link>がどの管区に入っているかは、その街角をクリックして情報を見てもわかります。\n\n<sprite name="police station"> <link="police">警官</link>はそれぞれ、警察署のある管区を受け持っています。うまく買収できた警官は、自分の管区の中では構成員に手を出しません。その管区があなたの <sprite name="ui pip territory expand"> <link="territory">縄張り</link>と重なる場所では、 <sprite name="ui heat"> <link="heat">警戒度</link>が高くても見て見ぬふりをしてくれます。
+info.respect.name	評判
+info.respect.desc	街じゅうの評判は、 <sprite name="ui map respect"> 評判のマップ表示に切り替えるか、街角をクリックすると確認できます。評判とは、組織が地元でどれだけ知られているかを表すものです。地元での評判を高める主な手段が、 <sprite name="ui pip territory expand"> <link="fronts">フロント企業</link>です。それを営む店主は、近くの <sprite name="ui corner"> <link="corners">街角</link>ごとに、何をすれば地元の人々に一目置かれるかを心得ています。街角は、最初に手に入れた組織か、評判が最も高い組織が支配します。\n\n地元の商店主と取引したり、<link="backroom-bootlegger">密売所</link>や<link="corner-speakeasy">街角のもぐり酒場</link>のように違法な酒を直接売る裏稼業を営んだりすることでも、評判はいくらか上がります。 <sprite name="ui heat"> <link="heat">警戒度</link>と同じように、評判も通りでつながった隣の街角へ広がっていきます。
+info.ethnicity.name	民族
+info.ethnicity.desc	街の民族構成と地区の分布は、 <sprite name="ui map ethnic"> 人口のマップ表示で確認できます。\n\nアメリカ史上でも最大級の移民の波を受けて、禁酒法時代の都市は移民であふれていました。同じ民族の人々は、付き合いの面でも住む場所の面でも固まって暮らしていたのです。あなたや <sprite name="ui crew list"> <link="crew">構成員</link>と同じ民族の相手とは、 <sprite name="ui pip social"> <link="relationships">関係</link>が少し良くなります。民族を同じくする相手と付き合えば、特別な <sprite name="ui quests"> <link="missions">任務</link>や <sprite name="ui skills"> <link="skills">スキル</link>など、ほかの利点も得られます。
+info.arrests.name	逮捕
+info.arrests.desc	罪を犯せば、逮捕されることもあります。\n\n<sprite name="ui heat"> <link="heat">警戒度</link>が高くなり、 <sprite name="police station"> <link="police">警察</link>が <sprite name="ui corner"> <link="corner">街角</link>に押しかけてくると、その街角でターンを終えた <sprite name="ui crew list"> <link="crew">構成員</link>は逮捕されるおそれがあります。そうなると、<link="vehicles">車両</link>にある現金と積み荷はすべて警官に没収されます。\n\n組織が担当の警官を買収した <sprite name="ui map police"> <link="precincts">管区</link>にいるときは、警官は何も見なかったふりをします。警戒度がどれだけ高くても、逮捕されることはありません。ただし、 <sprite name="ui pip territory expand"> <link="territory">縄張り</link>の外では、警察が立ち去るまで、近くの<link="businesses">店</link>は取引をさせてもらえません。
+info.rivals.name	ライバル組織
+info.rivals.desc	この街は、全員が収まるには狭すぎるかもしれません。\n\n禁酒法時代の闇市場でひと旗揚げようという考えは、さほど珍しいものではなかったようです。街の犯罪のほとんどは <sprite name="ui goon defiant"> <link="goons">けちな街角のごろつき</link>によるものですが、あなたの組織に張り合えそうな組織もいくつかあります。出くわしたとき、相手はこちらを無視することもあれば、脅威とみなすこともあるでしょう。あるいは、あなたのほうから脅威になってやる手もあります。\n\n表立った <sprite name="ui ai aggro"> <link="hostility">抗争</link>は商売の邪魔になりますが、避けられないこともあります。ライバルを相手に、何を避け、何に真っ向から立ち向かうのか。それを決めるのは、組織のボスであるあなたです。
+info.hostility.name	敵意と抗争
+info.hostility.desc	あなたの組織を嫌う者が、ついに行動に出ることがあります。\n\n<sprite name="ui goon defiant"> <link="goons">地元のごろつき</link>や<link="rivals">ライバル組織</link>が、互いの不信感を表立った抗争に発展させる理由はさまざまです。\n\n地元のごろつきの場合、支配する <sprite name="ui corner"> <link="corners">街角</link>に近づきすぎた構成員を攻撃し、いくつか先の街角まで追いかけてくることもあります。その街角の<link="businesses">店</link>と商売をしてよいという約束を取りつけてあったとしても、破談になります。地元の商店主への嫌がらせをやめるという約束も同じです。\n\n地元のごろつきとの抗争は、相手の街角に長居したり、家族に敵対的なことをしたり、本人を直接攻撃したりすると起こります。よそ者に神経質で、最初からあなたの組織に敵意を見せるごろつきもいますが、こちらの存在に慣れてくれば、いずれ収まります。\n\nライバル組織が敵対してくると、相手の打つ手は実に多彩です。構成員を集め、あなたの構成員の1人に狙いを定めて <sprite name="ui combat"> 攻撃してくることがあります。相手が十分に武装していれば、狙われた構成員はひどい目に遭い、最悪の場合は <sprite name="ui dead crew"> 死亡します。\n\n<sprite name="ui pip territory expand"> <link="fronts">フロント企業</link>が狙われることもあります。 <sprite name="ui player lost front"> 閉鎖するのがいちばんだと、店主が説き伏せられてしまうのです。\n\n<sprite name="ui pip social expansion"> <link="controlled-buildings">支配下の建物</link>も <sprite name="ui ai building attack"> 攻撃を受けて損傷するおそれがあり、そうなると修理するまで使えません。\n\nあなたの組織に近い <sprite name="ui corner raided"> 街角を荒らし始めることもあります。そこの店はしばらくあなたとの売り買いをやめ、あなたの組織と関わったせいでひどい目に遭ったと言いふらすので、人付き合いも少々気まずくなります。\n\nどちらの場合も、 <sprite name="ui heat"> <link="heat">警戒度</link>が大きく上がり、 <sprite name="police station"> <link="police">地元の警官</link>の目が厳しくなると考えてください。\n\nこうした争いは高くつき、組織の存続をいっそう危うくします。地元のごろつきには、やめるよう要求するだけでかまいません。人手と武器でこちらが上回っていれば、相手はすごすごと自分の街角へ引き下がり、手を出してこなくなるでしょう。\n\nライバル組織の場合は、相手のもとへ出向いて <sprite name="ui truce started"> <link="truce">休戦</link>を申し入れる必要があります。成立すれば、敵対行為はしばらく止まります。 
+info.truce.name	休戦
+info.truce.desc	抗争は、必要なときもあれば、ただ商売の邪魔になるだけのときもあります。\n\n<link="rivals">ライバル組織</link>と <sprite name="ui ai aggro"> <link="hostility">敵対</link>しているときは、こちらから休戦を申し入れることも、相手から申し入れられることもあります。こちらから申し入れる場合、相手はたいてい代償を求め、敵対行為をやめる代わりにいくらかの現金を要求してきます。\n\n反対に、ライバル組織のほうから近づいてきて、中立の場所で相手の構成員の1人と会ってほしいと頼んでくることもあります。それは、今の抗争では自分たちの旗色が悪いと判断したということです。この場合は、争いを終わらせるための現金をこちらの組織が受け取ります。\n\n休戦が始まると、その期間中、ライバル組織は挑発的な行為を一切やめます。ただし、休戦中のライバルにこちらから敵対行為を仕掛ければ、相手も直ちに全面的な敵対行為を再開すると覚悟してください。
+info.relationships.name	関係と信頼
+info.relationships.desc	この街の裏社会では、誰を知り、誰を信じるかが、組織の成功を大きく左右します。\n\n関係の数値は、相手とのこれまでのいきさつをまとめたものです。値段をまけてやったり、任務を果たしてやったりすると上がります。反対に、 <sprite name="ui tribute"> <link="protection">みかじめ料</link>を要求したり、 <sprite name="ui goon defiant"> <link="goons">敵意をむき出しにした地元のごろつき</link>に店を荒らされるのを防げなかったりすると下がります。\n\n関係は、互いの人となりにも影響されます。たとえば <sprite name="ui ethnicity general"> <link="ethnicity">民族</link>が同じなら、関係の数値も信頼も高くなります。一方、相手がもともと慎重な性格なら、初めのうちはなかなか信用してもらえません。\n\nさらに、行いの結果は人づてに広がります。誰かの任務を果たして助ければ、その家族全員との関係が良くなります。逆に、誰かの店の窓を割れば、あいつは信用できないと知り合いじゅうに言いふらされ、関係が悪くなるでしょう。\n\n十分に信頼されると、相手は、どんな違法な活動の話に乗れるかを明かしてくれます。信頼がさらに厚くなれば、紹介やスキルなど、とても役に立つ恩恵を受けられる <sprite name="ui tickets"> <link="favors">貸し</link>もできます。\n\n良い行いも悪い行いも、人から人へと響いていくことを忘れないでください。
+info.missions.name	任務
+info.missions.desc	店主のほうから、役に立つ考えを持ちかけてきたり、助けを求めたり、頼みごとをしてきたりすることがあります。\n\n街を車で回っていると、<link="businesses">店主</link>が話をしたがっていることを示す <sprite name="ui pip quest available"> 目印が見つかることがあります。組織が大きくなり、いろいろな方面へ手を広げるにつれて、日ごろ取引している街の人々も、その動きに注目するようになります。そして、ときには耳寄りな話を持ってきてくれるのです。生産性が上がる、新しい <sprite name="ui skills"> <link="skills">スキル</link>を学べる、未知の<link="resources">物資</link>が見つかる、武器や<link="vehicles">車両</link>が手に入る、 <sprite name="ui tickets"> <link="favors">貸し</link>が増えるなど、街の裏社会を制する大きな助けになるでしょう。\n\n任務には、決まった期日までに条件を満たさなければならないものもあれば、期限がなく、組織の準備ができたときに果たせばよいものもあります。\n\n同時に進められる任務の数は、 <sprite name="ui pip territory expand"> <link="territory">縄張り</link>と <sprite name="ui crew list"> <link="crew">構成員</link>が増えるにつれて多くなります。新しい任務を頼まれるのは、引き受ける余裕があるときだけです。ひとつ終えたら、新しい任務が現れていないか街を見て回りましょう。\n\n任務は良い機会になるので、構成員にもつねに目を光らせておいてもらいましょう。誰かを助ければ、その立派な行いが人づてに広まり、さらに機会が広がります。反対に、助けると約束しておきながら破れば、信用できない人物として一部で知られるようになります。
+info.vehicles.name	車両
+info.vehicles.desc	好景気に沸く1920年代の大都会で、構成員や品物をA地点からB地点へ運ぶには、車両が欠かせません。C地点へも、D地点へも……。\n\n車両は大きく2種類に分かれます。 <sprite name="ui car"> 乗用車と <sprite name="ui truck"> 配送車です。乗用車は手に入れるのも維持するのも簡単で、街の販売店や廃品置き場、ガレージですぐに安く買えます。配送車をきちんと動かすには、ある程度の <sprite name="ui skills"> <link="skills">スキル</link>と、専用の設備が必要です。\n\n車両の上限を増やす方法はいくつかあります。 <sprite name="ui pip social expansion"> <link="buildings">新しい建物</link>を支配下に置く、支配下の建物の裏に自前のガレージを設置する、<link="businesses">店主</link>から頼まれた <sprite name="ui quests"> <link="missions">任務</link>を果たして報酬として得る、などです。\n\n街を走り回るうちに、車両は少しずつ傷んでいきます。修理してくれるガレージなどの店を探すか、自前の車両設備を整えましょう。
+info.slot-machines.name	スロットマシン
+info.slot-machines.desc	<indent=10>ふらりと立ち寄った客が、回転する機械仕掛けのドラムに小銭を賭ける低額ゲームです。ドラムが止まったときに絵柄がそろえば、大きな配当が出ます。\n\n<b>必要条件：</b>\n<sprite name="res cash"> 1000</indent>\n\n設置すると<link="low-stakes">低額ゲーム</link>になり、賭博場に <sprite name="res cash"> 500以上の資金があるあいだ、通りがかりの客が賭けていきます。平均の賭け金は <sprite name="res cash"> 1です。同時に50人まで遊べ、2%の確率で賭け金の25倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.blackboards.name	スポーツ賭博
+info.blackboards.desc	<indent=10>ふらりと立ち寄った客が、地元のスポーツの結果や記録にひとつかみの現金を賭ける低額ゲームです。当たる見込みは高くありませんが、少なくとも胴元がいかさまを仕組めないことだけは確かです。\n\n<b>必要条件：</b>\n<sprite name="res cash"> 2500</indent>\n\n設置すると<link="low-stakes">低額ゲーム</link>になり、賭博場に <sprite name="res cash"> 1500以上の資金があるあいだ、通りがかりの客が賭けていきます。平均の賭け金は <sprite name="res cash"> 5です。同時に25人まで遊べ、2%の確率で賭け金の30倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.faro.name	ファロ
+info.faro.desc	<indent=10>ふらりと立ち寄った客が、テンポが速くて覚えやすいカードゲームで、胴元を相手にわずかな金を賭ける低額ゲームです。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム</link>、 <sprite name="res cash"> 2000</indent>\n\n設置すると<link="low-stakes">低額ゲーム</link>になり、賭博場に <sprite name="res cash"> 750以上の資金があるあいだ、通りがかりの客が賭けていきます。平均の賭け金は <sprite name="res cash"> 2です。同時に100人まで遊べ、2%の確率で賭け金の30倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.high-stakes-slots.name	高額配当スロット
+info.high-stakes-slots.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>ふらりと立ち寄った客が、小銭を賭けるスロットより少し高い額を、より低い勝率で賭ける低額ゲームです。なぜそんなことをするのか？当たったときの配当がずっと大きいからです。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="res cash"> 7500</indent>\n\n設置すると<link="low-stakes">低額ゲーム</link>になり、賭博場に <sprite name="res cash"> 3500以上の資金があるあいだ、通りがかりの客が賭けていきます。平均の賭け金は <sprite name="res cash"> 4です。同時に100人まで遊べ、1%の確率で賭け金の50倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.policy-game.name	ナンバーズ売り場
+info.policy-game.desc	<indent=10>ふらりと立ち寄った客が、回転式の抽選器から出てくる数字を予想し、わずかな金を賭ける低額ゲームです。小さな宝くじのようなものと考えてください。\n\n<b>必要条件：</b>\n<sprite name="res cash"> 500</indent>\n\n設置すると<link="low-stakes">低額ゲーム</link>になり、賭博場に <sprite name="res cash"> 500以上の資金があるあいだ、通りがかりの客が賭けていきます。平均の賭け金は <sprite name="res cash"> 1.50です。同時に75人まで遊べ、5%の確率で賭け金の10倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.numbers-game.name	ノミ行為
+info.numbers-game.desc	<indent=10>地元で毎日開かれる競馬の結果に賭ける、常連客のつく高額ゲームです。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-numbers">ナンバーズ賭博</link>、 <sprite name="res cash"> 2000</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 1000以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 75です。常連客には入れ替わりがあり、借金がなければ毎ターン10%の確率で去っていきます。勝負では、10%の確率で賭け金の5倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.card-tables.name	カードテーブル
+info.card-tables.desc	<indent=10>さまざまな簡単なカードゲームで遊ぶ、常連客のつく高額ゲームです。種目が入れ替わるぶん胴元の優位は薄れますが、席は埋まります。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム</link>、 <sprite name="res cash"> 1200</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 750以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 200です。常連客には入れ替わりがあり、借金がなければ毎ターン20%の確率で去っていきます。勝負では、10%の確率で賭け金の3倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.otb-parlor.name	場外馬券クラブ
+info.otb-parlor.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>東海岸の各地で開かれる競馬の結果に賭ける、常連客のつく高額ゲームです。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-secret-books">二重帳簿</link>、 <sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="res cash"> 5000</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 3500以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 200です。常連客には入れ替わりがあり、借金がなければ毎ターン5%の確率で去っていきます。勝負では、4%の確率で賭け金の20倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.blackjack-tables.name	ブラックジャック台
+info.blackjack-tables.desc	<indent=10>ブラックジャックで遊ぶ、常連客のつく高額ゲームです。大金が動くぶん浮き沈みは激しいものの、負けの波に耐えられるなら利益は大きく、常連客をあっという間に借金漬けにできます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-clean-money">資金洗浄</link>、 <sprite name="skill gambling"><link="gambling-cards">カードゲーム</link>、 <sprite name="res cash"> 3000</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 2000以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 625です。常連客には入れ替わりがあり、借金がなければ毎ターン5%の確率で去っていきます。勝負では、5%の確率で賭け金の15倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.table-games.name	小型テーブルゲーム
+info.table-games.desc	<indent=10>流行の遊びや風変わりな卓上ゲームを楽しむ、常連客のつく高額ゲームです。客は目新しさに金を払うので、少々分の悪い勝率に設定しても文句は出ません。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-tables">テーブルゲーム</link>、 <sprite name="skill gambling"><link="gambling-clean-money">資金洗浄</link>、 <sprite name="res cash"> 4000</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 2800以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 275です。常連客には入れ替わりがあり、借金がなければ毎ターン5%の確率で去っていきます。勝負では、5%の確率で賭け金の15倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.roulette-wheels.name	ルーレット
+info.roulette-wheels.desc	<indent=10>ルーレットの玉がどこに落ちるかに賭ける、常連客のつく高額ゲームです。ただでさえ低い勝率が、細工のしやすさのせいでさらに下がります。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-clean-money">資金洗浄</link>、 <sprite name="skill gambling"><link="gambling-secret books">二重帳簿</link>、 <sprite name="res cash"> 7500</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 3500以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 225です。常連客には入れ替わりがあり、借金がなければ毎ターン0.5%の確率で去っていきます。勝負では、1%の確率で賭け金の90倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.high-rollers-parlor.name	大口客用サロン
+info.high-rollers-parlor.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>金で買える最高の贅沢に囲まれ、思いつくままに好きな勝負を楽しむ、常連客のつく高額ゲームです。勝率は並でも、この客層なら実入りはいつも上々です。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-secret-books">二重帳簿</link>、 <sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="res cash"> 10000</indent>\n\n設置すると<link="regular-games">高額ゲーム</link>になり、賭博場に <sprite name="res cash"> 7500以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 500です。常連客には入れ替わりがあり、借金がなければ毎ターン0.0005%の確率で去っていきます。勝負では、5%の確率で賭け金の15倍が当たります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.poker-game.name	ポーカー
+info.poker-game.desc	<indent=10>勝負好きの常連客が集まり、客同士でポーカーをするテラ銭ゲームです。場所とチップを提供する見返りに、勝負がどう転んでも、勝ち金の一部があなたの懐に入ります。\n\n<b>必要条件：</b>\n<sprite name="res cash"> 5000</indent>\n\n設置すると<link="regular-games">テラ銭ゲーム</link>になり、賭博場に <sprite name="res cash"> 300以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 125です。常連客には入れ替わりがあり、借金がなければ毎ターン1%の確率で去っていきます。勝負の行方は客の特性で決まり、毎週、やり取りされた金の10%があなたの取り分になります。席は最低でも4つです。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.dice-game.name	ダイスゲーム
+info.dice-game.desc	<indent=10>勝負好きの常連客が集まり、客同士でダイスゲームをするテラ銭ゲームです。用意するのにさほど金はかかりませんが、大きく張る客もそうは来ないでしょう。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-tables">テーブルゲーム</link>、 <sprite name="res cash"> 1500</indent>\n\n設置すると<link="regular-games">テラ銭ゲーム</link>になり、賭博場に <sprite name="res cash"> 750以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 75です。常連客には入れ替わりがあり、借金がなければ毎ターン20%の確率で去っていきます。勝負の行方は客の特性で決まり、毎週、やり取りされた金の10%があなたの取り分になります。席は最低でも2つです。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.baccarat-salon.name	バカラ・サロン
+info.baccarat-salon.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>勝負好きの常連客が集まり、客同士でバカラをするテラ銭ゲームです。しゃれたヨーロッパ風の遊びとあって、席に着く客は、はるかに大きな額を張ります。取り分の割合はほかの対戦型ゲームと同じでも、入ってくる額は大きくなります。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-secret-books">二重帳簿</link>、 <sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="res cash"> 7500</indent>\n\n設置すると<link="regular-games">テラ銭ゲーム</link>になり、賭博場に <sprite name="res cash"> 4000以上の資金があるあいだ、決まった常連客が賭けていきます。平均の賭け金は <sprite name="res cash"> 75です。常連客には入れ替わりがあり、借金がなければ毎ターン5%の確率で去っていきます。勝負の行方は客の特性で決まり、毎週、やり取りされた金の10%があなたの取り分になります。席は最低でも8つです。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.bar-small.name	小さなバー
+info.bar-small.desc	<indent=10>賭博場に来た客みんなの財布のひもを緩めます。それ自体は一銭も稼ぎませんが、なぜかほかのすべての利益が少しずつ増えるのです。\n\n<b>必要条件：</b>\n</link><sprite name="skill gambling"><link="gambling-service">洗練された接客</link>、または <sprite name="skill gambling"><link="gambling-staff">気の利く従業員</link>、 <sprite name="res cash"> 1500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。このバーがあるあいだ、客はふだんより最大10%多く賭けるようになります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.telegraph-machine.name	電信機
+info.telegraph-machine.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>世界中の競馬の結果がわかる、驚くべき技術です。競馬狂が金をつぎ込める勝負がさらに増えます。\n\n<b>必要条件</b>：\n<sprite name="skill gambling"><link="gambling-secret-books">二重帳簿</link>、 <sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="skill gambling"><link="gambling-staff">気の利く従業員</link>、 <sprite name="res cash"> 300</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。電信機があるあいだ、場外馬券クラブごとに常連客の席が1つ増え、席に着いた常連客は10%多く賭けるようになります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.card-parlor.name	カード室
+info.card-parlor.desc	<indent=10>カードゲーム専用の部屋を増やせば、常連客の席も増えます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム、 </link><sprite name="skill gambling"><link="gambling-clean-money">資金洗浄</link>、 <sprite name="skill gambling"><link="gambling-furnishing">極上の内装</link>、 <sprite name="res cash"> 5000</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。カード室があるあいだ、カードゲームごとに席を2つずつ増やせます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.plush-carpets.name	高級絨毯
+info.plush-carpets.desc	<indent=10>実用性はあまりありませんが、見る人をうならせる迫力は十分で、賭博場の名は誰もが口にするようになります。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム、 </link><sprite name="skill gambling"><link="gambling-numbers">ナンバーズ賭博</link>、 <sprite name="skill gambling"><link="gambling-tables">テーブルゲーム</link>、 <sprite name="skill gambling"><link="gambling-furnishing">極上の内装</link>、 <sprite name="res cash"> 2500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。高級絨毯があるあいだ、より遠くからも客が遊びに来るようになり、見込み客が増えます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.imported-furniture.name	輸入家具
+info.imported-furniture.desc	<indent=10>豪華で派手なものは値が張ります。それでも、贅沢な気分で遊べるとなれば、客は遠くからでも喜んで足を運びます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-furnishing">極上の内装</link>、 <sprite name="res cash"> 3500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。輸入家具があるあいだ、より遠くからも客が遊びに来るようになり、見込み客が増えます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.uniforms.name	制服の案内係
+info.uniforms.desc	<indent=10>物腰が柔らかく、威圧感のないプロの従業員がいると、客はここが犯罪組織の店だということを忘れてしまいます。そうした居心地のよさは、借金を清算させるときに役立ちます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-cards">カードゲーム</link>、 <sprite name="skill gambling"><link="gambling-numbers">ナンバーズ賭博</link>、 <sprite name="skill gambling"><link="gambling-tables">テーブルゲーム</link>、 <sprite name="skill gambling"><link="gambling-service">洗練された接客</link>、 <sprite name="res cash"> 2500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。制服の案内係がいるあいだは、常連客への信用貸しの枠を絞ったり、借金の返済をこれまでより早く求めたりできます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.valet-parking.name	駐車係サービス
+info.valet-parking.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>自分で車を停めずに済むなら、誰だってうれしいものです。常連客も車で来る客も増え、店全体の実入りが良くなります。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="skill gambling"><link="gambling-staff">気の利く従業員</link>、 <sprite name="res cash"> 5000</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。駐車係サービスがあるあいだ、高額ゲームの常連客の席を増やせるうえ、より遠くからも客が遊びに来るようになり、見込み客が増えます。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.chandeliers.name	最新の照明
+info.chandeliers.desc	<b>一部の都市でのみ使える、地域限定の賭博設備です。</b>\n\n<indent=10>長持ちして維持費の安い品に投資すれば、店の諸経費を抑えられます。\n\n<b>必要条件：</b>\n<sprite name="skill gambling"><link="gambling-high-rollers">大口客の招待旅行</link>、 <sprite name="skill gambling"><link="gambling-furnishing">極上の内装</link>、 <sprite name="res cash"> 2500</indent>\n\n設置すると、賭博場にあるほかの設備の働きに影響します。最新の照明があるあいだ、賭博場の設備にかかる運営費が下がります。\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.rake-games.name	テラ銭ゲーム
+info.rake-games.desc	<indent=10>客同士が運を競い合う場を設ける形式の賭博設備です。店は勝負に加わりませんが、結果がどうなろうと、勝ち金の一部を受け取ります。</indent>\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.low-stakes.name	低額ゲーム
+info.low-stakes.desc	<indent=10>少ない元手で遊べる形式の賭博設備です。賭博場に通い詰めるほどの気はない、通りがかりの客も呼び込めます。放っておいても金が入る良い収入源ですが、店の影響が及ぶ範囲に見込み客がどれだけいるかに大きく左右されます。</indent>\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+info.regular-games.name	高額ゲーム
+info.regular-games.desc	<indent=10>元手も配当も大きいゲームには、筋金入りの賭博客が集まります。賭博場の常連として席に陣取り、大勝ちするか借金まみれになるまで遊び続けるのです。常連客が信用貸しで遊ぶようになると、ほかのゲームほど利益は出ません。けれども、あなたに借金のある人間を何人も抱えておけば、別の形で見返りを得られます。</indent>\n\n<i><indent=30><i>勝ち札を手にしたときは、つねに正々堂々と勝負すべきだ。</i></indent>\n<indent=40>――オスカー・ワイルド</indent>
+tut.newgamepopup.text1	あなたはついに、大都会<b>{cityname}</b>にたどり着きました。
+tut.newgamepopup.text2	時は1920年、「金ぴか時代」の幕開け。国は豊かですが、人々の心は二つに割れています。国家禁酒法が成立し、酒類の販売・製造・輸送が、全国どこでも違法になったばかりなのです。この法律は、禁酒運動を支持しない都市の住民や移民への攻撃だと受け止められています。当然、街では誰もまともに取り合いません。違法なもぐり酒場や密造所が至るところに現れ、警察に見て見ぬふりをしてもらうのも簡単です。
+tut.newgamepopup.text3.m	ポケットにはわずか数ドル、頼りは親戚のつてひとつ。そんな身の上で、あなたはこの人種のるつぼへやって来ました。身を寄せる先は、おじの<b>{name}</b>です。街で小さな店を営んでいて、仕事のいろはを教えてくれます。
+tut.newgamepopup.text3.f	ポケットにはわずか数ドル、頼りは親戚のつてひとつ。そんな身の上で、あなたはこの人種のるつぼへやって来ました。身を寄せる先は、おばの<b>{name}</b>です。街で小さな店を営んでいて、何かと面倒を見てくれます。
+tut.newgamepopup.text4	でも、親戚の店を切り盛りして終わるつもりはありません。あなたの夢は、大物になること。そして今の世の中は、あなたのように危険を恐れない人間にとって、好機に満ちています。
+tut.newgamepopup.text5	列車を降り、そびえ立つ摩天楼と果てしない人波を目にしたとき、あなたはもう確信していました。ここから、とてつもない何かが始まるのだと。
+tut.fr.button-continue	続ける
+tut.fr.button-waiting	待機中……
+tut.fr.button-understood	わかった
+tut.fr.button-agreed	そうしよう
+tut.fr.button-skip	レッスンを飛ばす
+tut.fr.button-hint-ok	了解
+tut.fr.button-hint-skip	今後表示しない
+tut.fr.header	レッスン{num}：{title}  <color=#aaaaaa>（{i}/{n}）</color>
+tut.fr.missiondone.m	チュートリアルの任務が1つ完了しました！\n\n詳しい話は、おじの{fr}を訪ねて聞きましょう。画面左の任務一覧でも確認できます。
+tut.fr.missiondone.f	チュートリアルの任務が1つ完了しました！\n\n詳しい話は、おばの{fr}を訪ねて聞きましょう。画面左の任務一覧でも確認できます。
+tut.lesson-1.title	周りを見渡す
+tut.lesson-1.1.m	<i>列車を降りると、{fr}が近づいてきます。</i>\n{name}、かわいい甥っ子よ！会えて本当にうれしいよ。この辺りはどうだい？そりゃあ、ぱっとしない界隈かもしれないけど、ここが自分たちの街なんだ。\nさあ、案内しよう！
+tut.lesson-1.1.f	<i>列車を降りると、{fr}が近づいてきます。</i>\n{name}、かわいい姪っ子よ！会えて本当にうれしいよ。この辺りはどうだい？そりゃあ、ぱっとしない界隈かもしれないけど、ここが自分たちの街なんだ。\nさあ、案内しよう！
+tut.lesson-1.2	まずは、周りの見渡し方を覚えよう！\n<b>W、A、S、D</b>キーで、地図のあちこちを見て回れるよ。 <sprite name="tut mouse left"> <b>マウスの左ボタン</b>を押しながらドラッグしてもいい。
+tut.lesson-1.3	次は、拡大と縮小。<b>F、R</b>キーか、 <sprite name="tut mouse middle"> <b>マウスホイール</b>を使うんだ。さあ、やってごらん。
+tut.lesson-1.4	最後は、地図の回転だ。<b>Q、E</b>キーを使うか、 <sprite name="tut mouse middle"> <b>マウスの中ボタン</b>を押しながらドラッグしておくれ。
+tut.lesson-1.5	ちなみに、 <sprite name="tut mouse right"> <b>マウスの右ボタン</b>か<b>Esc</b>キーを使えば、開いている画面やポップアップを閉じられるよ（この説明の画面だけは別だけどね）。
+tut.lesson-2.title	あなたは何者？
+tut.lesson-2.1	この青いマーカーが、地図の上での<b>お前さん</b>だよ。車で走り回ると、一緒についてくるんだ。\nクリックして選んでごらん。
+tut.lesson-2.2	マーカーの上に、明るいオレンジ色の光の柱が見えるかい？今はお前さんが<b>選択中</b>で、いろいろな行動ができるって印だよ。
+tut.lesson-2.3	選んだ人物の情報は、画面の右側に全部出るよ。\n順番に見ていこう。
+tut.lesson-2.4	最初は、その人物の顔写真。マーカーのものと同じだから、誰が誰だかすぐにわかる。
+tut.lesson-2.5	二つ目は、運転している車両。車両を割り当てられていれば、ここに出るんだ。
+tut.lesson-2.6	そのすぐ隣が <sprite name="ui action pts"> 行動ポイント。1ターンにどれだけのことができるかは、これで決まる。それから……
+tut.lesson-2.7	……こっちが <sprite name="ui movement pts"> 移動ポイント。1ターンに車でどれだけ遠くまで行けるかを決めるものだ。\nどちらも、車で走ったり用事を片づけたりすると減っていくよ。
+tut.lesson-2.8	車を割り当てられていれば、そのすぐ下に、車内の所持品が表示されるよ。
+tut.lesson-2.9	そして顔写真のすぐ下では、特性と、これまでの経験を確かめられる。\nどの項目も、マウスを重ねれば詳しい説明が出るよ。さあ、試してごらん！
+tut.lesson-2.10	最後に、人物の選び方は三つある。車の上のマーカーをクリックするか、画面右上の構成員カードをクリックするか、数字の<b>1</b>キーを押して一人目の構成員を選ぶかだ。\n数字キーは、一度押すとその構成員を選び、素早く二度押すとカメラもそこへ移動するよ。\nさあ、やってごらん！数字の<b>1</b>キーを押してもいいし、ほかの方法でもいい。
+tut.lesson-3.title	車とお金と、その他
+tut.lesson-3.1	今度は、持っている現金と車両を見てみよう。
+tut.lesson-3.2	この上のところに<b>現金</b>が出ている。建物と車両に置いてある分を、全部合わせた額だよ。\nマウスを重ねると、どこにいくらあるのかがわかる。前のターンでいくら増えたか、減ったかもね。
+tut.lesson-3.3	次は<b>車両</b>。 <sprite name="ui car"> 乗用車と <sprite name="ui truck"> トラックだね。それぞれの隣に、持っている台数と、今の時点での上限が出ている。\n上限を増やすには、駐車枠か整備場が要るよ。
+tut.lesson-3.4	その左が、 <sprite name="ui corner"> <b>街角</b>の数と、 <sprite name="ui peep"> <b>構成員の人数</b>だ。今のところは、お前さん一人だけだね。\n縄張りをもう少し広げれば、人を雇えるようになるよ。\nマウスを重ねると、もっと詳しいことがわかる。
+tut.lesson-3.5	いちばん左に並んだボタンからは、いろいろなマップ表示や情報画面を開ける。これは、またあとで説明するからね。
+tut.lesson-3.6	右上を見ると、今の日付が出ているだろう。今日は{date}。\nこのゲームはターン制で、1ターンは{days}日だよ。
+tut.lesson-3.7	もし <sprite name="ui action pts"> 行動ポイントや <sprite name="ui movement pts"> 移動ポイントがなくなったら、<b>「次のターン」</b>ボタンを押してターンを進めるんだ。\nさあ、押してごらん。続きはそのあとで。
+tut.lesson-3.8	ほら、日付が{date}に進んだね。\nターンが変わるたびに、 <sprite name="ui action pts"> 行動ポイントと <sprite name="ui movement pts"> 移動ポイントも全部元に戻るんだ。
+tut.lesson-4.title	アジト
+tut.lesson-4.1	さて、この建物が、これからの<b>アジト</b>になる。中をのぞいてみよう。\nマーカーをクリックして、建物の情報画面を開いておくれ。
+tut.lesson-4.2.m	外から見れば、この{fr}おじさんがやっている、ごく普通の店だ。\nでも中には、物をしまう場所がたっぷりある。<b>新しい裏稼業を始める</b>だけの余裕もね。
+tut.lesson-4.2.f	外から見れば、この{fr}おばさんがやっている、ごく普通の店だ。\nでも中には、物をしまう場所がたっぷりある。<b>新しい裏稼業を始める</b>だけの余裕もね。
+tut.lesson-4.3	順番に見ていこう。まずは、この<b>店のタブ</b>をクリックしておくれ。\nウィンドウの横にある、青いタブだよ。
+tut.lesson-4.4	これが、ずっと営んできた、まっとうな商売だよ。どんな裏稼業を始めるにしても、いい隠れみのになってくれる。
+tut.lesson-4.5	次は、<b>保管庫のタブ</b>をクリックしてごらん。
+tut.lesson-4.6	ここには、地下にしまってある物が出ている。禁酒法より前の酒が、どっさりあるだろう！\nもうすぐ、たっぷり役に立ってもらうからね。
+tut.lesson-4.7	今度は、<b>裏部屋のタブ</b>をクリックしておくれ。
+tut.lesson-4.8	ここには、建物の奥に何を構えているかが出る。\n今は空っぽだけど、新しい裏稼業を始められるよ。
+tut.lesson-4.9	続けて、<b>街角のタブ</b>をクリックしてごらん。
+tut.lesson-4.10	この画面は、今いる<b>街角</b>の情報だよ。\n街角は、縄張りのいちばん基本になる単位。どの建物も、必ずどこかの街角に属していて、街角は誰かの縄張りになることがあるんだ。
+tut.lesson-4.11	ここに並んでいるのが、この街角にある店だよ。\nどこかの街角にいるときは、そこにある店をどれでも訪ねられる。
+tut.lesson-4.12	これは、この街角でのお前さんの<b>評判</b>と、この辺りで名の知れた人たちの評判だ。\n評判がとても高いから（あちこちで名前を広めておいたおかげだよ）、この街角はお前さんの縄張りになったんだ。
+tut.lesson-4.13	反対に、こっちはこの街角の<b>警戒度</b>。マウスを重ねると、詳しいことがわかるよ。\n違法なことをすると警戒度が上がって、警察に目をつけられやすくなるんだ。
+tut.lesson-4.14	噂をすれば、なんとやら。ここに、この辺りが入っている<b>警察管区</b>の情報が出ている。マウスを重ねれば、詳しいことがわかるよ。\n今のところは静かなものだ。静かなのは、商売にとってありがたいことだよ。
+tut.lesson-4.15	よし、これは閉じて、アジトの画面に戻ろう。
+tut.lesson-4.16	次は、この顔が載っているタブをクリックしておくれ。
+tut.lesson-4.17.m	ほら、これが大好きな{fr}おじさんだよ。お父さんとお母さんには、うちで預かって、この街で身を立てる手伝いをすると約束したからね。
+tut.lesson-4.17.f	ほら、これが大好きな{fr}おばさんだよ。お父さんとお母さんには、うちで預かって、この街で身を立てる手伝いをすると約束したからね。
+tut.lesson-4.18	ひとまず、この画面は閉じておくれ。
+tut.lesson-4.19	ずいぶん長々としゃべってしまったね。気晴らしに、少し歩こうか。
+tut.lesson-5.title	あいさつ回り
+tut.lesson-5.1	この店が見えるかい？今いるのと同じ街角にある店だよ。ちょっと寄ってみよう。\nマーカーをクリックして、店主を訪ねておくれ。
+tut.lesson-5.2	ここは{bizname}。店主の{name}を訪ねてきたところだよ。\nすぐに話しかけるけど、その前に、どんな人なのか調べておこう。
+tut.lesson-5.3	顔写真にマウスを重ねると、役に立つことがいろいろわかるよ。\n特性や気性は、知っておいて損はない。付き合いや取引に響いてくるからね。民族も大事だよ。同じ民族の人は、いくらか親しく接してくれるんだ。
+tut.lesson-5.4	このメーターは、相手からどう思われているかを表している。マウスを重ねると、詳しいことがわかるよ。
+tut.lesson-5.5	おや、この人には<b>貸し</b>が一つ二つあるね！あとで使えるようになるけど、使いどころはよく選ぶんだよ。めったに手に入らないからね。
+tut.lesson-5.6	今度はこっちを見てごらん。ここから、相手と気さくに話ができるんだ。\n左側に相手の言葉が出て、右側からこちらの返事を選べるよ。
+tut.lesson-5.7	さあ、いちばん上の選択肢を選んで、売り買いについて聞いてごらん。
+tut.lesson-5.8	何かを買ったり売ったりしたいときは、こうすればいい。\nでも、もう一つ見ておきたいものがあるんだ。
+tut.lesson-5.9	この人が誰と知り合いなのか、見てみよう。画面の左上で光っている、つながりのボタンをクリックしておくれ。
+tut.lesson-5.10	この画面には、その人のことがもっと詳しく出ている。身の上のことや、何より大事な、わかっているつながりの全部がね。今のところは、まだ少ないけど。
+tut.lesson-5.11	つながりは、これから何より大切になるよ。\n近ごろ酒を売り買いしようと思ったら、好いてくれて、信じてくれる相手を知らないと始まらないんだ。
+tut.lesson-5.12	欲しいものを手に入れるには、つながりの使い方を覚えないとね。でも、それはまたあとで。\n今は、この画面を閉じておくれ。
+tut.lesson-5.13	ちょっと場所を変えようか？ひとっ走り出かけよう。運転は任せたよ。
+tut.lesson-6.title	車で回る
+tut.lesson-6.1	近くに、もう一軒店がある。こっちは、街角一つ分離れたところだ。\nマーカーをクリックして、どうなるか見てみよう。
+tut.lesson-6.2	ほら、情報は少し出るけど、遠すぎて訪ねることはできないだろう。\n店主と話をするには、車でそこまで行かないといけないんだ。
+tut.lesson-6.3	こういうことは、この先もしょっちゅうあるよ。用事を片づけるには、自分か手下の誰かが、実際に足を運んで話をしないといけないんだ。
+tut.lesson-6.4	それじゃ、車で行ってみよう。自分のマーカーをクリックして、動かす構成員に自分を選んでおくれ。
+tut.lesson-6.5	そうしたら、あの店にいちばん近い場所を<b>右クリック</b>しておくれ。
+tut.lesson-6.6	違う場所に着いてしまっても、大丈夫。自分が選ばれているのを確かめて、行きたい場所を右クリックすればいい。
+tut.lesson-6.7	車で走ると、店のマーカーの色が変わるのがわかるかい？\n同じ街角にある店は、緑色になる。訪ねられるという印だよ。\n反対に、遠すぎる店は濃い灰色になるんだ。
+tut.lesson-6.8	ここまでは順調だね。それじゃ、今度は一人でやってみてほしいことがあるんだ！
+tut.lesson-6.9.m	車で回って、いとこの{name}を見つけておくれ。近くで{bizname}をやっていてね。地下に隠してある違法な品を、いくらか金に換えてくれるはずだ。\n{bizname}がどこにあるのかは、教えないよ。見つけるのが最初の仕事だからね。でも、この近くだよ。
+tut.lesson-6.9.f	車で回って、いとこの{name}を見つけておくれ。近くで{bizname}をやっていてね。地下に隠してある違法な品を、いくらか金に換えてくれるはずだ。\n{bizname}がどこにあるのかは、教えないよ。見つけるのが最初の仕事だからね。でも、この近くだよ。
+tut.lesson-6.10.m	見つけたら、訪ねてみておくれ。しばらく一人でやってごらん。\nいいかい、移動ポイントがなくなったら、<b>「次のターン」</b>ボタンを押すんだよ。
+tut.lesson-6.10.f	見つけたら、訪ねてみておくれ。しばらく一人でやってごらん。\nいいかい、移動ポイントがなくなったら、<b>「次のターン」</b>ボタンを押すんだよ。
+tut.lesson-6.11	<i>（待機中：{bizname}にいる{name}を見つける。車で向かい、話しかける。）</i>
+tut.lesson-7.title	売り買い
+tut.lesson-7.1.m	よしよし、いとこの{name}が見つかったね！それじゃ、売り買いについて聞いてごらん。
+tut.lesson-7.1.f	よしよし、いとこの{name}が見つかったね！それじゃ、売り買いについて聞いてごらん。
+tut.lesson-7.2.m	どうやら、隠してある <sprite name="res home-brew" tint> 自家製ビールを、いくらか買ってくれそうだね。
+tut.lesson-7.2.f	どうやら、隠してある <sprite name="res home-brew" tint> 自家製ビールを、いくらか買ってくれそうだね。
+tut.lesson-7.3	でも、車には一つも積んでいない。品物を持って、出直してこないとね。\nひとまず、この画面は閉じておくれ。
+tut.lesson-7.4	車でアジトに戻って、自家製ビールを積んでこよう。
+tut.lesson-7.5	<i>（待機中：車でアジトに戻る。）</i>
+tut.lesson-7.6	アジトの画面を開いて、保管庫のタブに切り替えておくれ。
+tut.lesson-7.7	<i>（待機中：保管庫の画面を見る。）</i>
+tut.lesson-7.8	左が保管庫の中身で、右が車のトランクだ。保管庫の <sprite name="res home-brew" tint> 自家製ビールをクリックして、甕20個分を車に積み終えるまで続けておくれ。
+tut.lesson-7.9	よし、ここはこれでいい。画面を閉じておくれ。
+tut.lesson-7.10.m	それじゃ、{name}のところへ戻って、買ってくれるだけ <sprite name="res home-brew" tint> 自家製ビールを売っておいで。終わるまで、口出しはしないからね。
+tut.lesson-7.10.f	それじゃ、{name}のところへ戻って、買ってくれるだけ <sprite name="res home-brew" tint> 自家製ビールを売っておいで。終わるまで、口出しはしないからね。
+tut.lesson-7.11	<i>（待機中：{name}に <sprite name="res home-brew" tint> 自家製ビールを売る。）</i>
+tut.lesson-8.title	頼れる友人
+tut.lesson-8.1.m	今度は、関係と紹介の話をしよう。この街では、顔がきかないと何ひとつ進まないんだ！\nいとこの{name}を訪ねて、話しかけておくれ。
+tut.lesson-8.1.f	今度は、関係と紹介の話をしよう。この街では、顔がきかないと何ひとつ進まないんだ！\nいとこの{name}を訪ねて、話しかけておくれ。
+tut.lesson-8.2	左上を見ると、{name}との関係がぐっと良くなったのがわかるだろう。\n人と取引をすると、関係は良くなっていくんだ。違法な取引なら、なおさらね。
+tut.lesson-8.3	関係が良くなると、 <sprite name="ui tickets"> 貸しがたまっていく。\n{name}はずいぶん気に入ってくれているから、今すぐ使える <sprite name="ui tickets"> 貸しが二つほどあるよ。
+tut.lesson-8.4	貸しを一つ使ってみよう。{name}との会話で二番目の選択肢を選んで、 <sprite name="ui tickets"> 貸しと手助けの話をしてごらん。
+tut.lesson-8.5	次は、いちばん上の選択肢だ。同じような品を買ってくれる人を <sprite name="ui social biz intro"> 紹介してもらおう。
+tut.lesson-8.6	{name}が、友人を紹介してくれるそうだよ。話を最後まで進めて、 <sprite name="ui tickets"> 貸しを一つ使い、紹介を受けておくれ。
+tut.lesson-8.7.m	よくやった、{friendname}を紹介してもらえたね！\n{name}がしっかり口添えしてくれたおかげで、もう信用してもらえている。違法な品の話にも乗ってくれるよ。 
+tut.lesson-8.7.f	よくやった、{friendname}を紹介してもらえたね！\n{name}がしっかり口添えしてくれたおかげで、もう信用してもらえている。違法な品の話にも乗ってくれるよ。 
+tut.lesson-8.8	信用できる友人からの紹介は、これからの商売の土台になるよ。\n人のつながりには、いつも気を配っておいで。紹介してもらえるときは、遠慮なく受けるんだよ。
+tut.lesson-8.9.m	それじゃ、{friendname}のところへ車で行って、同じように <sprite name="res home-brew" tint> 自家製ビールを売っておいで。やり方は、もうわかっているね。終わったら、また会おう。
+tut.lesson-8.9.f	それじゃ、{friendname}のところへ車で行って、同じように <sprite name="res home-brew" tint> 自家製ビールを売っておいで。やり方は、もうわかっているね。終わったら、また会おう。
+tut.lesson-8.10	<i>（待機中：もっと <sprite name="res home-brew" tint> 自家製ビールを売る。）</i>
+tut.lesson-9.title	探索
+tut.lesson-9.1	さて、今度はこっちに注目しておくれ。\nこの <sprite name="biz unscoped"> アイコンのついたマーカーが見えるかい？まだ下見の済んでいない店だよ。
+tut.lesson-9.2	中で何をしているのかはわからないけど、調べることはできる。\nまだその街角にいないなら、マーカーが緑色になるところまで車で行っておくれ。\n着いたら、 <sprite name="biz unscoped"> マーカーをクリックして下見するんだ。さあ、ここで待っているよ。
+tut.lesson-9.3	街角に腰を据えて人の出入りを見張ったから、 <sprite name="ui action pts"> 行動ポイントを1使ったね。\nでも、おかげで店の名前が<b>{bizname}</b>だとわかったし、何をしている店なのかも見えてきた。画面の上に出ている通知にマウスを重ねると、詳しいことが全部わかるよ。
+tut.lesson-9.4	街を探索し始めたばかりのころは、どの店も未確認のままだ。どれを下見するかは、自分で決めるんだよ。
+tut.lesson-9.5	そうそう、この街は広いんだ。外へ出て、少し探索してくるといい！
+tut.lesson-9.6	まだ探索していない街角は、セピア色で表示される。どんな店があるのかも、わからないままだよ。\n何があるのかは、探索してみて初めてわかるんだ。
+tut.lesson-9.7	さあ、この未知の街角まで車で行ってごらん。\nただし、先に言っておくけど、 <sprite name="ui movement pts"> 移動ポイントをたくさん使うよ！足りないときは、忘れずに次のターンへ進めるんだ。\n新しい街角を探索しておいで。ここで待っているから。
+tut.lesson-9.8	地図の探索は、こうやって進めるんだ。少しずつ、街角を一つずつ車で回って、新しい店を見つけて、下見をする。それから店主と話して、何を売り買いしているのかを聞き出すんだよ。\nでも、知り合いの口添えで紹介してもらえるなら、そのほうがずっといい。最初から信用してもらえるからね。まったく知らない相手の信用を得るのは、ずっと大変なんだ。
+tut.lesson-9.9	いいね、覚えが早い。\nそれじゃ、もう一つ頼みがあるんだ。\nアジトに隠してあるビールのこと、覚えているかい？あれを売ってきておくれ。残らず全部だ！そのお金を元手に、何か新しい裏稼業を始めよう。醸造所がいいかな？それとも、もぐり酒場かな？\nあちこち回って、{name}でも誰でも、買ってくれる人に売っておいで。別の人を紹介してくれると言われたら、ぜひ受けるんだよ！\n現金が全部で<b>{amt}</b>になるまで待っているから、続きはそのあとにしよう。
+tut.lesson-9.10	おやおや、今日はエンジン全開だね。\nお金もたっぷりたまったことだし、この街で新しい暮らしを築いていこう。
+tut.lesson-10.title	裏稼業
+tut.lesson-10.1	さて、<b>裏稼業</b>の話をしよう。この街で本当に稼ぎたければ、違法な酒を自分で造って売るのがいちばんだ。\n禁酒法のおかげで、酒を造るのも売りさばくのも違法になった。だからこそ、とんでもなく儲かるんだよ。\nもちろん、捕まらなければの話だけどね。
+tut.lesson-10.2	新しい裏稼業を始めるには、自分が支配している建物で、奥に空きのあるところが要る。\nうまいことに、アジトの奥には場所がたっぷりあるから、そこで始められるよ。\n車でアジトに戻っておいで。
+tut.lesson-10.3	よし。まずは、持っている現金をいくらか降ろそう。\nマーカーをクリックしてアジトの画面を開いたら、保管庫のタブに切り替えておくれ。
+tut.lesson-10.4	それじゃ、車の現金をまとめてアジトに移しておくれ。<b>Ctrl</b>キーや<b>Shift</b>キーを使うと、現金も物資も早く移せるから、覚えておくといい。\nアジトに<b>{amt}</b>たまるまで、ここで待っているよ。
+tut.lesson-10.5	いいね。次は、空っぽの裏部屋のタブに切り替えておくれ。
+tut.lesson-10.6	さっきも話したとおり、裏部屋は空いている。「新しい設備を作る」のボタンを押してごらん。
+tut.lesson-10.7	ここに出ているのが、始められる裏稼業だよ。\nといっても、<i>今の時点で</i>やり方を知っているものだけだ。この先もっとたくさん覚えていくけど、今はまだ、造れるものが少ししかないんだ。
+tut.lesson-10.8	ビールを欲しがる知り合いが何人かいるから、<b>自家製ビール</b>の製造設備を作ろう。これなら、さばくのも簡単だ。\nその設備が選ばれているのを確かめて、「建設」を押しておくれ。
+tut.lesson-10.9	これでよし。動き出すまでには、何ターンかかかる。そのあいだに、仕組みをざっと説明しておこう。
+tut.lesson-10.10	見てのとおり、この醸造所は麦芽シロップと空の陶器の甕を<b>消費</b>して、甕いっぱいの自家製ビールを<b>生産</b>する。\nそれぞれの項目にマウスを重ねると、もっと詳しいことがわかるよ。
+tut.lesson-10.11	麦芽シロップは保管庫に十分あるけど、陶器の甕がないね！買い足しに行かないと。材料がなければ、せっかくの裏稼業も宝の持ち腐れだよ。
+tut.lesson-10.12	それから、この先お金と人手に余裕ができたら、ここに責任者を置いたり、改良や拡張をしたりするのも考えてごらん。儲けが見違えるほど大きくなるよ！
+tut.lesson-10.13.m	いやあ、たいしたもんだ！おじさんがほんの少し手伝っただけで、もう新しい醸造所を始めるなんてね。お父さんもお母さんも、さぞ鼻が高いだろう。そうだ、手紙を書いてあげないと。
+tut.lesson-10.13.f	いやあ、たいしたもんだ！おばさんがほんの少し手伝っただけで、もう新しい醸造所を始めるなんてね。お父さんもお母さんも、さぞ鼻が高いだろう。そうだ、手紙を書いてあげないと。
+tut.lesson-10.14	そのあいだに、陶器の甕をもっと仕入れてきておくれ。そうすれば、売り物を造り始められる。\n誰が売っているのかは、よく知らないんだ。車で回って、自分で突き止めておくれ。
+tut.lesson-11.title	マップ表示とレポート
+tut.lesson-11.1	情報のマップ表示とレポートを、ざっと見ておこう。いろいろな場面で役に立ってくれるよ。
+tut.lesson-11.2	画面の左上に、いろいろな情報を見られるメニューが並んでいるだろう。\nいちばん最初のをクリックしておくれ。
+tut.lesson-11.3	これは物資のマップ表示。知っている人の中で、誰がどの物資を売り買いしているかがわかるんだ。\n下にスクロールして「陶器の甕」を見つけたら、クリックしてごらん。その物資を扱っている人がわかるよ。ほかの物資も見てみるといい。\nこの表示は、<b>Z</b>キーを押してもすぐに出せるよ。
+tut.lesson-11.4	物資はいくつも選べるし、光っている左側のボタンを押せば、選んだものをお気に入りに登録できる。お気に入りは、次にこの表示を開いたときも覚えていてくれるよ。\n光っている右側のボタンを押すと、お気に入りの表示を切り替えられる。\n好きなように試してごらん。終わったら、さっきと同じ左上のボタンで表示を閉じておくれ。続きはそれからだ。
+tut.lesson-11.5	その隣にあるのが、情報のマップ表示の一覧だ。クリックして開いておくれ。
+tut.lesson-11.6	いろいろな表示があるけど、今はいくつかに絞って見ていこう。
+tut.lesson-11.7	<b>評判</b>の表示では、この辺りでの評判の高さがわかる。\n縄張りは、それぞれの街角での評判をもとに広がっていく。だから、評判を上げて、高く保つことが大事なんだ。どうやって上げるかは、もう少しあとで話そう。\nこの表示は、<b>C</b>キーを押してもすぐに出せるよ。\n好きに見て回ったら、「続ける」をクリックしておくれ。
+tut.lesson-11.8	<b>警戒度</b>の表示も、とても大事だよ。違法なことや喧嘩なんかのせいで、それぞれの街角がどれだけ警察に目をつけられているかがわかる。\n警戒度が高いほど、警察が不意に踏み込んでくるおそれも大きくなるんだ。\nこの表示は、<b>X</b>キーを押してもすぐに出せるよ。\n準備ができたら、「続ける」をクリックしておくれ。
+tut.lesson-11.9	<b>警察管区</b>の表示では、どの街角がどの管区に入っているかがわかる。\n管区ごとに、一帯を見回る署長が一人いる。仲良くなっておくと、いいことがあるかもしれないよ。\n準備ができたら、「続ける」をクリックしておくれ。
+tut.lesson-11.10	下のほうにある<b>用途地域</b>の表示では、市が決めた土地の使い道がわかる。\n店があるのは、たいてい工業地域か商業地域だけど、住宅地域にも思わぬ発見があるかもしれないね。\n準備ができたら、「続ける」をクリックしておくれ。
+tut.lesson-11.11	その下の<b>人口</b>の表示では、街のどこに、どの民族が住んでいるかがわかる。\n同じ民族の人同士は、普通より少しだけ打ち解けやすい。うまく生かすんだよ。\n準備ができたら、「続ける」をクリックしておくれ。
+tut.lesson-11.12	三つ目のメニューは、レポートを集めたものだ。ボタンを押して開いておくれ。
+tut.lesson-11.13	ここには、ゲームのいろいろな面についてのレポートが並んでいる。\nまず見ておきたいのは財務のレポートだろうけど、ほかのもきっと役に立つよ。\n好きに見て回ったら、「続ける」をクリックしておくれ。
+tut.lesson-11.14	最後に、四つ目のボタンで開くのが百科事典。ゲームのいろいろなことが、一か所にまとまっているんだ。のぞいてごらん！
+tut.lesson-11.15	ゲームのことで何かわからなくなったら、まずここを調べるといい。\n好きに見て回ったら、「続ける」をクリックしておくれ。
+tut.lesson-11.16	さて、それじゃ物資集めに戻っておくれ。\n縄張りの話をしに、もう少ししたらまた来るよ。構成員を増やして縄張りを広げるのは、とても大事なことなんだ。儲けを大きくするためにも、ライバル組織から身を守るためにもね。
+tut.lesson-11.17	おっと、ライバルなんて言ったかな？\nまだ出くわしていなくても、心配は要らない。そのうち嫌でも出会うから。でも、その話もまた今度にしよう。\n今は、ビール造りを軌道に乗せることに集中だ！画面の左上に出ている目標に沿って、陶器の甕を買い足して、アジトに届けておくれ。\nところで、車で回って人を訪ねるときは、普通の<b>左クリック</b>の代わりに<b>Shift+左クリック</b>を使うと、ほかの話を飛ばして、すぐに売り買いの話に入れるよ。
+tut.lesson-12.title	フロント企業と縄張り
+tut.lesson-12.1	もう一つ大事な話をしよう。<b>縄張り</b>のことだ。\n街角を押さえることは、どんな組織にとっても成功の礎になる。\n裏稼業を増やすのも、人を雇うのも、まずは支配する縄張りがあってこそだよ。
+tut.lesson-12.2	今、支配している街角は一つだけ。アジトのある街角だね。\nでも、ざっと見積もって五つか六つはないと、人を雇って組織を大きくしていくのは難しいよ。
+tut.lesson-12.3	街角を支配できるかどうかは、評判で決まる。地元の人たちに名前が知られるほど評判は上がって、100近くになると、その街角はこちらに忠誠を誓うようになるんだ。 
+tut.lesson-12.4	縄張りがあると、いいことがたくさんある。まず、街角が増えるほど、雇える人も、支配できる建物も増える。\n次に、縄張りの中の店は、いろいろな儲け話を持ちかけてくれる。だから、できるだけ広げておくといい。\nそれから最後に、こんなことを教えるのもどうかと思うけど、縄張りの中の店からは、ゆすって金を取ることもできる。むごいやり方だし、しっぺ返しもあるかもしれない。それでも、安定した稼ぎになるのは確かだよ。
+tut.lesson-12.5	どれをするにも、まずは<b>フロント企業</b>を構えないとね。\nフロント企業は、その土地に足がかりを作るためのものだ。最初に街角を一つ押さえて、そこから周りの街角も残らず引き入れていくんだよ。\nどうやるのか、教えてあげよう。
+tut.lesson-12.6.m	いとこの{name}を訪ねて、フロント企業をやってみる気がないか、聞いておいで。
+tut.lesson-12.6.f	いとこの{name}を訪ねて、フロント企業をやってみる気がないか、聞いておいで。
+tut.lesson-12.7	会話では、まず <sprite name="ui tickets"> 貸しの話を選んで、それから <sprite name="ui tribute"> フロント企業を始める話を持ちかけるんだ。\n話を最後まで進めて、必要な現金を払い、 <sprite name="ui tickets"> 貸しを使えば、フロント企業を始められるよ。
+tut.lesson-12.8	やったね！新しいフロント企業ができた。ほら、この街角がすぐに縄張りに加わっただろう！
+tut.lesson-12.9	フロント企業には、いくつか役目がある。一つは、周りでの評判を上げて、縄張りを広げること。それに、店をゆすっているなら、その金を代わりに集めておいてくれる。あとは受け取りに行くだけだ。
+tut.lesson-12.10	それじゃ、新しいフロント企業に評判を上げてもらって、縄張りをもっと広げよう。
+tut.lesson-12.11.m	もう一度、いとこの{name}のところへ行って、今度は <sprite name="ui pip front expansion ready"> 縄張りを広げる話をしておいで。\n言い値で承知すれば、すぐに取りかかってくれるよ。
+tut.lesson-12.11.f	もう一度、いとこの{name}のところへ行って、今度は <sprite name="ui pip front expansion ready"> 縄張りを広げる話をしておいで。\n言い値で承知すれば、すぐに取りかかってくれるよ。
+tut.lesson-12.12	よし、{name}が、この辺りに名前を売り込もうと頑張ってくれている。\n7、8ターンもすれば、あの街角もこちらを認めて、縄張りに加わるはずだよ。\nそれまで、一緒に待っているからね。
+tut.lesson-12.13	<i>（待機中：新しい街角が縄張りに加わる。数ターンで済む見込み。そのあいだは自由に行動できる。）</i>
+tut.lesson-12.14	ほら、来た！これで、支配する街角は三つになった。悪くない。うん、なかなか悪くないよ。
+tut.lesson-12.15	ここで、覚えておいてほしいことがある。フロント企業に働いてもらうと、費用もかかるんだ。少なくとも月に一度は訪ねて、経費を払ってあげておくれ（遅れると、 <sprite name="ui pip front needs"> や <sprite name="ui pip front needs urgent"> の支援アイコンが出るよ）。\nもう一つの手は、周りの店をゆすること。そうすれば、フロント企業が金を集めて、そこから経費を差し引いた残りを現金で渡してくれる。\nこの話は、またすぐあとでしよう。
+tut.lesson-12.16	この調子で、街角が全部で五つになるまで広げておくれ。\n{name}のところへ何度でも通って、お金を払って街角を増やしてもらうんだ。\n別のフロント企業を構える手もあるけど、長い目で見れば、今あるフロント企業の周りを広げるほうが安上がりだよ。\n忘れないように書いておいたから、画面左の任務一覧を見ておくれ。
+tut.lesson-13.title	ゆすり
+tut.lesson-13.1	さっき、ゆすりがどうとか言ったね。\nそろそろ白状しようか。実は、自分でやったことは一度もないんだ。それに、根がお人よしだから、誰も怖がってくれない。\nただ、行きつけの店に行くと、いかにも強面のごろつきが何人かいてね。あちこちの店から「みかじめ料」を取って、どれだけ儲けているか自慢しているんだよ。\nどういう仕組みなのか、教えてあげよう。
+tut.lesson-13.2	まず、狙いやすい店を見つける。たとえば、この店みたいなね。\n縄張りの中にあって、しかも<i>フロント企業のすぐ近く</i>でないといけない。そうでないと、怖がってもらえなくて、うまくいかないんだ。
+tut.lesson-13.3	それから車で乗りつけて、 <sprite name="ui pip front extortion"> 店を守ってやろうという話を持ちかける。顔はにこにこ、でも目は笑わない。わかるね？\n相手は、すぐに察するよ。なかには、その場で折れる人もいる。とくに、こちらに一目置いている人はね。\nでも、折れなかったら、新しい悩みを抱えることになる。何か手を打たないと、なめられたままになってしまうからね。
+tut.lesson-13.4	どちらにしても、人をゆするのは汚い商売だってことを忘れないように。された人は嫌な思いをして、周りにこぼして回る。\n人を傷つければ、必ず噂になって、ほかの人との関係まで悪くなるかもしれない。逆も同じだよ。親切にすれば、それも話に上って、ほかの人の気持ちまで動かしてくれるんだ。
+tut.lesson-13.5	試してみたくて、うずうずしている顔だね。さあ、あの店まで車で行って、 <sprite name="ui pip front extortion"> 災難から守ってやろうという話をしてごらん。どうなるかは、やってみてのお楽しみだ。ここで待っているよ。
+tut.lesson-13.6	<i>（待機中：新しく手に入れた縄張りの店を <sprite name="ui pip front extortion"> ゆすることに成功する。）</i>
+tut.lesson-13.7.m	ほら、できた。罪もない人を脅して、傷つけた。わずかな金のためにね。\n気の毒なお母さんが、かわいい息子の成れの果てを知らずに済んでいるのが、せめてもの救いだよ。
+tut.lesson-13.7.f	ほら、できた。罪もない人を脅して、傷つけた。わずかな金のためにね。\n気の毒なお母さんが、かわいい娘の成れの果てを知らずに済んでいるのが、せめてもの救いだよ。
+tut.lesson-13.8	でも、そういう商売なんだ。ゆすられた人は毎月、いちばん近くのフロント企業へ小さな封筒を持ってくる。フロント企業はそれを全部集めて、かかった経費を引いて、残りを用意しておいてくれる。いつでも好きなときに受け取りに行けばいい。\nただし、フロント企業にはこまめに顔を出すんだよ。金を受け取ったり、必要なら経費を払ったりするためにね。つぶれてしまったら、そこが広げた縄張りを全部失うことになるよ！
+tut.lesson-13.9	それじゃ、縄張りを広げる話に戻って、街角を全部で五つにしよう。\nまず、フロント企業の店主が <sprite name="ui pip front needs"> 支援や <sprite name="ui pip front needs urgent"> 緊急の支援を必要としていたら、助けに行ってあげておくれ。\n次に、店主と話して、 <sprite name="ui pip front expansion ready"> 街角への進出をどんどん進めてもらうんだ！\n五つになるまでには時間がかかるから、そのあいだも自家製ビールを造って売って、紹介してくれる人を探し続けておくれ。それじゃ、またあとで！
+tut.lesson-14.title	人を雇う
+tut.lesson-14.1	縄張りが広くなったから、そろそろ構成員を増やすことを考えてもいい頃だね。\n構成員が多いほど、1ターンにできることも増える。たとえば、誰かに配送を任せておいて、自分はもっと大事な用事を片づける、なんてこともできるんだ。
+tut.lesson-14.2	人数が多ければ、ライバル組織から身を守るのにも役立つよ。まあ、出くわしたらの話だけどね。
+tut.lesson-14.3	人を雇いたいときは、マーカーに <sprite name="ui pip social crew"> 雇用アイコンのついた店主を探すんだ。仕事をしたがっている人を知っているからね。\nどんな人なのかは、車で訪ねて、話を聞いてみないとわからないよ。
+tut.lesson-14.4	話をするときは、候補者の特性を確かめておくこと。任せる仕事によっては、とても大事だからね。\nたとえば、大雑把な人を責任者にしたり、非力な人を武闘係にしたりするのは避けたいだろう。\n（仲間に加わってくれそうな人の一覧は、 <sprite name="ui info"> レポートを開いて、 <sprite name="ui crew list"> 「構成員一覧」でも見られるよ。）
+tut.lesson-14.5	さあ、誰か雇ってみよう。待っているからね。
+tut.lesson-14.6	<i>（待機中：二人目の構成員を雇う。）</i>
+tut.lesson-14.7	やったね！これで構成員が倍になった！\n新しい構成員は、画面右側の一覧に出ているよ。
+tut.lesson-14.8	普通のゲームなら、新入りのために車両も買わないといけないところだ。\nでもこのチュートリアルでは、代わりに使える古いトラックを手に入れておいたよ。\nアジトの前に置いてあるから、この車両を新入りに割り当てておくれ。やり方は、きっと自分で見つけられるだろう。
+tut.lesson-14.9	<i>（待機中：新入りに車両を割り当てる。）</i>
+tut.lesson-14.10	これでよし！新入りも、いつでも働けるよ。\n自分で指示を出したいときは、一覧にあるカードをクリックして、どこへ行って何をするか教えてやればいい。できることは、お前さんとまったく同じだよ。\n決まった<b>配送ルート</b>を割り当てるという手もある。そうすれば、配送予定どおりに動いてくれるんだ。\nこのあと、さっそく用意しよう。
+tut.lesson-14.11	それじゃ、アジトまで会いに来て、話しかけておくれ。そうすれば、画面左の任務が終わるからね。\n渡したいものがあるんだ。
+tut.lesson-15.title	配送
+tut.lesson-15.1	構成員が二人になったから、仕事を任せられるようになったね。品物を売ったり、原料を仕入れたり、フロント企業を訪ねたりする仕事だ。\nさっそくやってみよう。いくつか手順を踏めば、新入りが簡単な配送ルートを回って、喉の渇いたお客に自家製ビールを届けてくれるようになる。\nまずは、画面のいちばん右にある<b>「配送」</b>の下のボタンをクリックしておくれ。
+tut.lesson-15.2	最初に、この配送を受け持つ人を決めよう。<b>+</b>ボタンをクリックしておくれ。
+tut.lesson-15.3	<b>「運転手の割り当て」</b>を選んで、新しいトラックと構成員をこのルートにつけておくれ。間違えて自分を入れないように。酒を運ぶより大事な仕事が、ほかにあるんだからね。
+tut.lesson-15.4	いいね！次は、配送予定を組もう。アジトでビールを積んで、車で回って売ってくるように、運転手への指示を手順ごとに並べていくんだ。\n今はまだ空っぽだから、<b>「次の手順を追加」</b>をクリックしておくれ。
+tut.lesson-15.5	配送の手順では、どこへ行って何をするかを決めるんだ。最初は、保管庫から自家製ビールを積んでもらおう。\nまず、一つ目の手順を<b>「保管庫から積み込みます」</b>に変えておくれ。
+tut.lesson-15.6	この作業の場所は、初めからアジトになっている。でも、どの物資を積むのかは選ばないといけないよ。\n一覧から<b>「自家製ビール」</b>を選んでおくれ。
+tut.lesson-15.7	ここで、車に積む量を細かく決められるんだ。今選ばれているのは<b>「すべて」</b>。積めるだけ積むという意味で、今回はこれがぴったりだよ。\nほかには、決まった量だけ積む（<b>「数量」</b>）、保管庫に一定の量を残して、あとは全部積む（<b>「残す量」</b>）、車内の量が決まった数になるまで積む（<b>「目標量」</b>）というやり方もある。\n今は、トラックを自家製ビールでいっぱいにしてもらいたいから、<b>「すべて」</b>のままにしておこう。\n量が決まったら、下のいちばん左にあるボタンをクリックしておくれ。<b><sprite name="ui save step"> この手順を保存</b>して、配送予定に戻れるよ。
+tut.lesson-15.8	自家製ビールを積む指示は出したから、今度は売る指示も出さないとね。光っている<b>「次の手順を追加」</b>ボタンをもう一度クリックして、品物をどこへ運ぶか決めよう。
+tut.lesson-15.9	作業を<b>「物資を売ります」</b>に変えて、物資の一覧から<b>「自家製ビール」</b>を選んでおくれ。\n目的地の一覧も変わって、知っている店のうち、自家製ビールを買ってくれるところが全部出てくるよ。ここでも、相手が今買えるだけ売る（<b>「すべて」</b>）か、売る量を決めておく（<b>「数量」</b>）かを選べる。今回は、買ってくれるだけ売ることにしよう。\nこれでいいと思ったら、真ん中の<b><sprite name="ui save add new"> 保存して新しい手順を追加</b>ボタンをクリックしておくれ。この手順を保存して、すぐに同じ内容の手順をもう一つ作ってくれるんだ。
+tut.lesson-15.10	ほら、ごらん。「保存して追加」をクリックしたら、前と同じ設定の新しい手順ができたね。もちろん、同じ店にもう一度売りたいわけじゃないから、目的地を変えよう。\n地図には、自家製ビールを買いたがっている店が全部出ている。そのどれかをクリックするだけで、この手順の新しい目的地に選べるよ。\nさあ、やってごらん！このやり方なら、たくさんの手順をあっという間に配送に加えられるし、運転手が無駄のない道順で回るようにもできる。終わったら、<b><sprite name="ui save add new"> 保存して新しい手順を追加</b>ボタンをクリックしておくれ。 
+tut.lesson-15.11	ビールを全部売ったら、運転手は大金を抱えることになる。そのまま走り回らせたくはないだろう。だから、現金をアジトに降ろす手順も加えておこう。\nさっき作った新しい手順で、作業を<b>「保管庫に降ろします」</b>に、物資を<b>「現金」</b>に変えておくれ。\nそれが済んだら、いちばん左の<b><sprite name="ui save step"> 保存して戻るボタン</b>をクリックするんだ。手順が保存されて、ルートの概要に戻れるよ。
+tut.lesson-15.12	さあ、簡単な配送ルートのできあがりだ！<b><sprite name="ui start job"> 開始ボタン</b>を押せば、次のターンから仕事を始めて、指示どおりに手順を一つずつこなしてくれる。\n最後の手順まで終わったら、また最初に戻って、やめるように言われるまで繰り返してくれるよ。ただし、任された仕事をこなすあいだに、運転手の移動ポイントと行動ポイントは減っていく。仕事に向いた人を選んで、経験で伸ばす能力も賢く選ぶんだよ。\nそれじゃ、<b><sprite name="ui start job"> 開始ボタン</b>をクリックして、動かしてみよう。
+tut.lesson-15.13	配送ルートのコツを、もういくつか教えておこう。\nルートの名前は、クリックすると変えられる。どれがどれだか、わかりやすくなるだろう。\n手順の順番は、番号をクリックして新しい位置を入力するか、上下の矢印をクリックすれば入れ替えられるよ。\nそれから、手順ごとに <sprite name="ui mute step"> 有効・無効を切り替えたり、次のターンに <sprite name="ui start here"> 指定した手順へ運転手を進ませたりもできるんだ。
+tut.lesson-15.14	これで、構成員に配送を任せる基本は身についたね。今は自家製ビールを売るだけだけど、もっといろいろなことを任せられるよ。たとえば、ビール造りに要る物資を仕入れてきてもらう、とかね。\nせっかくだから、陶器の甕を買う手順も加えてみたらどうだい？まず現金を少し持ち出す手順を入れて、次に甕を買える店を二、三軒回って、最後にアジトへ降ろす。そういう流れだよ。
+tut.lesson-15.15	それがうまく回りだせば、自家製ビールの裏稼業は構成員が動かし続けてくれる。そうなれば、ほかのことに手が回るだろう。街の探索、新しい人との出会い、任務、スキルの習得、縄張りの拡大……。いやはや、近ごろのボスは、やることが山ほどあるね。
+tut.lesson-16.title	次の一歩
+tut.lesson-16.1.m	かわいい甥っ子や、最後にいくつか言っておきたいことがあるんだ。
+tut.lesson-16.1.f	かわいい姪っ子や、最後にいくつか言っておきたいことがあるんだ。
+tut.lesson-16.2	一つ目は、もう一軒、建物を手に入れること。商売の足場が、ぐっと広がるよ。\n探すのは、 <sprite name="ui pip social expansion"> 建物獲得アイコンのついた人だ。ちょうど、そういう話を探しているところだからね。\n忘れないように、一覧に新しい任務を加えておいたよ。
+tut.lesson-16.3	二つ目は、縄張りも人とのつながりも、どんどん<b>広げて</b>いくこと。\nこの街には好機がたくさん転がっているけど、名の知れた人のところにしか巡ってこないんだ。
+tut.lesson-16.4	三つ目。知らないことは、まだまだたくさんある。いろいろな人と話しながら、新しい<b>スキル</b>を身につけて、まだ手をつけていない<b>物資</b>のことも調べてごらん。なかには、とびきり儲かるものもあるよ！
+tut.lesson-16.5	四つ目は、<b>競争相手</b>が現れるのを覚悟しておくこと。そのうち、警官や街角のごろつき、ほかの組織に出くわすだろう。そのときは、また助言しに来るよ。
+tut.lesson-16.6	最後に、<b>財務</b>にはいつも目を配ること。金は商売の歯車の油、と言うだろう。切らしたら最後、何もかもがきしんで止まってしまうよ。
+tut.lesson-16.7	頑張るんだよ！こんなに早く、ここまでやるようになるなんて、誰が思っただろうね。\n必要なときは、また助言しに来るよ。でも、これからは一人でやっていくんだ。\n大都会を楽しんでおいで！\n\n<i>（チュートリアル本編は、ここでオフになる。メインメニューの「設定」から、オンに戻せる。）</i>
+tut.event.title	遊び方のヒント
+tut.event.movementpts	<sprite name="ui movement pts"> 移動ポイントを使い切りました。毎ターンの初めに、元に戻ります。画面上部の<b>「次のターン」</b>を押して、ターンを進めましょう。
+tut.event.actionpts	<sprite name="ui action pts"> 行動ポイントを使い切りました。毎ターンの初めに、元に戻ります。画面上部の<b>「次のターン」</b>を押して、ターンを進めましょう。
+tut.event.goon	{groupname}に出会いました！\n街の至るところにいる、けちな厄介者の集まりの1つです。組織とは違い、こうしたごろつきが居座るのは一つの街角だけ。その街角にはひどく執着することもありますが、野心はたかが知れています。\n良い関係を築けば、違法な品を回してくれたり、別の形で力を貸してくれたりするかもしれません。逆に喧嘩がしたければ、話しかけて侮辱し、どうなるか見てみましょう。
+tut.event.gang	{groupname}に出会いました！\nほかの組織の1つです。あなたと同じように禁酒法で儲けようとしており、物資や客をめぐって競い合うことになるでしょう。\n穏やかに近づくか、それとも手荒にいくかは、あなた次第です。ただし、相手との力の差には注意しましょう。侮辱や痛手の中には、なかなか忘れてもらえないものもあります。
+tut.event.cop	{groupname}に出会いました！\n警官は、警戒度の高い街角に抜き打ちの手入れを行います。それ以外のときは、担当区域を巡回して悪党を逮捕しています。\n共通の知人に紹介してもらうなどして管区の警官と親しくなり、買収して、組織の活動に目をつぶってもらうとよいでしょう。
+tut.event.prod.complete	裏稼業の1つが、生産サイクルを終えました。できあがった品は、その建物の保管庫に入っています。
+tut.event.prod.stalled	裏稼業の1つが止まっています。多くの場合、原因は原料不足です。設備の様子を確かめて、必要な原料がそろっているか確認しましょう。
+tut.event.levelup	構成員の1人が経験を積み、レベルが上がりました！\n<sprite name="xp general"> 経験の通知をクリックして、伸ばす能力を選びましょう。
+tut.event.outpost-can-expand	フロント企業の1つが、縄張りをさらに広げる準備を整えました。\nフロント企業を訪ね、金を払って、新しい街角での評判を高めてもらいましょう。評判は、いくら高くても困ることはありません！
+tut.event.outpost-urgent	フロント企業の1つが、緊急の支援を必要としています！\n経費を払えないフロント企業は、やがて店をたたみます。そうなると、周辺の街角での評判が下がり、縄張りから外れてしまいます！\n<sprite name="ui pip front needs urgent"> 封筒アイコンのついた建物を探し、すぐに訪ねましょう。
+tut.event.vehicle-junk	車両の1台が、少しくたびれてきました。損傷した車両は、状態の良い車両より遅くなり、いずれはまったく動かなくなります。\n近くの修理店を訪ねて、車両を良い状態に保ちましょう。
+tut.event.crew-injured	構成員の1人が負傷しました！\n負傷した構成員も多少は働けますが、それにも限度があります。\nできるだけ早く、あなたの建物のどれかに戻し、構成員カード（画面右上）の <sprite name="ui health"> 療養ボタンをクリックして、<b>療養</b>させましょう。
+tut.event.gambling	賭博場を開けるようになりました！\nフロント企業の店主に話しかけ、賭博場にできる住宅の空きがないか、隣の街角を探してもらいましょう。\n完成したら、さまざまな賭け事の設備を置けるようになり、現金や品物の見返りが得られます。

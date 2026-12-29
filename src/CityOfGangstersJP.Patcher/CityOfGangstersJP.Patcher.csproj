@@ -1,0 +1,92 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>CityOfGangstersJP.Patcher</RootNamespace>
+    <AssemblyName>CityOfGangstersJP</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\assets\icon.ico</ApplicationIcon>
+    <!-- .NET も含めて1つの exe にする。利用者は何もインストールしなくてよい。 -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..\'))</RepoRoot>
+    <PayloadZip>$(BaseIntermediateOutputPath)payload.zip</PayloadZip>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CityOfGangstersJP.Core\CityOfGangstersJP.Core.csproj" />
+    <ProjectReference Include="..\CityOfGangstersJP.Runtime\CityOfGangstersJP.Runtime.csproj"
+                      ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained;PublishSingleFile" />
+    <Resource Include="..\..\assets\icon.ico" Link="icon.ico" />
+    <EmbeddedResource Include="$(PayloadZip)" LogicalName="payload.zip" Visible="false" />
+  </ItemGroup>
+
+  <!-- ゲームのフォルダへ置くファイル。GamePath はゲームのフォルダからの相対パス。 -->
+  <ItemGroup>
+    <PayloadFile Include="$(RepoRoot)src\CityOfGangstersJP.Runtime\bin\$(Configuration)\net48\CityOfGangstersJP.dll" GamePath="CoG_Data/Managed/CityOfGangstersJP.dll" />
+    <PayloadFile Include="$(RepoRoot)translation\ja.txt" GamePath="CoG_Data/StreamingAssets/Loc/ja.txt" />
+    <PayloadFile Include="$(RepoRoot)translation\ja2.txt" GamePath="CoG_Data/StreamingAssets/Loc/ja2.txt" />
+    <PayloadFile Include="$(RepoRoot)translation\jatut.txt" GamePath="CoG_Data/StreamingAssets/Loc/jatut.txt" />
+    <PayloadFile Include="$(RepoRoot)assets\fonts\NotoSansJP-Regular.otf" GamePath="CityOfGangstersJP/fonts/NotoSansJP-Regular.otf" />
+    <PayloadFile Include="$(RepoRoot)assets\fonts\NotoSansJP-Bold.otf" GamePath="CityOfGangstersJP/fonts/NotoSansJP-Bold.otf" />
+    <PayloadFile Include="$(RepoRoot)assets\fonts\NotoSerifJP-Bold.otf" GamePath="CityOfGangstersJP/fonts/NotoSerifJP-Bold.otf" />
+    <PayloadFile Include="$(RepoRoot)assets\fonts\OFL.txt" GamePath="CityOfGangstersJP/fonts/OFL.txt" />
+    <PayloadFile Include="$(RepoRoot)docs\dist\GAME_FOLDER_README.txt" GamePath="CityOfGangstersJP/README.txt" />
+  </ItemGroup>
+
+  <!-- 上のファイルを zip にまとめて exe に埋め込む。並び順と日付を固定し、同じ内容からは同じ exe ができるようにする。 -->
+  <Target Name="BuildPayload" AfterTargets="ResolveProjectReferences" BeforeTargets="CoreResGen;CoreCompile;AssignTargetPaths">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)" />
+    <WritePayloadZip Files="@(PayloadFile)" DestinationFile="$(PayloadZip)" />
+  </Target>
+
+  <UsingTask TaskName="WritePayloadZip" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Files ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <DestinationFile ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.IO.Compression" />
+      <Using Namespace="System.Linq" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+        var stamp = new DateTimeOffset(2000, 1, 1, 0, 0, 0, TimeSpan.Zero);
+        var bytes = new MemoryStream();
+        using (var zip = new ZipArchive(bytes, ZipArchiveMode.Create, true))
+        {
+            foreach (var file in Files.OrderBy(f => f.GetMetadata("GamePath"), StringComparer.Ordinal))
+            {
+                if (!File.Exists(file.ItemSpec))
+                {
+                    Log.LogError("同梱するファイルがありません: " + file.ItemSpec);
+                    continue;
+                }
+
+                var entry = zip.CreateEntry(file.GetMetadata("GamePath"), CompressionLevel.Optimal);
+                entry.LastWriteTime = stamp;
+                using (var output = entry.Open())
+                using (var input = File.OpenRead(file.ItemSpec))
+                {
+                    input.CopyTo(output);
+                }
+            }
+        }
+
+        if (!Log.HasLoggedErrors)
+        {
+            var content = bytes.ToArray();
+            if (!File.Exists(DestinationFile) || !File.ReadAllBytes(DestinationFile).SequenceEqual(content))
+            {
+                File.WriteAllBytes(DestinationFile, content);
+            }
+        }
+      ]]></Code>
+    </Task>
+  </UsingTask>
+</Project>

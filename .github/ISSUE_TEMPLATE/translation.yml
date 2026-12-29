@@ -1,0 +1,28 @@
+name: 誤訳・表記の報告
+description: 翻訳の誤り、不自然な表現、表記ゆれ、文字のはみ出しを報告する
+labels: [translation]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: 場面
+      description: どの画面・どの会話か（スクリーンショットがあると助かります）
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 今の訳
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 修正案
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由
+      description: |
+        原文の意味、口調、ほかの場面の訳との違いなど。
+        ほかの日本語訳や、機械翻訳サービスの出力を写したものは、権利の問題があるため書かないでください。

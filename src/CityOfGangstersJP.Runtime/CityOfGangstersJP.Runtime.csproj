@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ゲームの中で動く DLL。ビルドには City of Gangsters のインストールが必要 (ゲームの DLL を参照するだけで、同梱はしない)。
+       場所は環境変数 COG_GAME_DIR か、-p:GameDir=... で指定できる。 -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>CityOfGangstersJP</AssemblyName>
+    <RootNamespace>CityOfGangstersJP</RootNamespace>
+    <Description>City of Gangsters 非公式日本語化パッチ: 日本語フォントと、新聞の題字・絵はがきの文字の表示</Description>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GameDir Condition="'$(GameDir)' == ''">$(COG_GAME_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files\Epic Games\CityofGangsters</GameDir>
+    <ManagedDir>$(GameDir)\CoG_Data\Managed\</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <GameAssembly Include="Assembly-CSharp;UnityGameTools;Unity.TextMeshPro;UnityEngine;UnityEngine.CoreModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.TextCoreModule;UnityEngine.TextRenderingModule" />
+    <Reference Include="@(GameAssembly)" HintPath="$(ManagedDir)%(Identity).dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="CheckGameDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(ManagedDir)Assembly-CSharp.dll')" Text="City of Gangsters が見つかりません: $(GameDir)  環境変数 COG_GAME_DIR にゲームのフォルダを設定してください。" />
+  </Target>
+</Project>

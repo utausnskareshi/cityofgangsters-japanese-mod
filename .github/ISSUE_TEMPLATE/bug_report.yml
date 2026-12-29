@@ -1,0 +1,54 @@
+name: 不具合の報告
+description: 日本語化ツールや、ゲーム内の表示の不具合を報告する
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        非公式の日本語化パッチです。ゲームの開発元・販売元・Epic Games には問い合わせないでください。
+        「元に戻す」を押した状態でも起きる問題は、このパッチが原因ではありません。
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きましたか
+      description: 期待した動作と、実際に起きたこと
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1. ツールで「日本語化する」を押す
+        2. ゲームを起動して…
+  - type: input
+    id: version
+    attributes:
+      label: パッチのバージョン
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: ゲームのバージョン
+      description: メインメニューの下に表示されます
+      placeholder: 1.4.3 / ビルド20220629E
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 11
+  - type: textarea
+    id: log
+    attributes:
+      label: ログ
+      description: |
+        ツールの「ログを開く」の内容（%TEMP%\CityOfGangstersJP-patcher.log）や、ゲームのログ（%USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\Player.log）の該当部分。
+        ここは公開されます。ユーザー名（C:\Users\〇〇）などが含まれていたら、伏せてから貼り付けてください。
+      render: text
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: スクリーンショット
+      description: 画像を貼り付けられます
